@@ -160,11 +160,9 @@ hosp_admissions,NB,New Brunswick COVIDWATCH report,25a997a0-60b9-45e2-8e1c-3fbfe
 hosp_admissions,NB,New Brunswick Respiratory Watch weekly report,2e985e29-fbf0-4039-99d5-4eb8870862cc,report,reports/nb/nb_weekly_report_3.csv,province_territory,2023-09-02,2023-12-30,,,
 hosp_admissions,NL,Newfoundland & Labrador dashboard,34f45670-34ed-415c-86a6-e14d77fcf6db,report,reports/nl/nl_monthly_report.csv,province_territory,2022-12-31,2023-08-26,,,
 hosp_admissions,NL,Newfoundland & Labrador respiratory activity dashboard,501a1171-247a-42be-ac1b-4f75a8a3232f,ts,static/nl/nl_hosp_admissions_pt_ts.csv,province_territory,2023-09-02,2023-12-30,,,
-hosp_admissions,NS,Nova Scotia dashboard,ae74c46f-dec7-43d6-a42b-86c7242f0868,ts,static/ns/ns_hosp_admissions_pt_ts.csv,province_territory,2021-12-08,2022-05-16,,,
-hosp_admissions,NS,Nova Scotia news releases,7b7be246-cd65-4f35-b354-faa705cacecc,report,reports/ns/ns_weekly_report.csv,province_territory,2022-05-23,2022-06-27,,,
-hosp_admissions,NS,Nova Scotia dashboard,5d37261a-fcb0-46aa-ab53-9f86dccb2902; 63a4e248-f451-456c-a837-3da75b8fcc5c,report,reports/ns/ns_weekly_report.csv,province_territory,2022-07-04,2023-05-22,,,
+hosp_admissions,NS,Nova Scotia dashboard,ae74c46f-dec7-43d6-a42b-86c7242f0868,ts,static/ns/ns_hosp_admissions_pt_ts.csv,province_territory,2021-12-08,2023-04-30,,,
 hosp_admissions,NS,Nova Scotia epidemiologic summary (monthly report),1bfed24d-51d3-443e-b13f-d36f55ae19d0,report,reports/ns/ns_monthly_report.csv,province_territory,2023-05-31,2023-08-31,,,
-hosp_admissions,NS,Nova Scotia Respiratory Watch report,b96c566d-39b4-4ac8-b83a-119bc9661226,report,reports/ns/ns_respiratory_watch_report.csv,province_territory,2023-09-30,2023-12-23,,,
+hosp_admissions,NS,Nova Scotia Respiratory Watch (2023/24 annual report),,report,../extra_data/hospital_icu_extra/hospital_icu_extra.csv,province_territory,2023-09-09,2023-12-30,,,
 hosp_admissions,NT,Northwest Territories COVID-19 dashboard,9ed0f5cd-2c45-40a1-94c9-25b0c9df8f48,archive_ts,static/nt/nt_hosp_admissions_pt_ts.csv,province_territory,2021-08-25,2022-06-13,,,
 hosp_admissions,NU,,,,,,,,,,1
 hosp_admissions,ON,Public Health Ontario Ontario Respiratory Virus Tool,8c6c9c2b-205b-4fdc-b146-3c09df940e86,ts,reports/on/on_pho_outcomes.csv,province_territory,2020-01-11,2023-12-30,,,
@@ -186,7 +184,7 @@ icu_admissions,NB,New Brunswick COVIDWATCH report,25a997a0-60b9-45e2-8e1c-3fbfe4
 icu_admissions,NB,New Brunswick Respiratory Watch weekly report,2e985e29-fbf0-4039-99d5-4eb8870862cc,report,reports/nb/nb_weekly_report_3.csv,province_territory,2023-09-02,2023-12-30,,,
 icu_admissions,NL,Newfoundland & Labrador dashboard,34f45670-34ed-415c-86a6-e14d77fcf6db,report,reports/nl/nl_monthly_report.csv,province_territory,2022-12-31,2023-08-26,,,
 icu_admissions,NL,Newfoundland & Labrador respiratory activity dashboard,501a1171-247a-42be-ac1b-4f75a8a3232f,ts,static/nl/nl_icu_admissions_pt_ts.csv,province_territory,2023-09-02,2023-12-30,,,
-icu_admissions,NS,,,,,,,,,,1
+icu_admissions,NS,Nova Scotia dashboard,ae74c46f-dec7-43d6-a42b-86c7242f0868,ts,static/ns/ns_icu_admissions_pt_ts.csv,province_territory,2021-12-08,2023-05-22,,,
 icu_admissions,NT,Northwest Territories COVID-19 dashboard,9ed0f5cd-2c45-40a1-94c9-25b0c9df8f48,archive_ts,static/nt/nt_icu_admissions_pt_ts.csv,province_territory,2021-09-08,2022-06-13,,,
 icu_admissions,NU,,,,,,,,,,1
 icu_admissions,ON,,,,,,,,,,1

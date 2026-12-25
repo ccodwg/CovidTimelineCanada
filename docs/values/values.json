@@ -668,28 +668,40 @@
             ],
             "ns": [
                 {
-                    "date_start": "",
+                    "date_start": "2021-12-08",
+                    "date_end": "2023-04-30",
+                    "note": "Hospital admissions include ICU admissions. The series begins on 2021-12-08 and uses daily counts from the Nova Scotia dashboard through 2023-04-30.",
+                    "source": "https://web.archive.org/web/20230503094034id_/https://novascotia.maps.arcgis.com/sharing/rest/content/items/0773a5675a714eada8ca5c817fadff99/data?f=json"
+                },
+                {
+                    "date_start": "2022-07-01",
+                    "date_end": "2023-02-06",
+                    "note": "Our comparison of archived dashboard updates shows that on 2023-02-16, hospital admission counts and their classification as ICU or non-ICU were substantially revised for dates beginning 2022-07-01. Earlier observations were no longer included in the updated dashboard and were retained from the previous version. Use caution when comparing admissions across 2022-07-01, particularly ICU admissions.",
+                    "source": "https://archive.org/download/cc19da_ae74c46f-dec7-43d6-a42b-86c7242f0868/cc19da_ae74c46f-dec7-43d6-a42b-86c7242f0868.zip/COVID_HOSP_ADM_V6_PROD_2023-02-09_22-19.json; https://archive.org/download/cc19da_ae74c46f-dec7-43d6-a42b-86c7242f0868/cc19da_ae74c46f-dec7-43d6-a42b-86c7242f0868.zip/COVID_HOSP_ADM_V6_PROD_2023-02-16_22-19.json"
+                },
+                {
+                    "date_start": "2023-04-01",
                     "date_end": "",
-                    "note": "Hospital admissions begin being counted on 2021-12-08.",
-                    "source": ""
+                    "note": "Nova Scotia reported a change to its COVID-19 hospitalization definition in May 2023. The epidemiologic summary published on 2023-05-09, covering April, increased the pre-admission window for a qualifying positive PCR test from 14 to 21 days. The exact effective date and extent of retrospective application are unclear. Use caution when comparing hospital admissions across this period.",
+                    "source": "https://novascotia.ca/coronavirus-covid-19-protect-yourself-and-others/docs/COVID-19-epidemiologic-summary_2023-04-11.pdf (p. 10); https://novascotia.ca/coronavirus-covid-19-protect-yourself-and-others/docs/COVID-19-epidemiologic-summary_2023-05-09.pdf (p. 10); https://novascotia.ca/dhw/cdpc/respiratory-watch/respiratory-watch-2023-42-43.pdf (p. 10)"
                 },
                 {
-                    "date_start": "2023-09-30",
-                    "date_end": "2023-09-30",
-                    "note": "Values for 2023-09-30 may be slightly overcounted due to a small overlap between this report (2023-08-27 to 2023-09-30) and the previous report (2023-08-01 to 2023-08-31).",
-                    "source": "https://web.archive.org/web/20231014151241/https://novascotia.ca/dhw/cdpc/respiratory-watch/respiratory-watch-2023-35-39.pdf"
+                    "date_start": "2023-05-31",
+                    "date_end": "2023-08-31",
+                    "note": "We assign calendar-month admissions from Nova Scotia's epidemiologic summaries to the last day of each month. For May to July 2023, we use the following report's previous-month count to capture revisions. For August, we use the current-month count.",
+                    "source": "https://novascotia.ca/coronavirus/docs/COVID-19-epidemiologic-summary_2023-07-11.pdf (Table 1); https://novascotia.ca/coronavirus/docs/COVID-19-epidemiologic-summary_2023-08-10.pdf (Table 1); https://novascotia.ca/coronavirus/docs/COVID-19-epidemiologic-summary_2023-09-13.pdf (Table 1)"
                 },
                 {
-                    "date_start": "",
-                    "date_end": "2023-09-30",
-                    "note": "Hospital and ICU admissions are undercounted in the source dataset for the following reason: 'In this table, only the most severe outcome for a case is included; numbers of hospitalizations and ICU admissions could therefore decline over time, if a person counted in one of those columns moves to a more severe outcome.' Note that we calculated hospital admissions as the sum of non-ICU and ICU hospital admissions, so a patient moving from the non-ICU to the ICU category would not affect the accuracy of this value, only deaths would.",
-                    "source": "https://web.archive.org/web/20231024180156/https://novascotia.ca/dhw/cdpc/respiratory-watch/respiratory-watch-2023-40-41.pdf (Table 7)"
+                    "date_start": "2023-09-01",
+                    "date_end": "",
+                    "note": "We excluded the week of 2023-08-27 to 2023-09-02 because it overlaps the August monthly total. We carried the cumulative count forward without adjustment for the two uncovered days, 2023-09-01 and 2023-09-02. The daily zeros do not establish that no admissions occurred. All subsequent cumulative counts omit any admissions on those days.",
+                    "source": "https://novascotia.ca/coronavirus/docs/COVID-19-epidemiologic-summary_2023-09-13.pdf (Table 1); https://novascotia.ca/dhw/populationhealth/documents/influenza-surveillance-report-2023-2024.pdf (Figure 3, p. 8)"
                 },
                 {
-                    "date_start": "2023-11-25",
-                    "date_end": "2023-11-25",
-                    "note": "Cumulative hospital admissions declined in this week's update, giving a negative weekly value for hospital admissions on this date. See footnote 2 in the 'Highlights' section on page 1: 'COVID-19 outcome data are currently undergoing a quality review. People who were wrongly identified as hospitalized were removed.'",
-                    "source": "https://web.archive.org/web/20231201204420/https://novascotia.ca/dhw/cdpc/respiratory-watch/respiratory-watch-2023-47.pdf"
+                    "date_start": "2023-09-09",
+                    "date_end": "2023-12-30",
+                    "note": "From 2023-09-09, weekly counts are assigned to the Saturday ending each reporting week. We extracted the counts from the vector graphics in Figure 3 (p. 8) of the 2023/24 annual Nova Scotia Respiratory Watch report and verified the full-season sums against the published totals.",
+                    "source": "https://novascotia.ca/dhw/populationhealth/documents/influenza-surveillance-report-2023-2024.pdf (Figure 3, p. 8)"
                 }
             ],
             "nt": [
@@ -833,6 +845,38 @@
                     "date_end": "",
                     "note": "Hospital and ICU admissions begin being counted on 2022-12-18 (first reported on 2022-12-31). Previously, hospital and ICU occupancy were the values being reported. Reporting was biweekly from 2022-12-18 to 2023-07-01, followed by a report covering three weeks (2023-07-02 to 2023-07-22), then another report covering five weeks (2023-07-23 to 2023-08-26), and concluding with a weekly time series until the end of the dataset.",
                     "source": "https://web.archive.org/web/20230104170537/https://www.cbc.ca/news/canada/newfoundland-labrador/nl-covid-19-update-jan-4-23-1.6703303; https://web.archive.org/web/20230118194404/https://www.cbc.ca/news/canada/newfoundland-labrador/covid-19-jan1-14-update-1.6717996; https://web.archive.org/web/20230705202250/https://www.cbc.ca/news/canada/newfoundland-labrador/nl-covid-19-update-1.6897724; https://web.archive.org/web/20250225043918/https://www.gov.nl.ca/releases/2023/health/1117n02/"
+                }
+            ],
+            "ns": [
+                {
+                    "date_start": "2021-12-08",
+                    "date_end": "2023-05-22",
+                    "note": "The series begins on 2021-12-08. The Nova Scotia dashboard classifies a subset of hospital admissions as ICU admissions and reports them by hospital admission date. This may differ from the date of ICU entry. The available documentation does not specify how subsequent transfers to ICU were handled.",
+                    "source": "https://web.archive.org/web/20230503094034id_/https://novascotia.maps.arcgis.com/sharing/rest/content/items/0773a5675a714eada8ca5c817fadff99/data?f=json"
+                },
+                {
+                    "date_start": "2022-07-01",
+                    "date_end": "2023-02-06",
+                    "note": "Our comparison of archived dashboard updates shows that on 2023-02-16, hospital admission counts and their classification as ICU or non-ICU were substantially revised for dates beginning 2022-07-01. Earlier observations were no longer included in the updated dashboard and were retained from the previous version. Use caution when comparing admissions across 2022-07-01, particularly ICU admissions.",
+                    "source": "https://archive.org/download/cc19da_ae74c46f-dec7-43d6-a42b-86c7242f0868/cc19da_ae74c46f-dec7-43d6-a42b-86c7242f0868.zip/COVID_HOSP_ADM_V6_PROD_2023-02-09_22-19.json; https://archive.org/download/cc19da_ae74c46f-dec7-43d6-a42b-86c7242f0868/cc19da_ae74c46f-dec7-43d6-a42b-86c7242f0868.zip/COVID_HOSP_ADM_V6_PROD_2023-02-16_22-19.json"
+                },
+                {
+                    "date_start": "2023-04-01",
+                    "date_end": "2023-05-22",
+                    "note": "The epidemiologic summary published on 2023-05-09, covering April, increased the window for a qualifying positive PCR test before ICU admission from 14 to 21 days. It is unclear whether or when this change was applied to the dashboard data used for this series. Comparisons involving the final weeks of the series should be made with caution.",
+                    "source": "https://novascotia.ca/coronavirus-covid-19-protect-yourself-and-others/docs/COVID-19-epidemiologic-summary_2023-04-11.pdf (p. 10); https://novascotia.ca/coronavirus-covid-19-protect-yourself-and-others/docs/COVID-19-epidemiologic-summary_2023-05-09.pdf (p. 10)"
+                },
+                {
+                    "date_start": "2023-05-16",
+                    "date_end": "2023-05-22",
+                    "note": "The final seven days appear only in the last dashboard update on 2023-05-25. Reporting delays may have left some ICU admissions unrecorded for these dates.",
+                    "source": "https://archive.org/download/cc19da_ae74c46f-dec7-43d6-a42b-86c7242f0868/cc19da_ae74c46f-dec7-43d6-a42b-86c7242f0868.zip/COVID_HOSP_ADM_V6_PROD_2023-05-25_22-20.json; https://news.novascotia.ca/en/2023/05/23/update-nova-scotias-covid-19-response"
+                },
+                {
+                    "date_start": "2023-05-22",
+                    "date_end": "",
+                    "note": "The daily series ends on 2023-05-22. Comparable daily counts are unavailable after that date, and coverage is missing from 2023-05-23 to 2023-08-26. Weekly ICU admissions for 2023-08-27 to 2023-12-30 are available separately in extra_data/hospital_icu_extra/hospital_icu_extra.csv and do not extend the cumulative series.",
+                    "source": "https://novascotia.ca/dhw/populationhealth/documents/influenza-surveillance-report-2023-2024.pdf (Figure 3, p. 8)"
                 }
             ],
             "nt": [

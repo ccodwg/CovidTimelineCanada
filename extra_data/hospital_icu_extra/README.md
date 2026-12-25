@@ -1,6 +1,6 @@
 ## Extra hospital/ICU data
 
-This dataset contains extra hospital/ICU occupancy and admission data that are not included in the main hospital/ICU occupancy and admission datasets. This mainly consists of data distinguishing hospital occupancy or admissions "for" or "with" COVID-19, whenever such distinctions were made in the source dataset.
+This dataset supplements the main hospital/ICU occupancy and admission datasets. Most columns distinguish occupancy or admissions "for" COVID-19 from those "with" COVID-19.
 
 The exact meaning and sources of each column is described below:
 
@@ -61,6 +61,15 @@ The following columns are included:
 - `nb_icu_occupancy_for`: ICU occupancy "for" COVID-19
 - `nb_total_hosp_admissions`: Total hospital admissions (note that this number is much higher than the cumulative totals later given in the NB's weekly reports, so these values were not included in the main dataset; this may be due to a "for" and "with" distinction)
 - `nb_total_hosp_discharged`: Total discharged from hospital
+
+### NS
+
+The [Nova Scotia Respiratory Watch *Summary of 2023/24 Respiratory Season*](https://novascotia.ca/dhw/populationhealth/documents/influenza-surveillance-report-2023-2024.pdf) shows weekly COVID-19 hospital and ICU admissions in Figure 3 (page 8). We recovered counts from the PDF vector graphics by calibrating bar heights against each panel's numerical grid. The full-season sums match the published totals of 1,220 hospital admissions and 141 ICU admissions.
+
+The 18 weeks ending 2023-09-02 through 2023-12-30 are included here. Dates are the Saturdays ending each Sunday–Saturday week. Blank cells indicate no weekly observation. Weeks without visible ICU admission bars were assigned zero admissions, since the visible bars accounted for the full published seasonal total.
+
+- `ns_hosp_admissions_weekly` counts hospital admissions, including ICU admissions (675 total). The main dataset starts using these counts on 2023-09-09. The first week overlaps the August monthly total, so September 1–2 remain uncovered.
+- `ns_icu_admissions_weekly` counts ICU admissions (65 total). These remain supplementary because of the gap after 2023-05-22. The main dashboard series classifies ICU admissions by hospital admission date, which may differ from the date of ICU entry.
 
 ### PE
 
