@@ -9,8 +9,8 @@ HERE = Path(__file__).resolve().parent
 SECTIONS = [
     ("cases", "Cases"),
     ("deaths", "Deaths"),
-    ("hospitalizations", "Hospitalizations"),
-    ("icu", "ICU"),
+    ("hosp_occupancy", "Hospital occupancy"),
+    ("icu_occupancy", "ICU occupancy"),
     ("hosp_admissions", "Hospital admissions"),
     ("icu_admissions", "ICU admissions"),
     ("tests_completed", "Tests completed"),

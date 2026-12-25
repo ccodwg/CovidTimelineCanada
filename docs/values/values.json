@@ -239,11 +239,11 @@
             ]
         }
     },
-    "hospitalizations": {
-        "name": "hospitalizations",
-        "name_long": "Active hospitalizations",
-        "value": "The number of active hospitalizations related to COVID-19 (non-ICU and ICU) reported for a given day.",
-        "value_daily": "The change in the number of active hospitalizations related to COVID-19 compared to the previous day.",
+    "hosp_occupancy": {
+        "name": "hosp_occupancy",
+        "name_long": "Hospital occupancy",
+        "value": "The number of patients reported in hospital in connection with COVID-19 on a given day, including those in ICU.",
+        "value_daily": "The change in hospital occupancy related to COVID-19 since the previous day.",
         "geo": {
             "can": "can",
             "pt": "pt",
@@ -410,11 +410,11 @@
             ]
         }
     },
-    "icu": {
-        "name": "icu",
-        "name_long": "Active ICU",
-        "value": "The number of active ICU hospitalizations related to COVID-19 reported for a given day.",
-        "value_daily": "The change in the number of active ICU hospitalizations related to COVID-19 compared to the previous day.",
+    "icu_occupancy": {
+        "name": "icu_occupancy",
+        "name_long": "ICU occupancy",
+        "value": "The number of patients reported in ICU in connection with COVID-19 on a given day.",
+        "value_daily": "The change in ICU occupancy related to COVID-19 since the previous day.",
         "geo": {
             "can": "can",
             "pt": "pt",

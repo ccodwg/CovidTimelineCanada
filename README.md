@@ -28,8 +28,8 @@ The following datasets are available:
 
 - Cases (`cases`) (health region or province/territory)
 - Deaths (`deaths`) (health region or province/territory)
-- Hospital occupancy (`hospitalizations`)
-- ICU occupancy (`icu`)
+- Hospital occupancy (`hosp_occupancy`)
+- ICU occupancy (`icu_occupancy`)
 - Hospital admissions (`hosp_admissions`)
 - ICU admissions (`icu_admissions`)
 - Tests completed (`tests_completed`)
@@ -49,8 +49,8 @@ For a summary plot of each dataset, see our [dashboard](https://ccodwg.github.io
 - `province`: The two-letter code for the province or territory (e.g., ON, AB)
 - `sub_region_1`: The unique identifier of the health region (e.g., 3595, 594) (this column is absent for PT-level data)
 - `date`: The date in YYYY-MM-DD format
-- `value`: The cumulative value (e.g., cumulative number of cases, number of active hospitalizations)
-- `value_daily`: The daily value (e.g., daily number of cases, change in the number of active hospitalizations)
+- `value`: The cumulative value or current level (e.g., cumulative number of cases, hospital occupancy)
+- `value_daily`: The daily value (e.g., daily number of cases, change in hospital occupancy)
 
 ## Extra datasets
 
