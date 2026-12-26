@@ -1235,22 +1235,60 @@
             "pt": "pt",
             "hr": "na"
         },
-        "general_notes": "Data reported on Saturdays.",
+        "general_notes": "We sum the available dose categories for each province and territory, except for AB's final estimate. We sample weekly on Saturdays through 2022-01-22 and Sundays from 2022-01-30. This eight-day interval skips 2022-01-29. We retain PHAC's reference dates even when local cutoffs differ, as on some holiday weekends in ON. PHAC moved from weekly reporting to intervals of 2, 4, 8 and 12 weeks. Its final update covers 2023-09-10 to 2023-12-03. Daily changes can span several weeks or include revisions. Vaccinations may continue while counts stay unchanged.",
         "data_notes": {
             "can": [
                 {
-                    "date_start": "2022-04-02",
+                    "date_start": "",
+                    "date_end": "2023-12-03",
+                    "note": "We sum provincial and territorial counts, using MSSS data in place of PHAC data for QC. Between PHAC reports, changes can reflect QC alone. The total through 2023-12-03 includes PHAC's incomplete estimate for AB. The Canadian breakdown by dose ends on 2023-09-10.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2023-12-18/vaccination-notes.csv"
+                },
+                {
+                    "date_start": "2022-03-28",
                     "date_end": "2022-05-22",
-                    "note": "A reporting gap in the MB vaccine administration dataset due excluded erroneous data may result in undercounted/anomalous values for the Canada-level dataset between 2022-04-02 and 2022-05-22.",
-                    "source": "https://health-infobase.canada.ca/covid-19/vaccine-administration/"
+                    "note": "A gap in MB reporting may understate Canadian counts from 2022-03-28 through 2022-05-21. The change on 2022-05-22 includes revisions to MB data.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2023-12-18/vaccination-coverage-dataAvailability.csv"
+                }
+            ],
+            "ab": [
+                {
+                    "date_start": "2023-09-10",
+                    "date_end": "2023-12-03",
+                    "note": "After 2023-09-10, we carry forward AB's total until 2023-12-03. PHAC estimated the new total by adding reported XBB.1.5 doses to the September count. This excludes other formulations administered after 2023-09-10. The XBB.1.5 dose numbers appear inconsistent with lifetime dose order, so only the total continues.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2023-12-18/vaccination-notes.csv"
                 }
             ],
             "mb": [
                 {
-                    "date_start": "2022-04-02",
+                    "date_start": "",
                     "date_end": "2022-05-22",
-                    "note": "There is a gap in MB updates between 2022-04-02 and 2022-05-22. This is because the PHAC time series was inaccurate and thus excluded prior to 2022-05-22, but the MB time series dataset used in its place ended on 2022-03-31, leaving a gap. A significant revision of MB's vaccination data was also completed on 2022-05-22, so there may be anomalous values on this date since no retroactive corrections were available.",
-                    "source": "https://health-infobase.canada.ca/covid-19/vaccine-administration/"
+                    "note": "After a one-day forward shift, MB's historical series ends on 2022-03-31. We carry the last Sunday counts (2022-03-27) forward through 2022-05-21. PHAC reported misclassification by dose number through 2022-05-08. We use its revised counts from 2022-05-22. The change on that date may be anomalous because earlier counts could not be corrected.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2023-12-18/vaccination-coverage-dataAvailability.csv"
+                }
+            ],
+            "on": [
+                {
+                    "date_start": "2021-01-16",
+                    "date_end": "2021-01-16",
+                    "note": "Early observations use retrospectively revised Ontario data by age. On 2021-01-16 we switch to PHAC, which reports 200,097 doses to date compared with Ontario's 233,494. Differences in reporting dates and historical revisions affect the change on that date.",
+                    "source": "https://archive.org/download/cc19da_a7f839da-8c36-4569-bd99-1a07adc0700a/cc19da_a7f839da-8c36-4569-bd99-1a07adc0700a.zip/vaccines_by_age_2023-10-12_22-19.csv; https://archive.org/download/cc19da_194a0002-5ad1-4016-8788-e7a216216a92/cc19da_194a0002-5ad1-4016-8788-e7a216216a92.zip/vaccination-administration-bydosenumber_grouped_2023-12-08_22-15.csv; https://data.ontario.ca/en/dataset/covid-19-vaccine-data-in-ontario/resource/8a89caa9-511c-4568-af89-7f2174b4378c"
+                }
+            ],
+            "pe": [
+                {
+                    "date_start": "2020-12-19",
+                    "date_end": "2020-12-26",
+                    "note": "The 2020-12-19 count comes from the original CCODWG dataset. We use PHAC administration data from 2020-12-26.",
+                    "source": "https://github.com/ccodwg/CovidTimelineCanada/blob/ddc0ed4506b74f99c0480786c7a90dd39ea25e65/raw_data/ccodwg/can_vaccine_administration_dose_1_pt_ts.csv; https://archive.org/download/cc19da_194a0002-5ad1-4016-8788-e7a216216a92/cc19da_194a0002-5ad1-4016-8788-e7a216216a92.zip/vaccination-administration-bydosenumber_grouped_2023-12-08_22-15.csv"
+                }
+            ],
+            "qc": [
+                {
+                    "date_start": "",
+                    "date_end": "2023-12-31",
+                    "note": "MSSS counts doses administered in QC (RSS99) by vaccination date, subject to retrospective revisions. We sample these provincial data weekly through 2023-12-31.",
+                    "source": "https://www.donneesquebec.ca/recherche/dataset/9cb41c6c-a925-4185-94c7-ce03734f8dff/resource/2c4e7e38-4738-4174-8e35-268152ca909e/download/listevariables_notesmetho_vaccination_20220622.pdf"
                 }
             ]
         }
@@ -1265,22 +1303,60 @@
             "pt": "pt",
             "hr": "na"
         },
-        "general_notes": "Data reported on Saturdays.",
+        "general_notes": "Dose numbers follow a person's vaccination history across COVID-19 vaccine formulations. We sample weekly on Saturdays through 2022-01-22 and Sundays from 2022-01-30. This eight-day interval skips 2022-01-29. PHAC moved from weekly reporting to intervals of 2, 4, 8 and 12 weeks. Its final update covers 2023-09-10 to 2023-12-03. Daily changes can span several weeks or include revisions. Vaccinations may continue while counts stay unchanged.",
         "data_notes": {
             "can": [
                 {
-                    "date_start": "2022-04-02",
+                    "date_start": "",
+                    "date_end": "2023-09-10",
+                    "note": "We sum provincial and territorial counts, using MSSS data in place of PHAC data for QC. Between PHAC reports, changes can reflect QC alone. The series ends on 2023-09-10, the last date with a comparable breakdown by dose for AB.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2023-12-18/vaccination-notes.csv"
+                },
+                {
+                    "date_start": "2022-03-28",
                     "date_end": "2022-05-22",
-                    "note": "A reporting gap in the MB vaccine administration dataset due excluded erroneous data may result in undercounted/anomalous values for the Canada-level dataset between 2022-04-02 and 2022-05-22.",
-                    "source": "https://health-infobase.canada.ca/covid-19/vaccine-administration/"
+                    "note": "A gap in MB reporting may understate Canadian counts from 2022-03-28 through 2022-05-21. The change on 2022-05-22 includes revisions to MB data.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2023-12-18/vaccination-coverage-dataAvailability.csv"
+                }
+            ],
+            "ab": [
+                {
+                    "date_start": "2023-09-10",
+                    "date_end": "2023-09-10",
+                    "note": "AB's breakdown by dose ends on 2023-09-10. The next report lists 651,299 of 652,182 new XBB.1.5 doses as first doses. This appears inconsistent with lifetime dose order. Only the estimated total extends to 2023-12-03.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2023-12-18/vaccination-notes.csv; https://archive.org/download/cc19da_194a0002-5ad1-4016-8788-e7a216216a92/cc19da_194a0002-5ad1-4016-8788-e7a216216a92.zip/vaccination-administration-bydosenumber_grouped_2023-12-08_22-15.csv"
                 }
             ],
             "mb": [
                 {
-                    "date_start": "2022-04-02",
+                    "date_start": "",
                     "date_end": "2022-05-22",
-                    "note": "There is a gap in MB updates between 2022-04-02 and 2022-05-22. This is because the PHAC time series was inaccurate and thus excluded prior to 2022-05-22, but the MB time series dataset used in its place ended on 2022-03-31 (reported as 2022-04-02 in this dataset), leaving a gap. A significant revision of MB's vaccination data was also completed on 2022-05-22, so there may be anomalous values on this date since no retroactive corrections were available.",
-                    "source": "https://health-infobase.canada.ca/covid-19/vaccine-administration/"
+                    "note": "After a one-day forward shift, MB's historical series ends on 2022-03-31. We carry the last Sunday counts (2022-03-27) forward through 2022-05-21. PHAC reported misclassification by dose number through 2022-05-08. We use its revised counts from 2022-05-22. The change on that date may be anomalous because earlier counts could not be corrected.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2023-12-18/vaccination-coverage-dataAvailability.csv"
+                }
+            ],
+            "on": [
+                {
+                    "date_start": "2021-01-16",
+                    "date_end": "2021-01-16",
+                    "note": "Early observations use retrospectively revised Ontario data by age. On 2021-01-16 we switch to PHAC, which reports 189,240 first doses to date compared with Ontario's 222,624. Differences in reporting dates and historical revisions affect the change on that date.",
+                    "source": "https://archive.org/download/cc19da_a7f839da-8c36-4569-bd99-1a07adc0700a/cc19da_a7f839da-8c36-4569-bd99-1a07adc0700a.zip/vaccines_by_age_2023-10-12_22-19.csv; https://archive.org/download/cc19da_194a0002-5ad1-4016-8788-e7a216216a92/cc19da_194a0002-5ad1-4016-8788-e7a216216a92.zip/vaccination-administration-bydosenumber_grouped_2023-12-08_22-15.csv; https://data.ontario.ca/en/dataset/covid-19-vaccine-data-in-ontario/resource/8a89caa9-511c-4568-af89-7f2174b4378c"
+                }
+            ],
+            "pe": [
+                {
+                    "date_start": "2020-12-19",
+                    "date_end": "2020-12-26",
+                    "note": "The 2020-12-19 count comes from the original CCODWG dataset. We use PHAC administration data from 2020-12-26.",
+                    "source": "https://github.com/ccodwg/CovidTimelineCanada/blob/ddc0ed4506b74f99c0480786c7a90dd39ea25e65/raw_data/ccodwg/can_vaccine_administration_dose_1_pt_ts.csv; https://archive.org/download/cc19da_194a0002-5ad1-4016-8788-e7a216216a92/cc19da_194a0002-5ad1-4016-8788-e7a216216a92.zip/vaccination-administration-bydosenumber_grouped_2023-12-08_22-15.csv"
+                }
+            ],
+            "qc": [
+                {
+                    "date_start": "",
+                    "date_end": "2023-12-31",
+                    "note": "MSSS counts doses administered in QC (RSS99) by vaccination date, subject to retrospective revisions. We sample these provincial data weekly through 2023-12-31.",
+                    "source": "https://www.donneesquebec.ca/recherche/dataset/9cb41c6c-a925-4185-94c7-ce03734f8dff/resource/2c4e7e38-4738-4174-8e35-268152ca909e/download/listevariables_notesmetho_vaccination_20220622.pdf"
                 }
             ]
         }
@@ -1295,22 +1371,52 @@
             "pt": "pt",
             "hr": "na"
         },
-        "general_notes": "Data reported on Saturdays.",
+        "general_notes": "Dose numbers follow a person's vaccination history across COVID-19 vaccine formulations. We sample weekly on Saturdays through 2022-01-22 and Sundays from 2022-01-30. This eight-day interval skips 2022-01-29. PHAC moved from weekly reporting to intervals of 2, 4, 8 and 12 weeks. Its final update covers 2023-09-10 to 2023-12-03. Daily changes can span several weeks or include revisions. Vaccinations may continue while counts stay unchanged.",
         "data_notes": {
             "can": [
                 {
-                    "date_start": "2022-04-02",
+                    "date_start": "",
+                    "date_end": "2023-09-10",
+                    "note": "We sum provincial and territorial counts, using MSSS data in place of PHAC data for QC. Between PHAC reports, changes can reflect QC alone. The series ends on 2023-09-10, the last date with a comparable breakdown by dose for AB.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2023-12-18/vaccination-notes.csv"
+                },
+                {
+                    "date_start": "2022-03-28",
                     "date_end": "2022-05-22",
-                    "note": "A reporting gap in the MB vaccine administration dataset due excluded erroneous data may result in undercounted/anomalous values for the Canada-level dataset between 2022-04-02 and 2022-05-22.",
-                    "source": "https://health-infobase.canada.ca/covid-19/vaccine-administration/"
+                    "note": "A gap in MB reporting may understate Canadian counts from 2022-03-28 through 2022-05-21. The change on 2022-05-22 includes revisions to MB data.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2023-12-18/vaccination-coverage-dataAvailability.csv"
+                }
+            ],
+            "ab": [
+                {
+                    "date_start": "2023-09-10",
+                    "date_end": "2023-09-10",
+                    "note": "AB's breakdown by dose ends on 2023-09-10. The next report lists 651,299 of 652,182 new XBB.1.5 doses as first doses. This appears inconsistent with lifetime dose order. Only the estimated total extends to 2023-12-03.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2023-12-18/vaccination-notes.csv; https://archive.org/download/cc19da_194a0002-5ad1-4016-8788-e7a216216a92/cc19da_194a0002-5ad1-4016-8788-e7a216216a92.zip/vaccination-administration-bydosenumber_grouped_2023-12-08_22-15.csv"
                 }
             ],
             "mb": [
                 {
-                    "date_start": "2022-04-02",
+                    "date_start": "",
                     "date_end": "2022-05-22",
-                    "note": "There is a gap in MB updates between 2022-04-02 and 2022-05-22. This is because the PHAC time series was inaccurate and thus excluded prior to 2022-05-22, but the MB time series dataset used in its place ended on 2022-03-31 (reported as 2022-04-02 in this dataset), leaving a gap. A significant revision of MB's vaccination data was also completed on 2022-05-22, so there may be anomalous values on this date since no retroactive corrections were available.",
-                    "source": "https://health-infobase.canada.ca/covid-19/vaccine-administration/"
+                    "note": "After a one-day forward shift, MB's historical series ends on 2022-03-31. We carry the last Sunday counts (2022-03-27) forward through 2022-05-21. PHAC reported misclassification by dose number through 2022-05-08. We use its revised counts from 2022-05-22. The change on that date may be anomalous because earlier counts could not be corrected.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2023-12-18/vaccination-coverage-dataAvailability.csv"
+                }
+            ],
+            "on": [
+                {
+                    "date_start": "2021-01-16",
+                    "date_end": "2021-01-16",
+                    "note": "Early observations use retrospectively revised Ontario data by age. On 2021-01-16 we switch to PHAC, which reports 10,857 second doses to date compared with Ontario's 10,870. Differences in reporting dates and historical revisions affect the change on that date.",
+                    "source": "https://archive.org/download/cc19da_a7f839da-8c36-4569-bd99-1a07adc0700a/cc19da_a7f839da-8c36-4569-bd99-1a07adc0700a.zip/vaccines_by_age_2023-10-12_22-19.csv; https://archive.org/download/cc19da_194a0002-5ad1-4016-8788-e7a216216a92/cc19da_194a0002-5ad1-4016-8788-e7a216216a92.zip/vaccination-administration-bydosenumber_grouped_2023-12-08_22-15.csv; https://data.ontario.ca/en/dataset/covid-19-vaccine-data-in-ontario/resource/8a89caa9-511c-4568-af89-7f2174b4378c"
+                }
+            ],
+            "qc": [
+                {
+                    "date_start": "",
+                    "date_end": "2023-12-31",
+                    "note": "MSSS counts doses administered in QC (RSS99) by vaccination date, subject to retrospective revisions. We sample these provincial data weekly through 2023-12-31.",
+                    "source": "https://www.donneesquebec.ca/recherche/dataset/9cb41c6c-a925-4185-94c7-ce03734f8dff/resource/2c4e7e38-4738-4174-8e35-268152ca909e/download/listevariables_notesmetho_vaccination_20220622.pdf"
                 }
             ]
         }
@@ -1325,22 +1431,52 @@
             "pt": "pt",
             "hr": "na"
         },
-        "general_notes": "Data reported on Saturdays.",
+        "general_notes": "Dose numbers follow a person's vaccination history across COVID-19 vaccine formulations. We sample weekly on Saturdays through 2022-01-22 and Sundays from 2022-01-30. This eight-day interval skips 2022-01-29. PHAC moved from weekly reporting to intervals of 2, 4, 8 and 12 weeks. Its final update covers 2023-09-10 to 2023-12-03. Daily changes can span several weeks or include revisions. Vaccinations may continue while counts stay unchanged.",
         "data_notes": {
             "can": [
                 {
-                    "date_start": "2022-04-02",
+                    "date_start": "",
+                    "date_end": "2023-09-10",
+                    "note": "We sum provincial and territorial counts, using MSSS data in place of PHAC data for QC. Between PHAC reports, changes can reflect QC alone. The series ends on 2023-09-10, the last date with a comparable breakdown by dose for AB.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2023-12-18/vaccination-notes.csv"
+                },
+                {
+                    "date_start": "2022-03-28",
                     "date_end": "2022-05-22",
-                    "note": "A reporting gap in the MB vaccine administration dataset due excluded erroneous data may result in undercounted/anomalous values for the Canada-level dataset between 2022-04-02 and 2022-05-22.",
-                    "source": "https://health-infobase.canada.ca/covid-19/vaccine-administration/"
+                    "note": "A gap in MB reporting may understate Canadian counts from 2022-03-28 through 2022-05-21. The change on 2022-05-22 includes revisions to MB data.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2023-12-18/vaccination-coverage-dataAvailability.csv"
+                }
+            ],
+            "ab": [
+                {
+                    "date_start": "2023-09-10",
+                    "date_end": "2023-09-10",
+                    "note": "AB's breakdown by dose ends on 2023-09-10. The next report lists 651,299 of 652,182 new XBB.1.5 doses as first doses. This appears inconsistent with lifetime dose order. Only the estimated total extends to 2023-12-03.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2023-12-18/vaccination-notes.csv; https://archive.org/download/cc19da_194a0002-5ad1-4016-8788-e7a216216a92/cc19da_194a0002-5ad1-4016-8788-e7a216216a92.zip/vaccination-administration-bydosenumber_grouped_2023-12-08_22-15.csv"
                 }
             ],
             "mb": [
                 {
-                    "date_start": "2022-04-02",
+                    "date_start": "",
                     "date_end": "2022-05-22",
-                    "note": "There is a gap in MB updates between 2022-04-02 and 2022-05-22. This is because the PHAC time series was inaccurate and thus excluded prior to 2022-05-22, but the MB time series dataset used in its place ended on 2022-03-31 (reported as 2022-04-02 in this dataset), leaving a gap. A significant revision of MB's vaccination data was also completed on 2022-05-22, so there may be anomalous values on this date since no retroactive corrections were available.",
-                    "source": "https://health-infobase.canada.ca/covid-19/vaccine-administration/"
+                    "note": "After a one-day forward shift, MB's historical series ends on 2022-03-31. We carry the last Sunday counts (2022-03-27) forward through 2022-05-21. PHAC reported misclassification by dose number through 2022-05-08. We use its revised counts from 2022-05-22. The change on that date may be anomalous because earlier counts could not be corrected.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2023-12-18/vaccination-coverage-dataAvailability.csv"
+                }
+            ],
+            "nt": [
+                {
+                    "date_start": "2023-12-03",
+                    "date_end": "2023-12-03",
+                    "note": "The cumulative third-dose count fell by 99, from 20,614 to 20,515. The net change includes downward revisions to previously reported product counts.",
+                    "source": "https://archive.org/download/cc19da_194a0002-5ad1-4016-8788-e7a216216a92/cc19da_194a0002-5ad1-4016-8788-e7a216216a92.zip/vaccination-administration-bydosenumber_grouped_2023-12-08_22-15.csv"
+                }
+            ],
+            "qc": [
+                {
+                    "date_start": "",
+                    "date_end": "2023-12-31",
+                    "note": "MSSS counts doses administered in QC (RSS99) by vaccination date, subject to retrospective revisions. We sample these provincial data weekly through 2023-12-31.",
+                    "source": "https://www.donneesquebec.ca/recherche/dataset/9cb41c6c-a925-4185-94c7-ce03734f8dff/resource/2c4e7e38-4738-4174-8e35-268152ca909e/download/listevariables_notesmetho_vaccination_20220622.pdf"
                 }
             ]
         }
@@ -1355,22 +1491,44 @@
             "pt": "pt",
             "hr": "na"
         },
-        "general_notes": "Data reported on Saturdays.",
+        "general_notes": "Dose numbers follow a person's vaccination history across COVID-19 vaccine formulations. We sample weekly on Saturdays through 2022-01-22 and Sundays from 2022-01-30. This eight-day interval skips 2022-01-29. PHAC moved from weekly reporting to intervals of 2, 4, 8 and 12 weeks. Its final update covers 2023-09-10 to 2023-12-03. Daily changes can span several weeks or include revisions. Vaccinations may continue while counts stay unchanged.",
         "data_notes": {
             "can": [
                 {
-                    "date_start": "2022-04-02",
+                    "date_start": "",
+                    "date_end": "2023-09-10",
+                    "note": "We sum provincial and territorial counts, using MSSS data in place of PHAC data for QC. Between PHAC reports, changes can reflect QC alone. The series ends on 2023-09-10, the last date with a comparable breakdown by dose for AB.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2023-12-18/vaccination-notes.csv"
+                },
+                {
+                    "date_start": "",
                     "date_end": "2022-05-22",
-                    "note": "A reporting gap in the MB vaccine administration dataset due excluded erroneous data may result in undercounted/anomalous values for the Canada-level dataset between 2022-04-02 and 2022-05-22.",
-                    "source": "https://health-infobase.canada.ca/covid-19/vaccine-administration/"
+                    "note": "Canadian counts exclude MB before 2022-05-22. The change on that date includes MB's first cumulative count and may include earlier vaccinations.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2023-12-18/vaccination-coverage-dataAvailability.csv"
+                }
+            ],
+            "ab": [
+                {
+                    "date_start": "2023-09-10",
+                    "date_end": "2023-09-10",
+                    "note": "AB's breakdown by dose ends on 2023-09-10. The next report lists 651,299 of 652,182 new XBB.1.5 doses as first doses. This appears inconsistent with lifetime dose order. Only the estimated total extends to 2023-12-03.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2023-12-18/vaccination-notes.csv; https://archive.org/download/cc19da_194a0002-5ad1-4016-8788-e7a216216a92/cc19da_194a0002-5ad1-4016-8788-e7a216216a92.zip/vaccination-administration-bydosenumber_grouped_2023-12-08_22-15.csv"
                 }
             ],
             "mb": [
                 {
                     "date_start": "",
                     "date_end": "2022-05-22",
-                    "note": "Due to an issue in the PHAC time series for MB that was fixed on 2022-05-22, this value has been excluded prior to 2022-05-22.",
-                    "source": "https://health-infobase.canada.ca/covid-19/vaccine-administration/"
+                    "note": "MB's historical dataset covers only the first three doses. PHAC reported misclassification by dose number through 2022-05-08. We use PHAC's revised counts from 2022-05-22, with no retrospective correction for earlier dates.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2023-12-18/vaccination-coverage-dataAvailability.csv"
+                }
+            ],
+            "qc": [
+                {
+                    "date_start": "",
+                    "date_end": "2023-12-31",
+                    "note": "MSSS counts doses administered in QC (RSS99) by vaccination date, subject to retrospective revisions. We sample these provincial data weekly through 2023-12-31.",
+                    "source": "https://www.donneesquebec.ca/recherche/dataset/9cb41c6c-a925-4185-94c7-ce03734f8dff/resource/2c4e7e38-4738-4174-8e35-268152ca909e/download/listevariables_notesmetho_vaccination_20220622.pdf"
                 }
             ]
         }
@@ -1385,22 +1543,44 @@
             "pt": "pt",
             "hr": "na"
         },
-        "general_notes": "Data reported on Saturdays.",
+        "general_notes": "Dose numbers follow a person's vaccination history across COVID-19 vaccine formulations. Each fifth or subsequent dose counts separately, so one person can contribute more than once. We sample weekly on Saturdays through 2022-01-22 and Sundays from 2022-01-30. This eight-day interval skips 2022-01-29. PHAC moved from weekly reporting to intervals of 2, 4, 8 and 12 weeks. Its final update covers 2023-09-10 to 2023-12-03. Daily changes can span several weeks or include revisions. Vaccinations may continue while counts stay unchanged.",
         "data_notes": {
             "can": [
                 {
-                    "date_start": "2022-04-02",
+                    "date_start": "",
+                    "date_end": "2023-09-10",
+                    "note": "We sum provincial and territorial counts, using MSSS data in place of PHAC data for QC. Between PHAC reports, changes can reflect QC alone. The series ends on 2023-09-10, the last date with a comparable breakdown by dose for AB.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2023-12-18/vaccination-notes.csv"
+                },
+                {
+                    "date_start": "",
                     "date_end": "2022-05-22",
-                    "note": "A reporting gap in the MB vaccine administration dataset due excluded erroneous data may result in undercounted/anomalous values for the Canada-level dataset between 2022-04-02 and 2022-05-22.",
-                    "source": "https://health-infobase.canada.ca/covid-19/vaccine-administration/"
+                    "note": "Canadian counts exclude MB before 2022-05-22. The change on that date includes MB's first cumulative count and may include earlier vaccinations.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2023-12-18/vaccination-coverage-dataAvailability.csv"
+                }
+            ],
+            "ab": [
+                {
+                    "date_start": "2023-09-10",
+                    "date_end": "2023-09-10",
+                    "note": "AB's breakdown by dose ends on 2023-09-10. The next report lists 651,299 of 652,182 new XBB.1.5 doses as first doses. This appears inconsistent with lifetime dose order. Only the estimated total extends to 2023-12-03.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2023-12-18/vaccination-notes.csv; https://archive.org/download/cc19da_194a0002-5ad1-4016-8788-e7a216216a92/cc19da_194a0002-5ad1-4016-8788-e7a216216a92.zip/vaccination-administration-bydosenumber_grouped_2023-12-08_22-15.csv"
                 }
             ],
             "mb": [
                 {
                     "date_start": "",
                     "date_end": "2022-05-22",
-                    "note": "Due to an issue in the PHAC time series for MB that was fixed on 2022-05-22, this value has been excluded prior to 2022-05-22.",
-                    "source": "https://health-infobase.canada.ca/covid-19/vaccine-administration/"
+                    "note": "MB's historical dataset covers only the first three doses. PHAC reported misclassification by dose number through 2022-05-08. We use PHAC's revised counts from 2022-05-22, with no retrospective correction for earlier dates.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2023-12-18/vaccination-coverage-dataAvailability.csv"
+                }
+            ],
+            "qc": [
+                {
+                    "date_start": "",
+                    "date_end": "2023-12-31",
+                    "note": "MSSS counts doses administered in QC (RSS99) by vaccination date, subject to retrospective revisions. We sample these provincial data weekly through 2023-12-31.",
+                    "source": "https://www.donneesquebec.ca/recherche/dataset/9cb41c6c-a925-4185-94c7-ce03734f8dff/resource/2c4e7e38-4738-4174-8e35-268152ca909e/download/listevariables_notesmetho_vaccination_20220622.pdf"
                 }
             ]
         }

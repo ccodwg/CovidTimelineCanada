@@ -101,6 +101,8 @@ The "date" value in this dataset generally corresponds to some version of "repor
 
 New Brunswick deaths are a retrospective exception to the report-date convention. We use the date of death through August 26, 2023 and the Saturday ending each week of death from August 27, 2023. Canadian totals combine jurisdiction-specific date conventions. See the [death data notes](docs/values/values.json) and the [alternative New Brunswick reporting history](extra_data/nb_deaths/README.md).
 
+For vaccine administration, we sample cumulative counts on Saturdays through January 22, 2022 and Sundays beginning January 30, 2022. We use Quebec's vaccination dates without shifting them forward. Alberta and Canada have data by dose number through September 10, 2023 and totals through December 3, including an incomplete estimate for Alberta. The other provinces and territories have data through December 3, except Quebec, which continues through December 31. See the [vaccine administration notes](docs/values/values.json).
+
 The `CovidTimelineCanada` dataset excludes recovered and active cases, as regions ceased reporting these values, and they provided little additional value beyond the case and death numbers.
 
 The data in this repository are updated several times per day by [`Covid19CanadaBot`](https://github.com/ccodwg/Covid19CanadaBot).

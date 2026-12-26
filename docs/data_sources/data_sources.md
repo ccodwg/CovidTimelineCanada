@@ -166,21 +166,21 @@
 <details>
 <summary><b>Vaccine administration</b></summary>
 
-| P/T   | Data sources                                                                                                                                            |
-|:------|:--------------------------------------------------------------------------------------------------------------------------------------------------------|
-| AB    | - CCODWG Covid19Canada dataset (2020-12-19–2020-12-19)<br>- Public Health Agency of Canada vaccination administration (2020-12-19–2023-12-02)           |
-| BC    | - Public Health Agency of Canada vaccination administration (2020-12-19–2023-12-02)                                                                     |
-| MB    | - Manitoba vaccine dashboard time series (2020-12-19–2022-03-26)<br>- Public Health Agency of Canada vaccination administration (2022-05-28–2023-12-02) |
-| NB    | - CCODWG Covid19Canada dataset (2020-12-19–2020-12-19)<br>- Public Health Agency of Canada vaccination administration (2020-12-19–2023-12-02)           |
-| NL    | - Public Health Agency of Canada vaccination administration (2020-12-19–2023-12-02)                                                                     |
-| NS    | - Public Health Agency of Canada vaccination administration (2020-12-19–2023-12-02)                                                                     |
-| NT    | - Public Health Agency of Canada vaccination administration (2020-12-19–2023-12-02)                                                                     |
-| NU    | - Public Health Agency of Canada vaccination administration (2020-12-19–2023-12-02)                                                                     |
-| ON    | - Ontario vaccine data by age CSV (2020-12-19–2021-01-09)<br>- Public Health Agency of Canada vaccination administration (2021-01-16–2023-12-02)        |
-| PE    | - CCODWG Covid19Canada dataset (2020-12-19–2020-12-19)<br>- Public Health Agency of Canada vaccination administration (2020-12-19–2023-12-02)           |
-| QC    | - MSSS vaccine administration CSV (2020-12-19–2023-12-02)                                                                                               |
-| SK    | - Public Health Agency of Canada vaccination administration (2020-12-19–2023-12-02)                                                                     |
-| YT    | - Public Health Agency of Canada vaccination administration (2020-12-19–2023-12-02)                                                                     |
+| P/T   | Data sources                                                                                                                                                                                                                                                          |
+|:------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| AB    | - CCODWG Covid19Canada dataset (2020-12-19–2020-12-19)<br>- Public Health Agency of Canada vaccination administration (by dose) (2020-12-19–2023-09-10)<br>- Public Health Agency of Canada vaccination administration (estimated total only) (2023-12-03–2023-12-03) |
+| BC    | - Public Health Agency of Canada vaccination administration (2020-12-19–2023-12-03)                                                                                                                                                                                   |
+| MB    | - Manitoba vaccine dashboard time series (2020-12-19–2022-03-27)<br>- Public Health Agency of Canada vaccination administration (2022-05-22–2023-12-03)                                                                                                               |
+| NB    | - CCODWG Covid19Canada dataset (2020-12-19–2020-12-19)<br>- Public Health Agency of Canada vaccination administration (2020-12-19–2023-12-03)                                                                                                                         |
+| NL    | - Public Health Agency of Canada vaccination administration (2020-12-19–2023-12-03)                                                                                                                                                                                   |
+| NS    | - Public Health Agency of Canada vaccination administration (2020-12-19–2023-12-03)                                                                                                                                                                                   |
+| NT    | - Public Health Agency of Canada vaccination administration (2020-12-19–2023-12-03)                                                                                                                                                                                   |
+| NU    | - Public Health Agency of Canada vaccination administration (2020-12-19–2023-12-03)                                                                                                                                                                                   |
+| ON    | - Ontario vaccine data by age CSV (2020-12-19–2021-01-09)<br>- Public Health Agency of Canada vaccination administration (2021-01-16–2023-12-03)                                                                                                                      |
+| PE    | - CCODWG Covid19Canada dataset (2020-12-19–2020-12-19)<br>- Public Health Agency of Canada vaccination administration (2020-12-19–2023-12-03)                                                                                                                         |
+| QC    | - MSSS vaccine administration CSV (2020-12-19–2023-12-31)                                                                                                                                                                                                             |
+| SK    | - Public Health Agency of Canada vaccination administration (2020-12-19–2023-12-03)                                                                                                                                                                                   |
+| YT    | - Public Health Agency of Canada vaccination administration (2020-12-19–2023-12-03)                                                                                                                                                                                   |
 </details>
 
 <details>
