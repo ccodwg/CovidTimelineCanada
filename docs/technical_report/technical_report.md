@@ -44,7 +44,11 @@ includes all such substitutions:
 
 Case data:
 
-- NB: 2022-12-17 onward
+- NB uses daily COVIDWATCH case counts from 2022-08-28 through
+  2023-08-26, then revised weekly Respiratory Watch counts on Saturdays
+  from 2023-09-02 through 2023-12-30. The provincial total carries
+  forward between reports, including 2023-08-27 through 2023-09-01.
+  Regional counts retain their original reporting periods.
 - SK: 2022-02-12 onward
 
 Death data:
@@ -53,8 +57,9 @@ Death data:
 - ON: 2020-03-01 onward
 - SK: 2022-02-12 onward
 
-For more details, see this [GitHub
-issue](https://github.com/ccodwg/CovidTimelineCanada/issues/120).
+See the [data notes](../values/values.json) for details and this [GitHub
+issue](https://github.com/ccodwg/CovidTimelineCanada/issues/120) for
+background.
 
 ### Hospital/ICU metrics
 
@@ -65,6 +70,13 @@ number is available. Often, only one number is reported, and which
 number it is may differ over time. Metadata will be added to distinguish
 where this occurs. An extra dataset will also be added to included the
 decomposed hospital/ICU numbers, where available.
+
+In New Brunswick, daily COVIDWATCH counts from 2023-01-22 through
+2023-08-26 cover patients admitted for COVID-19. From 2023-08-27,
+Respiratory Watch also includes incidental infections that meet its
+laboratory confirmation criteria. This limits comparisons across the
+change. We use revised weekly hospital admissions and retain
+reporting-period changes in seasonal totals for ICU admissions.
 
 In cases where hospital/ICU admissions are reported cumulatively but the
 time series does not start at the beginning, the first “daily value”

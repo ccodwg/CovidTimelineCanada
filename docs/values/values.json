@@ -63,6 +63,20 @@
                     "source": "https://web.archive.org/web/20231204225226/https://bccdc.shinyapps.io/respiratory_covid_sitrep/ (Definitions)"
                 }
             ],
+            "nb": [
+                {
+                    "date_start": "2022-08-28",
+                    "date_end": "2023-08-26",
+                    "note": "We extracted daily provincial PCR case counts by report date from Figure 1 of the final COVIDWATCH report. Regional counts retain their original reporting-period end dates. The provincial total can differ from the sum of regional counts between reports but agrees at every period end. Access to PCR testing was restricted, and public self-booking ended on April 1, 2023.",
+                    "source": "https://www.gnb.ca/content/dam/GNB3/t/ls/hea/covid/covid-report-2023-weeks-30-34.pdf (Figure 1, p. 3 and Table 4, p. 10); https://nanb.nb.ca/media/documents/2023-03-23-REVISED-Memo_REVISEE-NOTE-Change-in-Testing-Pathways-EN_FR.pdf (pp. 1–2)"
+                },
+                {
+                    "date_start": "2023-08-27",
+                    "date_end": "2023-12-30",
+                    "note": "We extracted revised weekly provincial case counts from Figure 1 of the final 2023–24 Respiratory Watch report. Cases are assigned to the Saturday ending the week in which laboratory confirmation was received. Regional counts retain the original reporting periods and may differ because of retrospective revisions and combined weeks. On December 30, 2023, the provincial cumulative count exceeds the sum of regional counts by one case.",
+                    "source": "https://www.gnb.ca/content/dam/GNB3/t/ls/hea/respiratory-report-2023-24-week-31-34.pdf (Figure 1, p. 4); https://www.gnb.ca/content/dam/GNB3/t/ls/hea/Respiratory-Report-2023-24_Week-50-52.pdf (Table 2, p. 6)"
+                }
+            ],
             "ns": [
                 {
                     "date_start": "2023-09-30",
@@ -718,6 +732,18 @@
                     "date_end": "",
                     "note": "The hospital admissions time series begins on 2022-04-02 but includes cumulative values to the beginning of the pandemic; the first daily value is censored because the change for that date is unknown.",
                     "source": "https://web.archive.org/web/20220405174334/https://www2.gnb.ca/content/dam/gnb/Departments/eco-bce/Promo/covid-19/report-rapport/March27toApril2-2022.pdf"
+                },
+                {
+                    "date_start": "2023-01-22",
+                    "date_end": "2023-08-26",
+                    "note": "We switched from reporting-period totals to daily counts from Figure 4 of the final COVIDWATCH report. Hospital admissions include ICU admissions and count only patients admitted for COVID-19. Counts use the later of the admission and report dates. ICU status does not establish the date of transfer to ICU.",
+                    "source": "https://www.gnb.ca/content/dam/GNB3/t/ls/hea/covid/covid-report-2023-weeks-30-34.pdf (Figure 4, p. 5 and definitions, p. 11)"
+                },
+                {
+                    "date_start": "2023-08-27",
+                    "date_end": "2023-12-30",
+                    "note": "Respiratory Watch includes patients with laboratory confirmation of COVID-19 within 14 days before admission, on admission or during the hospital stay. It uses the later of the admission and test result dates. Incidental infections can now qualify, limiting comparisons with earlier counts. We assign revised weekly counts from Figure 5 of the final 2023–24 report to the Saturday ending each week. Hospital admissions include ICU admissions.",
+                    "source": "https://www.gnb.ca/content/dam/GNB3/t/ls/hea/respiratory-report-2023-24-week-31-34.pdf (Figure 5, p. 7 and Appendix A, p. 14)"
                 }
             ],
             "nl": [
@@ -899,6 +925,18 @@
                     "date_end": "",
                     "note": "The ICU admissions time series begins on 2022-04-02 but includes cumulative values to the beginning of the pandemic; the first daily value is censored because the change for that date is unknown.",
                     "source": "https://web.archive.org/web/20220405174334/https://www2.gnb.ca/content/dam/gnb/Departments/eco-bce/Promo/covid-19/report-rapport/March27toApril2-2022.pdf"
+                },
+                {
+                    "date_start": "2023-01-22",
+                    "date_end": "2023-08-26",
+                    "note": "We switched from reporting-period totals to daily counts from Figure 4 of the final COVIDWATCH report. Hospital admissions for COVID-19 include patients who occupied an ICU bed. We count this subset as ICU admissions. Counts use the later of the hospital admission and report dates, which may differ from the date of transfer to ICU.",
+                    "source": "https://www.gnb.ca/content/dam/GNB3/t/ls/hea/covid/covid-report-2023-weeks-30-34.pdf (Figure 4, p. 5 and definitions, p. 11)"
+                },
+                {
+                    "date_start": "2023-08-27",
+                    "date_end": "2023-12-30",
+                    "note": "Respiratory Watch counts ICU admissions with laboratory confirmation of COVID-19 within 14 days before admission, on admission or during the hospital stay. It uses the later of the admission and test result dates. Incidental infections can now qualify, limiting comparisons with earlier counts. Changes in seasonal cumulative totals may include earlier revisions. We record each change at the end of the reporting period, which can span multiple weeks. The increase of 10 on December 30, 2023, covers three weeks.",
+                    "source": "https://www.gnb.ca/content/dam/GNB3/t/ls/hea/Respiratory-Report-2023-24_Week-49.pdf (Table 1, p. 3); https://www.gnb.ca/content/dam/GNB3/t/ls/hea/Respiratory-Report-2023-24_Week-50-52.pdf (Table 1, p. 3 and Appendix A, p. 14)"
                 }
             ],
             "nl": [
