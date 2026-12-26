@@ -450,10 +450,16 @@
             ],
             "bc": [
                 {
-                    "date_start": "",
-                    "date_end": "",
-                    "note": "Seemingly erroneous values have been removed on the following dates: 2021-04-01, 2021-05-05, 2022-04-28, 2022-08-18.",
-                    "source": ""
+                    "date_start": "2021-03-13",
+                    "date_end": "2023-04-20",
+                    "note": "We date each six-entry dashboard snapshot in Vancouver time. This separates reports that shared a UTC date in April and May 2021. For 85 reports from November 8, 2021 through March 11, 2022, midnight UTC fell on the previous afternoon in B.C. We use the corrected issues for April 28 and August 18, 2022 and carry counts forward between reports.",
+                    "source": "https://archive.org/download/cc19da_91367e1d-8b79-422c-b314-9b3441ba4f42/cc19da_91367e1d-8b79-422c-b314-9b3441ba4f42.zip"
+                },
+                {
+                    "date_start": "2022-07-28",
+                    "date_end": "2022-07-28",
+                    "note": "By 7:04 p.m. PDT on July 28, the archived dashboard showed 401 hospital patients and 35 ICU patients despite a July 29 timestamp. We use July 28 as the report date. The census date remains unconfirmed.",
+                    "source": "https://archive.org/download/cc19da_91367e1d-8b79-422c-b314-9b3441ba4f42/cc19da_91367e1d-8b79-422c-b314-9b3441ba4f42.zip/COVID19_Cases_by_BC_Health_Authority_2022-07-28_22-04.json"
                 },
                 {
                     "date_start": "",
@@ -661,6 +667,56 @@
                     "source": "https://github.com/ccodwg/CovidTimelineCanada/blob/main/extra_data/can_occupancy/can_occupancy.csv; https://github.com/ccodwg/CovidTimelineCanada/blob/1581b46796e28cd589b28391f7a65ffa5f5eadac/data/can/icu_can.csv; https://github.com/ccodwg/CovidTimelineCanada/blob/6ad61d68c49b81427c45b7e9676276ae76a87fb6/data/can/icu_can.csv"
                 }
             ],
+            "bc": [
+                {
+                    "date_start": "2020-03-27",
+                    "date_end": "2020-03-27",
+                    "note": "Only hospital occupancy was reported on this date, so the ICU occupancy value was carried forward from the previous day.",
+                    "source": "https://web.archive.org/web/20200328023631/https://news.gov.bc.ca/releases/2020EMBC0014-000582"
+                },
+                {
+                    "date_start": "2021-03-13",
+                    "date_end": "2023-04-20",
+                    "note": "We date each six-entry dashboard snapshot in Vancouver time. This separates reports that shared a UTC date in April and May 2021. For 85 reports from November 8, 2021 through March 11, 2022, midnight UTC fell on the previous afternoon in B.C. We use the corrected issues for April 28 and August 18, 2022 and carry counts forward between reports.",
+                    "source": "https://archive.org/download/cc19da_91367e1d-8b79-422c-b314-9b3441ba4f42/cc19da_91367e1d-8b79-422c-b314-9b3441ba4f42.zip"
+                },
+                {
+                    "date_start": "2022-03-01",
+                    "date_end": "2022-03-25",
+                    "note": "The dashboard omitted the Out of Canada ICU count on March 1 and March 25 only. We retained zero for both missing counts.",
+                    "source": "https://archive.org/download/cc19da_91367e1d-8b79-422c-b314-9b3441ba4f42/cc19da_91367e1d-8b79-422c-b314-9b3441ba4f42.zip/COVID19_Cases_by_BC_Health_Authority_2022-03-01_22-05.json; https://archive.org/download/cc19da_91367e1d-8b79-422c-b314-9b3441ba4f42/cc19da_91367e1d-8b79-422c-b314-9b3441ba4f42.zip/COVID19_Cases_by_BC_Health_Authority_2022-03-25_22-04.json"
+                },
+                {
+                    "date_start": "2022-07-28",
+                    "date_end": "2022-07-28",
+                    "note": "By 7:04 p.m. PDT on July 28, the archived dashboard showed 401 hospital patients and 35 ICU patients despite a July 29 timestamp. We use July 28 as the report date. The census date remains unconfirmed.",
+                    "source": "https://archive.org/download/cc19da_91367e1d-8b79-422c-b314-9b3441ba4f42/cc19da_91367e1d-8b79-422c-b314-9b3441ba4f42.zip/COVID19_Cases_by_BC_Health_Authority_2022-07-28_22-04.json"
+                },
+                {
+                    "date_start": "",
+                    "date_end": "",
+                    "note": "'Data sources and definitions have changed over time during as a result of system transitions. Most recently as of April 23, 2023, the surveillance system has been updated to capture potential reinfection episodes in addition to first-time episodes. Therefore, severe outcome measures (e.g. hospitalizations, critical care admissions, and deaths) and cases should not be compared across system transitions.'",
+                    "source": "https://web.archive.org/web/20231204225226/https://bccdc.shinyapps.io/respiratory_covid_sitrep/ (Data notes)"
+                },
+                {
+                    "date_start": "",
+                    "date_end": "2022-03-31",
+                    "note": "'Any person with a COVID-19 related hospitalization and an admission to the intensive care unit.'",
+                    "source": "https://web.archive.org/web/20231204225226/https://bccdc.shinyapps.io/respiratory_covid_sitrep/ (Definitions)"
+                },
+                {
+                    "date_start": "2022-04-01",
+                    "date_end": "2023-04-22",
+                    "note": "'Any individual hospitalized (see above) and admitted to critical care (Intensive Care Unit, High Acuity Unit, or critical care surge beds) during that hospitalization.'",
+                    "source": "https://web.archive.org/web/20231204225226/https://bccdc.shinyapps.io/respiratory_covid_sitrep/ (Definitions)"
+                },
+                {
+                    "date_start": "2023-04-23",
+                    "date_end": "",
+                    "note": "'Any individual hospitalized (see above) and admitted to critical care (Intensive Care Unit, High Acuity Unit, or critical care surge beds) during that hospitalization.'",
+                    "source": "https://web.archive.org/web/20231204225226/https://bccdc.shinyapps.io/respiratory_covid_sitrep/ (Definitions)"
+                }
+            ],
             "nl": [
                 {
                     "date_start": "2021-02-04",
@@ -712,44 +768,6 @@
                 "date_end": "",
                 "note": "Source dataset reported ICU occupancy both 'for' and 'with' COVID-19. We only report  ICU occupancy 'with' COVID-19.",
                 "source": "https://web.archive.org/web/20230802213642/https://www.alberta.ca/stats/covid-19-alberta-statistics.htm#severe-outcomes"
-            }
-        ],
-        "bc": [
-            {
-                "date_start": "2020-03-27",
-                "date_end": "2020-03-27",
-                "note": "Only hospital occupancy was reported on this date, so the ICU occupancy value was carried forward from the previous day.",
-                "source": "https://web.archive.org/web/20200328023631/https://news.gov.bc.ca/releases/2020EMBC0014-000582"
-            },
-            {
-                "date_start": "",
-                "date_end": "",
-                "note": "Seemingly erroneous values have been removed on the following dates: 2020-04-01, 2021-05-05, 2022-04-28, 2022-08-18.",
-                "source": ""
-            },
-            {
-                "date_start": "",
-                "date_end": "",
-                "note": "'Data sources and definitions have changed over time during as a result of system transitions. Most recently as of April 23, 2023, the surveillance system has been updated to capture potential reinfection episodes in addition to first-time episodes. Therefore, severe outcome measures (e.g. hospitalizations, critical care admissions, and deaths) and cases should not be compared across system transitions.'",
-                "source": "https://web.archive.org/web/20231204225226/https://bccdc.shinyapps.io/respiratory_covid_sitrep/ (Data notes)"
-            },
-            {
-                "date_start": "",
-                "date_end": "2022-03-31",
-                "note": "'Any person with a COVID-19 related hospitalization and an admission to the intensive care unit.'",
-                "source": "https://web.archive.org/web/20231204225226/https://bccdc.shinyapps.io/respiratory_covid_sitrep/ (Definitions)"
-            },
-            {
-                "date_start": "2022-04-01",
-                "date_end": "2023-04-22",
-                "note": "'Any individual hospitalized (see above) and admitted to critical care (Intensive Care Unit, High Acuity Unit, or critical care surge beds) during that hospitalization.'",
-                "source": "https://web.archive.org/web/20231204225226/https://bccdc.shinyapps.io/respiratory_covid_sitrep/ (Definitions)"
-            },
-            {
-                "date_start": "2023-04-23",
-                "date_end": "",
-                "note": "'Any individual hospitalized (see above) and admitted to critical care (Intensive Care Unit, High Acuity Unit, or critical care surge beds) during that hospitalization.'",
-                "source": "https://web.archive.org/web/20231204225226/https://bccdc.shinyapps.io/respiratory_covid_sitrep/ (Definitions)"
             }
         ],
         "mb": [

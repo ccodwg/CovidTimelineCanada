@@ -107,23 +107,17 @@
 "hospitalizations","BC","Out of Canada",2021-03-30,0
 "hospitalizations","BC","Vancouver Coastal",2021-03-30,80
 "hospitalizations","BC","Vancouver Island",2021-03-30,13
-"hospitalizations","BC","Fraser",2021-03-31,170
-"hospitalizations","BC","Interior",2021-03-31,17
-"hospitalizations","BC","Northern",2021-03-31,32
+"hospitalizations","BC","Fraser",2021-03-31,154
+"hospitalizations","BC","Interior",2021-03-31,15
+"hospitalizations","BC","Northern",2021-03-31,35
 "hospitalizations","BC","Out of Canada",2021-03-31,0
-"hospitalizations","BC","Vancouver Coastal",2021-03-31,80
+"hospitalizations","BC","Vancouver Coastal",2021-03-31,84
 "hospitalizations","BC","Vancouver Island",2021-03-31,13
-"hospitalizations","BC","Fraser",2021-04-01,154
 "hospitalizations","BC","Fraser",2021-04-01,153
-"hospitalizations","BC","Interior",2021-04-01,15
 "hospitalizations","BC","Interior",2021-04-01,16
-"hospitalizations","BC","Northern",2021-04-01,35
 "hospitalizations","BC","Northern",2021-04-01,30
 "hospitalizations","BC","Out of Canada",2021-04-01,0
-"hospitalizations","BC","Out of Canada",2021-04-01,0
 "hospitalizations","BC","Vancouver Coastal",2021-04-01,84
-"hospitalizations","BC","Vancouver Coastal",2021-04-01,84
-"hospitalizations","BC","Vancouver Island",2021-04-01,13
 "hospitalizations","BC","Vancouver Island",2021-04-01,13
 "hospitalizations","BC","Fraser",2021-04-02,153
 "hospitalizations","BC","Interior",2021-04-02,16
@@ -317,13 +311,12 @@
 "hospitalizations","BC","Out of Canada",2021-05-03,0
 "hospitalizations","BC","Vancouver Coastal",2021-05-03,126
 "hospitalizations","BC","Vancouver Island",2021-05-03,15
-"hospitalizations","BC","Fraser",2021-05-04,289
+"hospitalizations","BC","Fraser",2021-05-04,297
 "hospitalizations","BC","Interior",2021-05-04,30
 "hospitalizations","BC","Northern",2021-05-04,15
 "hospitalizations","BC","Out of Canada",2021-05-04,0
 "hospitalizations","BC","Vancouver Coastal",2021-05-04,128
 "hospitalizations","BC","Vancouver Island",2021-05-04,16
-"hospitalizations","BC","Fraser",2021-05-05,297
 "hospitalizations","BC","Fraser",2021-05-05,300
 "hospitalizations","BC","Interior",2021-05-05,30
 "hospitalizations","BC","Northern",2021-05-05,13
@@ -1446,36 +1439,36 @@
 "hospitalizations","BC","Out of Canada",2021-11-07,0
 "hospitalizations","BC","Vancouver Coastal",2021-11-07,68
 "hospitalizations","BC","Vancouver Island",2021-11-07,68
-"hospitalizations","BC","Fraser",2021-11-08,181
-"hospitalizations","BC","Interior",2021-11-08,62
-"hospitalizations","BC","Northern",2021-11-08,62
+"hospitalizations","BC","Fraser",2021-11-08,176
+"hospitalizations","BC","Interior",2021-11-08,66
+"hospitalizations","BC","Northern",2021-11-08,48
 "hospitalizations","BC","Out of Canada",2021-11-08,0
-"hospitalizations","BC","Vancouver Coastal",2021-11-08,68
-"hospitalizations","BC","Vancouver Island",2021-11-08,68
-"hospitalizations","BC","Fraser",2021-11-09,176
+"hospitalizations","BC","Vancouver Coastal",2021-11-08,56
+"hospitalizations","BC","Vancouver Island",2021-11-08,61
+"hospitalizations","BC","Fraser",2021-11-09,181
 "hospitalizations","BC","Interior",2021-11-09,66
-"hospitalizations","BC","Northern",2021-11-09,48
+"hospitalizations","BC","Northern",2021-11-09,58
 "hospitalizations","BC","Out of Canada",2021-11-09,0
-"hospitalizations","BC","Vancouver Coastal",2021-11-09,56
-"hospitalizations","BC","Vancouver Island",2021-11-09,61
-"hospitalizations","BC","Fraser",2021-11-10,181
-"hospitalizations","BC","Interior",2021-11-10,66
-"hospitalizations","BC","Northern",2021-11-10,58
+"hospitalizations","BC","Vancouver Coastal",2021-11-09,57
+"hospitalizations","BC","Vancouver Island",2021-11-09,64
+"hospitalizations","BC","Fraser",2021-11-10,161
+"hospitalizations","BC","Interior",2021-11-10,71
+"hospitalizations","BC","Northern",2021-11-10,59
 "hospitalizations","BC","Out of Canada",2021-11-10,0
-"hospitalizations","BC","Vancouver Coastal",2021-11-10,57
-"hospitalizations","BC","Vancouver Island",2021-11-10,64
+"hospitalizations","BC","Vancouver Coastal",2021-11-10,51
+"hospitalizations","BC","Vancouver Island",2021-11-10,62
 "hospitalizations","BC","Fraser",2021-11-11,161
 "hospitalizations","BC","Interior",2021-11-11,71
 "hospitalizations","BC","Northern",2021-11-11,59
 "hospitalizations","BC","Out of Canada",2021-11-11,0
 "hospitalizations","BC","Vancouver Coastal",2021-11-11,51
 "hospitalizations","BC","Vancouver Island",2021-11-11,62
-"hospitalizations","BC","Fraser",2021-11-12,161
-"hospitalizations","BC","Interior",2021-11-12,71
-"hospitalizations","BC","Northern",2021-11-12,59
+"hospitalizations","BC","Fraser",2021-11-12,147
+"hospitalizations","BC","Interior",2021-11-12,66
+"hospitalizations","BC","Northern",2021-11-12,62
 "hospitalizations","BC","Out of Canada",2021-11-12,0
-"hospitalizations","BC","Vancouver Coastal",2021-11-12,51
-"hospitalizations","BC","Vancouver Island",2021-11-12,62
+"hospitalizations","BC","Vancouver Coastal",2021-11-12,49
+"hospitalizations","BC","Vancouver Island",2021-11-12,60
 "hospitalizations","BC","Fraser",2021-11-13,147
 "hospitalizations","BC","Interior",2021-11-13,66
 "hospitalizations","BC","Northern",2021-11-13,62
@@ -1488,36 +1481,36 @@
 "hospitalizations","BC","Out of Canada",2021-11-14,0
 "hospitalizations","BC","Vancouver Coastal",2021-11-14,49
 "hospitalizations","BC","Vancouver Island",2021-11-14,60
-"hospitalizations","BC","Fraser",2021-11-15,147
-"hospitalizations","BC","Interior",2021-11-15,66
-"hospitalizations","BC","Northern",2021-11-15,62
+"hospitalizations","BC","Fraser",2021-11-15,130
+"hospitalizations","BC","Interior",2021-11-15,85
+"hospitalizations","BC","Northern",2021-11-15,55
 "hospitalizations","BC","Out of Canada",2021-11-15,0
 "hospitalizations","BC","Vancouver Coastal",2021-11-15,49
-"hospitalizations","BC","Vancouver Island",2021-11-15,60
-"hospitalizations","BC","Fraser",2021-11-16,130
+"hospitalizations","BC","Vancouver Island",2021-11-15,57
+"hospitalizations","BC","Fraser",2021-11-16,133
 "hospitalizations","BC","Interior",2021-11-16,85
-"hospitalizations","BC","Northern",2021-11-16,55
+"hospitalizations","BC","Northern",2021-11-16,42
 "hospitalizations","BC","Out of Canada",2021-11-16,0
 "hospitalizations","BC","Vancouver Coastal",2021-11-16,49
-"hospitalizations","BC","Vancouver Island",2021-11-16,57
-"hospitalizations","BC","Fraser",2021-11-17,133
-"hospitalizations","BC","Interior",2021-11-17,85
-"hospitalizations","BC","Northern",2021-11-17,42
+"hospitalizations","BC","Vancouver Island",2021-11-16,58
+"hospitalizations","BC","Fraser",2021-11-17,136
+"hospitalizations","BC","Interior",2021-11-17,90
+"hospitalizations","BC","Northern",2021-11-17,47
 "hospitalizations","BC","Out of Canada",2021-11-17,0
-"hospitalizations","BC","Vancouver Coastal",2021-11-17,49
-"hospitalizations","BC","Vancouver Island",2021-11-17,58
-"hospitalizations","BC","Fraser",2021-11-18,136
-"hospitalizations","BC","Interior",2021-11-18,90
-"hospitalizations","BC","Northern",2021-11-18,47
+"hospitalizations","BC","Vancouver Coastal",2021-11-17,52
+"hospitalizations","BC","Vancouver Island",2021-11-17,54
+"hospitalizations","BC","Fraser",2021-11-18,131
+"hospitalizations","BC","Interior",2021-11-18,82
+"hospitalizations","BC","Northern",2021-11-18,43
 "hospitalizations","BC","Out of Canada",2021-11-18,0
-"hospitalizations","BC","Vancouver Coastal",2021-11-18,52
-"hospitalizations","BC","Vancouver Island",2021-11-18,54
-"hospitalizations","BC","Fraser",2021-11-19,131
-"hospitalizations","BC","Interior",2021-11-19,82
-"hospitalizations","BC","Northern",2021-11-19,43
+"hospitalizations","BC","Vancouver Coastal",2021-11-18,48
+"hospitalizations","BC","Vancouver Island",2021-11-18,51
+"hospitalizations","BC","Fraser",2021-11-19,128
+"hospitalizations","BC","Interior",2021-11-19,83
+"hospitalizations","BC","Northern",2021-11-19,42
 "hospitalizations","BC","Out of Canada",2021-11-19,0
-"hospitalizations","BC","Vancouver Coastal",2021-11-19,48
-"hospitalizations","BC","Vancouver Island",2021-11-19,51
+"hospitalizations","BC","Vancouver Coastal",2021-11-19,53
+"hospitalizations","BC","Vancouver Island",2021-11-19,52
 "hospitalizations","BC","Fraser",2021-11-20,128
 "hospitalizations","BC","Interior",2021-11-20,83
 "hospitalizations","BC","Northern",2021-11-20,42
@@ -1530,36 +1523,36 @@
 "hospitalizations","BC","Out of Canada",2021-11-21,0
 "hospitalizations","BC","Vancouver Coastal",2021-11-21,53
 "hospitalizations","BC","Vancouver Island",2021-11-21,52
-"hospitalizations","BC","Fraser",2021-11-22,128
-"hospitalizations","BC","Interior",2021-11-22,83
-"hospitalizations","BC","Northern",2021-11-22,42
+"hospitalizations","BC","Fraser",2021-11-22,117
+"hospitalizations","BC","Interior",2021-11-22,69
+"hospitalizations","BC","Northern",2021-11-22,48
 "hospitalizations","BC","Out of Canada",2021-11-22,0
-"hospitalizations","BC","Vancouver Coastal",2021-11-22,53
-"hospitalizations","BC","Vancouver Island",2021-11-22,52
-"hospitalizations","BC","Fraser",2021-11-23,117
+"hospitalizations","BC","Vancouver Coastal",2021-11-22,55
+"hospitalizations","BC","Vancouver Island",2021-11-22,48
+"hospitalizations","BC","Fraser",2021-11-23,120
 "hospitalizations","BC","Interior",2021-11-23,69
 "hospitalizations","BC","Northern",2021-11-23,48
 "hospitalizations","BC","Out of Canada",2021-11-23,0
-"hospitalizations","BC","Vancouver Coastal",2021-11-23,55
-"hospitalizations","BC","Vancouver Island",2021-11-23,48
-"hospitalizations","BC","Fraser",2021-11-24,120
-"hospitalizations","BC","Interior",2021-11-24,69
-"hospitalizations","BC","Northern",2021-11-24,48
+"hospitalizations","BC","Vancouver Coastal",2021-11-23,57
+"hospitalizations","BC","Vancouver Island",2021-11-23,51
+"hospitalizations","BC","Fraser",2021-11-24,111
+"hospitalizations","BC","Interior",2021-11-24,57
+"hospitalizations","BC","Northern",2021-11-24,42
 "hospitalizations","BC","Out of Canada",2021-11-24,0
 "hospitalizations","BC","Vancouver Coastal",2021-11-24,57
 "hospitalizations","BC","Vancouver Island",2021-11-24,51
-"hospitalizations","BC","Fraser",2021-11-25,111
-"hospitalizations","BC","Interior",2021-11-25,57
-"hospitalizations","BC","Northern",2021-11-25,42
+"hospitalizations","BC","Fraser",2021-11-25,103
+"hospitalizations","BC","Interior",2021-11-25,43
+"hospitalizations","BC","Northern",2021-11-25,43
 "hospitalizations","BC","Out of Canada",2021-11-25,0
-"hospitalizations","BC","Vancouver Coastal",2021-11-25,57
-"hospitalizations","BC","Vancouver Island",2021-11-25,51
-"hospitalizations","BC","Fraser",2021-11-26,103
-"hospitalizations","BC","Interior",2021-11-26,43
-"hospitalizations","BC","Northern",2021-11-26,43
+"hospitalizations","BC","Vancouver Coastal",2021-11-25,54
+"hospitalizations","BC","Vancouver Island",2021-11-25,52
+"hospitalizations","BC","Fraser",2021-11-26,99
+"hospitalizations","BC","Interior",2021-11-26,46
+"hospitalizations","BC","Northern",2021-11-26,38
 "hospitalizations","BC","Out of Canada",2021-11-26,0
-"hospitalizations","BC","Vancouver Coastal",2021-11-26,54
-"hospitalizations","BC","Vancouver Island",2021-11-26,52
+"hospitalizations","BC","Vancouver Coastal",2021-11-26,57
+"hospitalizations","BC","Vancouver Island",2021-11-26,51
 "hospitalizations","BC","Fraser",2021-11-27,99
 "hospitalizations","BC","Interior",2021-11-27,46
 "hospitalizations","BC","Northern",2021-11-27,38
@@ -1572,36 +1565,36 @@
 "hospitalizations","BC","Out of Canada",2021-11-28,0
 "hospitalizations","BC","Vancouver Coastal",2021-11-28,57
 "hospitalizations","BC","Vancouver Island",2021-11-28,51
-"hospitalizations","BC","Fraser",2021-11-29,99
-"hospitalizations","BC","Interior",2021-11-29,46
-"hospitalizations","BC","Northern",2021-11-29,38
+"hospitalizations","BC","Fraser",2021-11-29,88
+"hospitalizations","BC","Interior",2021-11-29,54
+"hospitalizations","BC","Northern",2021-11-29,48
 "hospitalizations","BC","Out of Canada",2021-11-29,0
-"hospitalizations","BC","Vancouver Coastal",2021-11-29,57
-"hospitalizations","BC","Vancouver Island",2021-11-29,51
-"hospitalizations","BC","Fraser",2021-11-30,88
+"hospitalizations","BC","Vancouver Coastal",2021-11-29,59
+"hospitalizations","BC","Vancouver Island",2021-11-29,54
+"hospitalizations","BC","Fraser",2021-11-30,91
 "hospitalizations","BC","Interior",2021-11-30,54
-"hospitalizations","BC","Northern",2021-11-30,48
+"hospitalizations","BC","Northern",2021-11-30,42
 "hospitalizations","BC","Out of Canada",2021-11-30,0
 "hospitalizations","BC","Vancouver Coastal",2021-11-30,59
 "hospitalizations","BC","Vancouver Island",2021-11-30,54
-"hospitalizations","BC","Fraser",2021-12-01,91
-"hospitalizations","BC","Interior",2021-12-01,54
-"hospitalizations","BC","Northern",2021-12-01,42
+"hospitalizations","BC","Fraser",2021-12-01,99
+"hospitalizations","BC","Interior",2021-12-01,53
+"hospitalizations","BC","Northern",2021-12-01,38
 "hospitalizations","BC","Out of Canada",2021-12-01,0
-"hospitalizations","BC","Vancouver Coastal",2021-12-01,59
-"hospitalizations","BC","Vancouver Island",2021-12-01,54
-"hospitalizations","BC","Fraser",2021-12-02,99
-"hospitalizations","BC","Interior",2021-12-02,53
+"hospitalizations","BC","Vancouver Coastal",2021-12-01,62
+"hospitalizations","BC","Vancouver Island",2021-12-01,49
+"hospitalizations","BC","Fraser",2021-12-02,90
+"hospitalizations","BC","Interior",2021-12-02,50
 "hospitalizations","BC","Northern",2021-12-02,38
 "hospitalizations","BC","Out of Canada",2021-12-02,0
-"hospitalizations","BC","Vancouver Coastal",2021-12-02,62
-"hospitalizations","BC","Vancouver Island",2021-12-02,49
-"hospitalizations","BC","Fraser",2021-12-03,90
-"hospitalizations","BC","Interior",2021-12-03,50
+"hospitalizations","BC","Vancouver Coastal",2021-12-02,61
+"hospitalizations","BC","Vancouver Island",2021-12-02,45
+"hospitalizations","BC","Fraser",2021-12-03,86
+"hospitalizations","BC","Interior",2021-12-03,47
 "hospitalizations","BC","Northern",2021-12-03,38
 "hospitalizations","BC","Out of Canada",2021-12-03,0
 "hospitalizations","BC","Vancouver Coastal",2021-12-03,61
-"hospitalizations","BC","Vancouver Island",2021-12-03,45
+"hospitalizations","BC","Vancouver Island",2021-12-03,44
 "hospitalizations","BC","Fraser",2021-12-04,86
 "hospitalizations","BC","Interior",2021-12-04,47
 "hospitalizations","BC","Northern",2021-12-04,38
@@ -1614,35 +1607,35 @@
 "hospitalizations","BC","Out of Canada",2021-12-05,0
 "hospitalizations","BC","Vancouver Coastal",2021-12-05,61
 "hospitalizations","BC","Vancouver Island",2021-12-05,44
-"hospitalizations","BC","Fraser",2021-12-06,86
-"hospitalizations","BC","Interior",2021-12-06,47
-"hospitalizations","BC","Northern",2021-12-06,38
+"hospitalizations","BC","Fraser",2021-12-06,72
+"hospitalizations","BC","Interior",2021-12-06,48
+"hospitalizations","BC","Northern",2021-12-06,25
 "hospitalizations","BC","Out of Canada",2021-12-06,0
-"hospitalizations","BC","Vancouver Coastal",2021-12-06,61
-"hospitalizations","BC","Vancouver Island",2021-12-06,44
+"hospitalizations","BC","Vancouver Coastal",2021-12-06,59
+"hospitalizations","BC","Vancouver Island",2021-12-06,37
 "hospitalizations","BC","Fraser",2021-12-07,72
 "hospitalizations","BC","Interior",2021-12-07,48
 "hospitalizations","BC","Northern",2021-12-07,25
 "hospitalizations","BC","Out of Canada",2021-12-07,0
-"hospitalizations","BC","Vancouver Coastal",2021-12-07,59
+"hospitalizations","BC","Vancouver Coastal",2021-12-07,60
 "hospitalizations","BC","Vancouver Island",2021-12-07,37
 "hospitalizations","BC","Fraser",2021-12-08,72
-"hospitalizations","BC","Interior",2021-12-08,48
-"hospitalizations","BC","Northern",2021-12-08,25
+"hospitalizations","BC","Interior",2021-12-08,41
+"hospitalizations","BC","Northern",2021-12-08,21
 "hospitalizations","BC","Out of Canada",2021-12-08,0
-"hospitalizations","BC","Vancouver Coastal",2021-12-08,60
-"hospitalizations","BC","Vancouver Island",2021-12-08,37
-"hospitalizations","BC","Fraser",2021-12-09,72
-"hospitalizations","BC","Interior",2021-12-09,41
-"hospitalizations","BC","Northern",2021-12-09,21
+"hospitalizations","BC","Vancouver Coastal",2021-12-08,56
+"hospitalizations","BC","Vancouver Island",2021-12-08,34
+"hospitalizations","BC","Fraser",2021-12-09,70
+"hospitalizations","BC","Interior",2021-12-09,39
+"hospitalizations","BC","Northern",2021-12-09,24
 "hospitalizations","BC","Out of Canada",2021-12-09,0
-"hospitalizations","BC","Vancouver Coastal",2021-12-09,56
+"hospitalizations","BC","Vancouver Coastal",2021-12-09,53
 "hospitalizations","BC","Vancouver Island",2021-12-09,34
-"hospitalizations","BC","Fraser",2021-12-10,70
+"hospitalizations","BC","Fraser",2021-12-10,69
 "hospitalizations","BC","Interior",2021-12-10,39
-"hospitalizations","BC","Northern",2021-12-10,24
+"hospitalizations","BC","Northern",2021-12-10,21
 "hospitalizations","BC","Out of Canada",2021-12-10,0
-"hospitalizations","BC","Vancouver Coastal",2021-12-10,53
+"hospitalizations","BC","Vancouver Coastal",2021-12-10,48
 "hospitalizations","BC","Vancouver Island",2021-12-10,34
 "hospitalizations","BC","Fraser",2021-12-11,69
 "hospitalizations","BC","Interior",2021-12-11,39
@@ -1656,36 +1649,36 @@
 "hospitalizations","BC","Out of Canada",2021-12-12,0
 "hospitalizations","BC","Vancouver Coastal",2021-12-12,48
 "hospitalizations","BC","Vancouver Island",2021-12-12,34
-"hospitalizations","BC","Fraser",2021-12-13,69
-"hospitalizations","BC","Interior",2021-12-13,39
-"hospitalizations","BC","Northern",2021-12-13,21
+"hospitalizations","BC","Fraser",2021-12-13,66
+"hospitalizations","BC","Interior",2021-12-13,34
+"hospitalizations","BC","Northern",2021-12-13,13
 "hospitalizations","BC","Out of Canada",2021-12-13,0
-"hospitalizations","BC","Vancouver Coastal",2021-12-13,48
-"hospitalizations","BC","Vancouver Island",2021-12-13,34
+"hospitalizations","BC","Vancouver Coastal",2021-12-13,39
+"hospitalizations","BC","Vancouver Island",2021-12-13,33
 "hospitalizations","BC","Fraser",2021-12-14,66
 "hospitalizations","BC","Interior",2021-12-14,34
-"hospitalizations","BC","Northern",2021-12-14,13
+"hospitalizations","BC","Northern",2021-12-14,15
 "hospitalizations","BC","Out of Canada",2021-12-14,0
 "hospitalizations","BC","Vancouver Coastal",2021-12-14,39
-"hospitalizations","BC","Vancouver Island",2021-12-14,33
-"hospitalizations","BC","Fraser",2021-12-15,66
-"hospitalizations","BC","Interior",2021-12-15,34
+"hospitalizations","BC","Vancouver Island",2021-12-14,37
+"hospitalizations","BC","Fraser",2021-12-15,62
+"hospitalizations","BC","Interior",2021-12-15,40
 "hospitalizations","BC","Northern",2021-12-15,15
 "hospitalizations","BC","Out of Canada",2021-12-15,0
-"hospitalizations","BC","Vancouver Coastal",2021-12-15,39
-"hospitalizations","BC","Vancouver Island",2021-12-15,37
-"hospitalizations","BC","Fraser",2021-12-16,62
-"hospitalizations","BC","Interior",2021-12-16,40
-"hospitalizations","BC","Northern",2021-12-16,15
+"hospitalizations","BC","Vancouver Coastal",2021-12-15,37
+"hospitalizations","BC","Vancouver Island",2021-12-15,39
+"hospitalizations","BC","Fraser",2021-12-16,54
+"hospitalizations","BC","Interior",2021-12-16,45
+"hospitalizations","BC","Northern",2021-12-16,10
 "hospitalizations","BC","Out of Canada",2021-12-16,0
-"hospitalizations","BC","Vancouver Coastal",2021-12-16,37
-"hospitalizations","BC","Vancouver Island",2021-12-16,39
-"hospitalizations","BC","Fraser",2021-12-17,54
-"hospitalizations","BC","Interior",2021-12-17,45
-"hospitalizations","BC","Northern",2021-12-17,10
+"hospitalizations","BC","Vancouver Coastal",2021-12-16,35
+"hospitalizations","BC","Vancouver Island",2021-12-16,40
+"hospitalizations","BC","Fraser",2021-12-17,58
+"hospitalizations","BC","Interior",2021-12-17,43
+"hospitalizations","BC","Northern",2021-12-17,11
 "hospitalizations","BC","Out of Canada",2021-12-17,0
-"hospitalizations","BC","Vancouver Coastal",2021-12-17,35
-"hospitalizations","BC","Vancouver Island",2021-12-17,40
+"hospitalizations","BC","Vancouver Coastal",2021-12-17,37
+"hospitalizations","BC","Vancouver Island",2021-12-17,42
 "hospitalizations","BC","Fraser",2021-12-18,58
 "hospitalizations","BC","Interior",2021-12-18,43
 "hospitalizations","BC","Northern",2021-12-18,11
@@ -1698,36 +1691,36 @@
 "hospitalizations","BC","Out of Canada",2021-12-19,0
 "hospitalizations","BC","Vancouver Coastal",2021-12-19,37
 "hospitalizations","BC","Vancouver Island",2021-12-19,42
-"hospitalizations","BC","Fraser",2021-12-20,58
+"hospitalizations","BC","Fraser",2021-12-20,56
 "hospitalizations","BC","Interior",2021-12-20,43
-"hospitalizations","BC","Northern",2021-12-20,11
+"hospitalizations","BC","Northern",2021-12-20,9
 "hospitalizations","BC","Out of Canada",2021-12-20,0
-"hospitalizations","BC","Vancouver Coastal",2021-12-20,37
-"hospitalizations","BC","Vancouver Island",2021-12-20,42
-"hospitalizations","BC","Fraser",2021-12-21,56
+"hospitalizations","BC","Vancouver Coastal",2021-12-20,40
+"hospitalizations","BC","Vancouver Island",2021-12-20,37
+"hospitalizations","BC","Fraser",2021-12-21,59
 "hospitalizations","BC","Interior",2021-12-21,43
-"hospitalizations","BC","Northern",2021-12-21,9
+"hospitalizations","BC","Northern",2021-12-21,10
 "hospitalizations","BC","Out of Canada",2021-12-21,0
 "hospitalizations","BC","Vancouver Coastal",2021-12-21,40
-"hospitalizations","BC","Vancouver Island",2021-12-21,37
-"hospitalizations","BC","Fraser",2021-12-22,59
+"hospitalizations","BC","Vancouver Island",2021-12-21,40
+"hospitalizations","BC","Fraser",2021-12-22,55
 "hospitalizations","BC","Interior",2021-12-22,43
-"hospitalizations","BC","Northern",2021-12-22,10
+"hospitalizations","BC","Northern",2021-12-22,11
 "hospitalizations","BC","Out of Canada",2021-12-22,0
 "hospitalizations","BC","Vancouver Coastal",2021-12-22,40
-"hospitalizations","BC","Vancouver Island",2021-12-22,40
-"hospitalizations","BC","Fraser",2021-12-23,55
-"hospitalizations","BC","Interior",2021-12-23,43
+"hospitalizations","BC","Vancouver Island",2021-12-22,38
+"hospitalizations","BC","Fraser",2021-12-23,56
+"hospitalizations","BC","Interior",2021-12-23,45
 "hospitalizations","BC","Northern",2021-12-23,11
 "hospitalizations","BC","Out of Canada",2021-12-23,0
-"hospitalizations","BC","Vancouver Coastal",2021-12-23,40
-"hospitalizations","BC","Vancouver Island",2021-12-23,38
-"hospitalizations","BC","Fraser",2021-12-24,56
-"hospitalizations","BC","Interior",2021-12-24,45
-"hospitalizations","BC","Northern",2021-12-24,11
+"hospitalizations","BC","Vancouver Coastal",2021-12-23,42
+"hospitalizations","BC","Vancouver Island",2021-12-23,41
+"hospitalizations","BC","Fraser",2021-12-24,60
+"hospitalizations","BC","Interior",2021-12-24,41
+"hospitalizations","BC","Northern",2021-12-24,8
 "hospitalizations","BC","Out of Canada",2021-12-24,0
-"hospitalizations","BC","Vancouver Coastal",2021-12-24,42
-"hospitalizations","BC","Vancouver Island",2021-12-24,41
+"hospitalizations","BC","Vancouver Coastal",2021-12-24,43
+"hospitalizations","BC","Vancouver Island",2021-12-24,40
 "hospitalizations","BC","Fraser",2021-12-25,60
 "hospitalizations","BC","Interior",2021-12-25,41
 "hospitalizations","BC","Northern",2021-12-25,8
@@ -1752,24 +1745,24 @@
 "hospitalizations","BC","Out of Canada",2021-12-28,0
 "hospitalizations","BC","Vancouver Coastal",2021-12-28,43
 "hospitalizations","BC","Vancouver Island",2021-12-28,40
-"hospitalizations","BC","Fraser",2021-12-29,60
-"hospitalizations","BC","Interior",2021-12-29,41
-"hospitalizations","BC","Northern",2021-12-29,8
+"hospitalizations","BC","Fraser",2021-12-29,67
+"hospitalizations","BC","Interior",2021-12-29,39
+"hospitalizations","BC","Northern",2021-12-29,17
 "hospitalizations","BC","Out of Canada",2021-12-29,0
-"hospitalizations","BC","Vancouver Coastal",2021-12-29,43
-"hospitalizations","BC","Vancouver Island",2021-12-29,40
-"hospitalizations","BC","Fraser",2021-12-30,67
+"hospitalizations","BC","Vancouver Coastal",2021-12-29,45
+"hospitalizations","BC","Vancouver Island",2021-12-29,38
+"hospitalizations","BC","Fraser",2021-12-30,69
 "hospitalizations","BC","Interior",2021-12-30,39
 "hospitalizations","BC","Northern",2021-12-30,17
 "hospitalizations","BC","Out of Canada",2021-12-30,0
 "hospitalizations","BC","Vancouver Coastal",2021-12-30,45
-"hospitalizations","BC","Vancouver Island",2021-12-30,38
-"hospitalizations","BC","Fraser",2021-12-31,69
-"hospitalizations","BC","Interior",2021-12-31,39
-"hospitalizations","BC","Northern",2021-12-31,17
+"hospitalizations","BC","Vancouver Island",2021-12-30,41
+"hospitalizations","BC","Fraser",2021-12-31,66
+"hospitalizations","BC","Interior",2021-12-31,38
+"hospitalizations","BC","Northern",2021-12-31,16
 "hospitalizations","BC","Out of Canada",2021-12-31,0
-"hospitalizations","BC","Vancouver Coastal",2021-12-31,45
-"hospitalizations","BC","Vancouver Island",2021-12-31,41
+"hospitalizations","BC","Vancouver Coastal",2021-12-31,47
+"hospitalizations","BC","Vancouver Island",2021-12-31,53
 "hospitalizations","BC","Fraser",2022-01-01,66
 "hospitalizations","BC","Interior",2022-01-01,38
 "hospitalizations","BC","Northern",2022-01-01,16
@@ -1788,30 +1781,30 @@
 "hospitalizations","BC","Out of Canada",2022-01-03,0
 "hospitalizations","BC","Vancouver Coastal",2022-01-03,47
 "hospitalizations","BC","Vancouver Island",2022-01-03,53
-"hospitalizations","BC","Fraser",2022-01-04,66
-"hospitalizations","BC","Interior",2022-01-04,38
-"hospitalizations","BC","Northern",2022-01-04,16
+"hospitalizations","BC","Fraser",2022-01-04,117
+"hospitalizations","BC","Interior",2022-01-04,37
+"hospitalizations","BC","Northern",2022-01-04,18
 "hospitalizations","BC","Out of Canada",2022-01-04,0
-"hospitalizations","BC","Vancouver Coastal",2022-01-04,47
-"hospitalizations","BC","Vancouver Island",2022-01-04,53
-"hospitalizations","BC","Fraser",2022-01-05,117
+"hospitalizations","BC","Vancouver Coastal",2022-01-04,65
+"hospitalizations","BC","Vancouver Island",2022-01-04,61
+"hospitalizations","BC","Fraser",2022-01-05,128
 "hospitalizations","BC","Interior",2022-01-05,37
-"hospitalizations","BC","Northern",2022-01-05,18
+"hospitalizations","BC","Northern",2022-01-05,14
 "hospitalizations","BC","Out of Canada",2022-01-05,0
-"hospitalizations","BC","Vancouver Coastal",2022-01-05,65
-"hospitalizations","BC","Vancouver Island",2022-01-05,61
-"hospitalizations","BC","Fraser",2022-01-06,128
-"hospitalizations","BC","Interior",2022-01-06,37
-"hospitalizations","BC","Northern",2022-01-06,14
+"hospitalizations","BC","Vancouver Coastal",2022-01-05,75
+"hospitalizations","BC","Vancouver Island",2022-01-05,63
+"hospitalizations","BC","Fraser",2022-01-06,134
+"hospitalizations","BC","Interior",2022-01-06,38
+"hospitalizations","BC","Northern",2022-01-06,13
 "hospitalizations","BC","Out of Canada",2022-01-06,0
-"hospitalizations","BC","Vancouver Coastal",2022-01-06,75
-"hospitalizations","BC","Vancouver Island",2022-01-06,63
-"hospitalizations","BC","Fraser",2022-01-07,134
-"hospitalizations","BC","Interior",2022-01-07,38
-"hospitalizations","BC","Northern",2022-01-07,13
+"hospitalizations","BC","Vancouver Coastal",2022-01-06,78
+"hospitalizations","BC","Vancouver Island",2022-01-06,61
+"hospitalizations","BC","Fraser",2022-01-07,139
+"hospitalizations","BC","Interior",2022-01-07,44
+"hospitalizations","BC","Northern",2022-01-07,16
 "hospitalizations","BC","Out of Canada",2022-01-07,0
-"hospitalizations","BC","Vancouver Coastal",2022-01-07,78
-"hospitalizations","BC","Vancouver Island",2022-01-07,61
+"hospitalizations","BC","Vancouver Coastal",2022-01-07,91
+"hospitalizations","BC","Vancouver Island",2022-01-07,59
 "hospitalizations","BC","Fraser",2022-01-08,139
 "hospitalizations","BC","Interior",2022-01-08,44
 "hospitalizations","BC","Northern",2022-01-08,16
@@ -1824,36 +1817,36 @@
 "hospitalizations","BC","Out of Canada",2022-01-09,0
 "hospitalizations","BC","Vancouver Coastal",2022-01-09,91
 "hospitalizations","BC","Vancouver Island",2022-01-09,59
-"hospitalizations","BC","Fraser",2022-01-10,139
-"hospitalizations","BC","Interior",2022-01-10,44
-"hospitalizations","BC","Northern",2022-01-10,16
+"hospitalizations","BC","Fraser",2022-01-10,193
+"hospitalizations","BC","Interior",2022-01-10,49
+"hospitalizations","BC","Northern",2022-01-10,10
 "hospitalizations","BC","Out of Canada",2022-01-10,0
-"hospitalizations","BC","Vancouver Coastal",2022-01-10,91
-"hospitalizations","BC","Vancouver Island",2022-01-10,59
-"hospitalizations","BC","Fraser",2022-01-11,193
+"hospitalizations","BC","Vancouver Coastal",2022-01-10,115
+"hospitalizations","BC","Vancouver Island",2022-01-10,64
+"hospitalizations","BC","Fraser",2022-01-11,220
 "hospitalizations","BC","Interior",2022-01-11,49
 "hospitalizations","BC","Northern",2022-01-11,10
 "hospitalizations","BC","Out of Canada",2022-01-11,0
-"hospitalizations","BC","Vancouver Coastal",2022-01-11,115
-"hospitalizations","BC","Vancouver Island",2022-01-11,64
-"hospitalizations","BC","Fraser",2022-01-12,220
-"hospitalizations","BC","Interior",2022-01-12,49
-"hospitalizations","BC","Northern",2022-01-12,10
+"hospitalizations","BC","Vancouver Coastal",2022-01-11,125
+"hospitalizations","BC","Vancouver Island",2022-01-11,65
+"hospitalizations","BC","Fraser",2022-01-12,244
+"hospitalizations","BC","Interior",2022-01-12,42
+"hospitalizations","BC","Northern",2022-01-12,13
 "hospitalizations","BC","Out of Canada",2022-01-12,0
-"hospitalizations","BC","Vancouver Coastal",2022-01-12,125
+"hospitalizations","BC","Vancouver Coastal",2022-01-12,136
 "hospitalizations","BC","Vancouver Island",2022-01-12,65
-"hospitalizations","BC","Fraser",2022-01-13,244
-"hospitalizations","BC","Interior",2022-01-13,42
-"hospitalizations","BC","Northern",2022-01-13,13
+"hospitalizations","BC","Fraser",2022-01-13,252
+"hospitalizations","BC","Interior",2022-01-13,43
+"hospitalizations","BC","Northern",2022-01-13,17
 "hospitalizations","BC","Out of Canada",2022-01-13,0
-"hospitalizations","BC","Vancouver Coastal",2022-01-13,136
+"hospitalizations","BC","Vancouver Coastal",2022-01-13,157
 "hospitalizations","BC","Vancouver Island",2022-01-13,65
-"hospitalizations","BC","Fraser",2022-01-14,252
-"hospitalizations","BC","Interior",2022-01-14,43
-"hospitalizations","BC","Northern",2022-01-14,17
-"hospitalizations","BC","Out of Canada",2022-01-14,0
-"hospitalizations","BC","Vancouver Coastal",2022-01-14,157
-"hospitalizations","BC","Vancouver Island",2022-01-14,65
+"hospitalizations","BC","Fraser",2022-01-14,304
+"hospitalizations","BC","Interior",2022-01-14,72
+"hospitalizations","BC","Northern",2022-01-14,24
+"hospitalizations","BC","Out of Canada",2022-01-14,18
+"hospitalizations","BC","Vancouver Coastal",2022-01-14,191
+"hospitalizations","BC","Vancouver Island",2022-01-14,37
 "hospitalizations","BC","Fraser",2022-01-15,304
 "hospitalizations","BC","Interior",2022-01-15,72
 "hospitalizations","BC","Northern",2022-01-15,24
@@ -1866,36 +1859,36 @@
 "hospitalizations","BC","Out of Canada",2022-01-16,18
 "hospitalizations","BC","Vancouver Coastal",2022-01-16,191
 "hospitalizations","BC","Vancouver Island",2022-01-16,37
-"hospitalizations","BC","Fraser",2022-01-17,304
-"hospitalizations","BC","Interior",2022-01-17,72
-"hospitalizations","BC","Northern",2022-01-17,24
-"hospitalizations","BC","Out of Canada",2022-01-17,18
-"hospitalizations","BC","Vancouver Coastal",2022-01-17,191
-"hospitalizations","BC","Vancouver Island",2022-01-17,37
-"hospitalizations","BC","Fraser",2022-01-18,379
-"hospitalizations","BC","Interior",2022-01-18,90
-"hospitalizations","BC","Northern",2022-01-18,28
-"hospitalizations","BC","Out of Canada",2022-01-18,27
-"hospitalizations","BC","Vancouver Coastal",2022-01-18,235
-"hospitalizations","BC","Vancouver Island",2022-01-18,60
-"hospitalizations","BC","Fraser",2022-01-19,420
-"hospitalizations","BC","Interior",2022-01-19,92
-"hospitalizations","BC","Northern",2022-01-19,29
-"hospitalizations","BC","Out of Canada",2022-01-19,21
+"hospitalizations","BC","Fraser",2022-01-17,379
+"hospitalizations","BC","Interior",2022-01-17,90
+"hospitalizations","BC","Northern",2022-01-17,28
+"hospitalizations","BC","Out of Canada",2022-01-17,27
+"hospitalizations","BC","Vancouver Coastal",2022-01-17,235
+"hospitalizations","BC","Vancouver Island",2022-01-17,60
+"hospitalizations","BC","Fraser",2022-01-18,420
+"hospitalizations","BC","Interior",2022-01-18,92
+"hospitalizations","BC","Northern",2022-01-18,29
+"hospitalizations","BC","Out of Canada",2022-01-18,21
+"hospitalizations","BC","Vancouver Coastal",2022-01-18,234
+"hospitalizations","BC","Vancouver Island",2022-01-18,58
+"hospitalizations","BC","Fraser",2022-01-19,453
+"hospitalizations","BC","Interior",2022-01-19,99
+"hospitalizations","BC","Northern",2022-01-19,33
+"hospitalizations","BC","Out of Canada",2022-01-19,16
 "hospitalizations","BC","Vancouver Coastal",2022-01-19,234
-"hospitalizations","BC","Vancouver Island",2022-01-19,58
-"hospitalizations","BC","Fraser",2022-01-20,453
-"hospitalizations","BC","Interior",2022-01-20,99
+"hospitalizations","BC","Vancouver Island",2022-01-19,60
+"hospitalizations","BC","Fraser",2022-01-20,450
+"hospitalizations","BC","Interior",2022-01-20,100
 "hospitalizations","BC","Northern",2022-01-20,33
-"hospitalizations","BC","Out of Canada",2022-01-20,16
-"hospitalizations","BC","Vancouver Coastal",2022-01-20,234
-"hospitalizations","BC","Vancouver Island",2022-01-20,60
-"hospitalizations","BC","Fraser",2022-01-21,450
-"hospitalizations","BC","Interior",2022-01-21,100
-"hospitalizations","BC","Northern",2022-01-21,33
-"hospitalizations","BC","Out of Canada",2022-01-21,17
-"hospitalizations","BC","Vancouver Coastal",2022-01-21,235
-"hospitalizations","BC","Vancouver Island",2022-01-21,56
+"hospitalizations","BC","Out of Canada",2022-01-20,17
+"hospitalizations","BC","Vancouver Coastal",2022-01-20,235
+"hospitalizations","BC","Vancouver Island",2022-01-20,56
+"hospitalizations","BC","Fraser",2022-01-21,472
+"hospitalizations","BC","Interior",2022-01-21,101
+"hospitalizations","BC","Northern",2022-01-21,29
+"hospitalizations","BC","Out of Canada",2022-01-21,18
+"hospitalizations","BC","Vancouver Coastal",2022-01-21,239
+"hospitalizations","BC","Vancouver Island",2022-01-21,65
 "hospitalizations","BC","Fraser",2022-01-22,472
 "hospitalizations","BC","Interior",2022-01-22,101
 "hospitalizations","BC","Northern",2022-01-22,29
@@ -1908,36 +1901,36 @@
 "hospitalizations","BC","Out of Canada",2022-01-23,18
 "hospitalizations","BC","Vancouver Coastal",2022-01-23,239
 "hospitalizations","BC","Vancouver Island",2022-01-23,65
-"hospitalizations","BC","Fraser",2022-01-24,472
-"hospitalizations","BC","Interior",2022-01-24,101
-"hospitalizations","BC","Northern",2022-01-24,29
+"hospitalizations","BC","Fraser",2022-01-24,477
+"hospitalizations","BC","Interior",2022-01-24,113
+"hospitalizations","BC","Northern",2022-01-24,33
 "hospitalizations","BC","Out of Canada",2022-01-24,18
-"hospitalizations","BC","Vancouver Coastal",2022-01-24,239
-"hospitalizations","BC","Vancouver Island",2022-01-24,65
-"hospitalizations","BC","Fraser",2022-01-25,477
-"hospitalizations","BC","Interior",2022-01-25,113
-"hospitalizations","BC","Northern",2022-01-25,33
-"hospitalizations","BC","Out of Canada",2022-01-25,18
-"hospitalizations","BC","Vancouver Coastal",2022-01-25,265
-"hospitalizations","BC","Vancouver Island",2022-01-25,81
-"hospitalizations","BC","Fraser",2022-01-26,449
-"hospitalizations","BC","Interior",2022-01-26,89
-"hospitalizations","BC","Northern",2022-01-26,26
-"hospitalizations","BC","Out of Canada",2022-01-26,0
-"hospitalizations","BC","Vancouver Coastal",2022-01-26,266
-"hospitalizations","BC","Vancouver Island",2022-01-26,100
-"hospitalizations","BC","Fraser",2022-01-27,459
+"hospitalizations","BC","Vancouver Coastal",2022-01-24,265
+"hospitalizations","BC","Vancouver Island",2022-01-24,81
+"hospitalizations","BC","Fraser",2022-01-25,449
+"hospitalizations","BC","Interior",2022-01-25,89
+"hospitalizations","BC","Northern",2022-01-25,26
+"hospitalizations","BC","Out of Canada",2022-01-25,0
+"hospitalizations","BC","Vancouver Coastal",2022-01-25,266
+"hospitalizations","BC","Vancouver Island",2022-01-25,100
+"hospitalizations","BC","Fraser",2022-01-26,459
+"hospitalizations","BC","Interior",2022-01-26,118
+"hospitalizations","BC","Northern",2022-01-26,33
+"hospitalizations","BC","Out of Canada",2022-01-26,22
+"hospitalizations","BC","Vancouver Coastal",2022-01-26,230
+"hospitalizations","BC","Vancouver Island",2022-01-26,87
+"hospitalizations","BC","Fraser",2022-01-27,475
 "hospitalizations","BC","Interior",2022-01-27,118
-"hospitalizations","BC","Northern",2022-01-27,33
-"hospitalizations","BC","Out of Canada",2022-01-27,22
-"hospitalizations","BC","Vancouver Coastal",2022-01-27,230
-"hospitalizations","BC","Vancouver Island",2022-01-27,87
-"hospitalizations","BC","Fraser",2022-01-28,475
-"hospitalizations","BC","Interior",2022-01-28,118
-"hospitalizations","BC","Northern",2022-01-28,30
-"hospitalizations","BC","Out of Canada",2022-01-28,16
-"hospitalizations","BC","Vancouver Coastal",2022-01-28,237
-"hospitalizations","BC","Vancouver Island",2022-01-28,101
+"hospitalizations","BC","Northern",2022-01-27,30
+"hospitalizations","BC","Out of Canada",2022-01-27,16
+"hospitalizations","BC","Vancouver Coastal",2022-01-27,237
+"hospitalizations","BC","Vancouver Island",2022-01-27,101
+"hospitalizations","BC","Fraser",2022-01-28,471
+"hospitalizations","BC","Interior",2022-01-28,121
+"hospitalizations","BC","Northern",2022-01-28,31
+"hospitalizations","BC","Out of Canada",2022-01-28,17
+"hospitalizations","BC","Vancouver Coastal",2022-01-28,238
+"hospitalizations","BC","Vancouver Island",2022-01-28,112
 "hospitalizations","BC","Fraser",2022-01-29,471
 "hospitalizations","BC","Interior",2022-01-29,121
 "hospitalizations","BC","Northern",2022-01-29,31
@@ -1950,36 +1943,36 @@
 "hospitalizations","BC","Out of Canada",2022-01-30,17
 "hospitalizations","BC","Vancouver Coastal",2022-01-30,238
 "hospitalizations","BC","Vancouver Island",2022-01-30,112
-"hospitalizations","BC","Fraser",2022-01-31,471
-"hospitalizations","BC","Interior",2022-01-31,121
-"hospitalizations","BC","Northern",2022-01-31,31
-"hospitalizations","BC","Out of Canada",2022-01-31,17
-"hospitalizations","BC","Vancouver Coastal",2022-01-31,238
-"hospitalizations","BC","Vancouver Island",2022-01-31,112
-"hospitalizations","BC","Fraser",2022-02-01,468
-"hospitalizations","BC","Interior",2022-02-01,163
-"hospitalizations","BC","Northern",2022-02-01,33
-"hospitalizations","BC","Out of Canada",2022-02-01,14
-"hospitalizations","BC","Vancouver Coastal",2022-02-01,253
-"hospitalizations","BC","Vancouver Island",2022-02-01,117
-"hospitalizations","BC","Fraser",2022-02-02,443
-"hospitalizations","BC","Interior",2022-02-02,173
-"hospitalizations","BC","Northern",2022-02-02,30
-"hospitalizations","BC","Out of Canada",2022-02-02,15
+"hospitalizations","BC","Fraser",2022-01-31,468
+"hospitalizations","BC","Interior",2022-01-31,163
+"hospitalizations","BC","Northern",2022-01-31,33
+"hospitalizations","BC","Out of Canada",2022-01-31,14
+"hospitalizations","BC","Vancouver Coastal",2022-01-31,253
+"hospitalizations","BC","Vancouver Island",2022-01-31,117
+"hospitalizations","BC","Fraser",2022-02-01,443
+"hospitalizations","BC","Interior",2022-02-01,173
+"hospitalizations","BC","Northern",2022-02-01,30
+"hospitalizations","BC","Out of Canada",2022-02-01,15
+"hospitalizations","BC","Vancouver Coastal",2022-02-01,255
+"hospitalizations","BC","Vancouver Island",2022-02-01,119
+"hospitalizations","BC","Fraser",2022-02-02,397
+"hospitalizations","BC","Interior",2022-02-02,174
+"hospitalizations","BC","Northern",2022-02-02,31
+"hospitalizations","BC","Out of Canada",2022-02-02,11
 "hospitalizations","BC","Vancouver Coastal",2022-02-02,255
-"hospitalizations","BC","Vancouver Island",2022-02-02,119
-"hospitalizations","BC","Fraser",2022-02-03,397
-"hospitalizations","BC","Interior",2022-02-03,174
-"hospitalizations","BC","Northern",2022-02-03,31
-"hospitalizations","BC","Out of Canada",2022-02-03,11
-"hospitalizations","BC","Vancouver Coastal",2022-02-03,255
-"hospitalizations","BC","Vancouver Island",2022-02-03,120
-"hospitalizations","BC","Fraser",2022-02-04,390
-"hospitalizations","BC","Interior",2022-02-04,177
-"hospitalizations","BC","Northern",2022-02-04,34
-"hospitalizations","BC","Out of Canada",2022-02-04,13
-"hospitalizations","BC","Vancouver Coastal",2022-02-04,254
-"hospitalizations","BC","Vancouver Island",2022-02-04,117
+"hospitalizations","BC","Vancouver Island",2022-02-02,120
+"hospitalizations","BC","Fraser",2022-02-03,390
+"hospitalizations","BC","Interior",2022-02-03,177
+"hospitalizations","BC","Northern",2022-02-03,34
+"hospitalizations","BC","Out of Canada",2022-02-03,13
+"hospitalizations","BC","Vancouver Coastal",2022-02-03,254
+"hospitalizations","BC","Vancouver Island",2022-02-03,117
+"hospitalizations","BC","Fraser",2022-02-04,362
+"hospitalizations","BC","Interior",2022-02-04,167
+"hospitalizations","BC","Northern",2022-02-04,32
+"hospitalizations","BC","Out of Canada",2022-02-04,15
+"hospitalizations","BC","Vancouver Coastal",2022-02-04,249
+"hospitalizations","BC","Vancouver Island",2022-02-04,121
 "hospitalizations","BC","Fraser",2022-02-05,362
 "hospitalizations","BC","Interior",2022-02-05,167
 "hospitalizations","BC","Northern",2022-02-05,32
@@ -1992,36 +1985,36 @@
 "hospitalizations","BC","Out of Canada",2022-02-06,15
 "hospitalizations","BC","Vancouver Coastal",2022-02-06,249
 "hospitalizations","BC","Vancouver Island",2022-02-06,121
-"hospitalizations","BC","Fraser",2022-02-07,362
-"hospitalizations","BC","Interior",2022-02-07,167
-"hospitalizations","BC","Northern",2022-02-07,32
-"hospitalizations","BC","Out of Canada",2022-02-07,15
-"hospitalizations","BC","Vancouver Coastal",2022-02-07,249
-"hospitalizations","BC","Vancouver Island",2022-02-07,121
-"hospitalizations","BC","Fraser",2022-02-08,339
-"hospitalizations","BC","Interior",2022-02-08,182
-"hospitalizations","BC","Northern",2022-02-08,38
+"hospitalizations","BC","Fraser",2022-02-07,339
+"hospitalizations","BC","Interior",2022-02-07,182
+"hospitalizations","BC","Northern",2022-02-07,38
+"hospitalizations","BC","Out of Canada",2022-02-07,17
+"hospitalizations","BC","Vancouver Coastal",2022-02-07,301
+"hospitalizations","BC","Vancouver Island",2022-02-07,110
+"hospitalizations","BC","Fraser",2022-02-08,346
+"hospitalizations","BC","Interior",2022-02-08,195
+"hospitalizations","BC","Northern",2022-02-08,39
 "hospitalizations","BC","Out of Canada",2022-02-08,17
-"hospitalizations","BC","Vancouver Coastal",2022-02-08,301
-"hospitalizations","BC","Vancouver Island",2022-02-08,110
-"hospitalizations","BC","Fraser",2022-02-09,346
-"hospitalizations","BC","Interior",2022-02-09,195
-"hospitalizations","BC","Northern",2022-02-09,39
+"hospitalizations","BC","Vancouver Coastal",2022-02-08,297
+"hospitalizations","BC","Vancouver Island",2022-02-08,92
+"hospitalizations","BC","Fraser",2022-02-09,345
+"hospitalizations","BC","Interior",2022-02-09,185
+"hospitalizations","BC","Northern",2022-02-09,35
 "hospitalizations","BC","Out of Canada",2022-02-09,17
-"hospitalizations","BC","Vancouver Coastal",2022-02-09,297
-"hospitalizations","BC","Vancouver Island",2022-02-09,92
-"hospitalizations","BC","Fraser",2022-02-10,345
-"hospitalizations","BC","Interior",2022-02-10,185
-"hospitalizations","BC","Northern",2022-02-10,35
+"hospitalizations","BC","Vancouver Coastal",2022-02-09,207
+"hospitalizations","BC","Vancouver Island",2022-02-09,104
+"hospitalizations","BC","Fraser",2022-02-10,348
+"hospitalizations","BC","Interior",2022-02-10,181
+"hospitalizations","BC","Northern",2022-02-10,40
 "hospitalizations","BC","Out of Canada",2022-02-10,17
-"hospitalizations","BC","Vancouver Coastal",2022-02-10,207
-"hospitalizations","BC","Vancouver Island",2022-02-10,104
-"hospitalizations","BC","Fraser",2022-02-11,348
-"hospitalizations","BC","Interior",2022-02-11,181
-"hospitalizations","BC","Northern",2022-02-11,40
-"hospitalizations","BC","Out of Canada",2022-02-11,17
-"hospitalizations","BC","Vancouver Coastal",2022-02-11,194
-"hospitalizations","BC","Vancouver Island",2022-02-11,87
+"hospitalizations","BC","Vancouver Coastal",2022-02-10,194
+"hospitalizations","BC","Vancouver Island",2022-02-10,87
+"hospitalizations","BC","Fraser",2022-02-11,352
+"hospitalizations","BC","Interior",2022-02-11,171
+"hospitalizations","BC","Northern",2022-02-11,43
+"hospitalizations","BC","Out of Canada",2022-02-11,14
+"hospitalizations","BC","Vancouver Coastal",2022-02-11,178
+"hospitalizations","BC","Vancouver Island",2022-02-11,88
 "hospitalizations","BC","Fraser",2022-02-12,352
 "hospitalizations","BC","Interior",2022-02-12,171
 "hospitalizations","BC","Northern",2022-02-12,43
@@ -2034,36 +2027,36 @@
 "hospitalizations","BC","Out of Canada",2022-02-13,14
 "hospitalizations","BC","Vancouver Coastal",2022-02-13,178
 "hospitalizations","BC","Vancouver Island",2022-02-13,88
-"hospitalizations","BC","Fraser",2022-02-14,352
-"hospitalizations","BC","Interior",2022-02-14,171
-"hospitalizations","BC","Northern",2022-02-14,43
-"hospitalizations","BC","Out of Canada",2022-02-14,14
-"hospitalizations","BC","Vancouver Coastal",2022-02-14,178
-"hospitalizations","BC","Vancouver Island",2022-02-14,88
-"hospitalizations","BC","Fraser",2022-02-15,324
-"hospitalizations","BC","Interior",2022-02-15,160
-"hospitalizations","BC","Northern",2022-02-15,49
+"hospitalizations","BC","Fraser",2022-02-14,324
+"hospitalizations","BC","Interior",2022-02-14,160
+"hospitalizations","BC","Northern",2022-02-14,49
+"hospitalizations","BC","Out of Canada",2022-02-14,11
+"hospitalizations","BC","Vancouver Coastal",2022-02-14,180
+"hospitalizations","BC","Vancouver Island",2022-02-14,79
+"hospitalizations","BC","Fraser",2022-02-15,308
+"hospitalizations","BC","Interior",2022-02-15,164
+"hospitalizations","BC","Northern",2022-02-15,52
 "hospitalizations","BC","Out of Canada",2022-02-15,11
-"hospitalizations","BC","Vancouver Coastal",2022-02-15,180
-"hospitalizations","BC","Vancouver Island",2022-02-15,79
-"hospitalizations","BC","Fraser",2022-02-16,308
+"hospitalizations","BC","Vancouver Coastal",2022-02-15,170
+"hospitalizations","BC","Vancouver Island",2022-02-15,82
+"hospitalizations","BC","Fraser",2022-02-16,291
 "hospitalizations","BC","Interior",2022-02-16,164
-"hospitalizations","BC","Northern",2022-02-16,52
+"hospitalizations","BC","Northern",2022-02-16,47
 "hospitalizations","BC","Out of Canada",2022-02-16,11
-"hospitalizations","BC","Vancouver Coastal",2022-02-16,170
-"hospitalizations","BC","Vancouver Island",2022-02-16,82
-"hospitalizations","BC","Fraser",2022-02-17,291
+"hospitalizations","BC","Vancouver Coastal",2022-02-16,165
+"hospitalizations","BC","Vancouver Island",2022-02-16,84
+"hospitalizations","BC","Fraser",2022-02-17,276
 "hospitalizations","BC","Interior",2022-02-17,164
-"hospitalizations","BC","Northern",2022-02-17,47
-"hospitalizations","BC","Out of Canada",2022-02-17,11
-"hospitalizations","BC","Vancouver Coastal",2022-02-17,165
-"hospitalizations","BC","Vancouver Island",2022-02-17,84
-"hospitalizations","BC","Fraser",2022-02-18,276
-"hospitalizations","BC","Interior",2022-02-18,164
-"hospitalizations","BC","Northern",2022-02-18,54
-"hospitalizations","BC","Out of Canada",2022-02-18,13
-"hospitalizations","BC","Vancouver Coastal",2022-02-18,157
-"hospitalizations","BC","Vancouver Island",2022-02-18,80
+"hospitalizations","BC","Northern",2022-02-17,54
+"hospitalizations","BC","Out of Canada",2022-02-17,13
+"hospitalizations","BC","Vancouver Coastal",2022-02-17,157
+"hospitalizations","BC","Vancouver Island",2022-02-17,80
+"hospitalizations","BC","Fraser",2022-02-18,280
+"hospitalizations","BC","Interior",2022-02-18,163
+"hospitalizations","BC","Northern",2022-02-18,55
+"hospitalizations","BC","Out of Canada",2022-02-18,12
+"hospitalizations","BC","Vancouver Coastal",2022-02-18,152
+"hospitalizations","BC","Vancouver Island",2022-02-18,71
 "hospitalizations","BC","Fraser",2022-02-19,280
 "hospitalizations","BC","Interior",2022-02-19,163
 "hospitalizations","BC","Northern",2022-02-19,55
@@ -2082,30 +2075,30 @@
 "hospitalizations","BC","Out of Canada",2022-02-21,12
 "hospitalizations","BC","Vancouver Coastal",2022-02-21,152
 "hospitalizations","BC","Vancouver Island",2022-02-21,71
-"hospitalizations","BC","Fraser",2022-02-22,280
-"hospitalizations","BC","Interior",2022-02-22,163
-"hospitalizations","BC","Northern",2022-02-22,55
-"hospitalizations","BC","Out of Canada",2022-02-22,12
-"hospitalizations","BC","Vancouver Coastal",2022-02-22,152
-"hospitalizations","BC","Vancouver Island",2022-02-22,71
-"hospitalizations","BC","Fraser",2022-02-23,274
-"hospitalizations","BC","Interior",2022-02-23,162
-"hospitalizations","BC","Northern",2022-02-23,59
-"hospitalizations","BC","Out of Canada",2022-02-23,14
-"hospitalizations","BC","Vancouver Coastal",2022-02-23,110
-"hospitalizations","BC","Vancouver Island",2022-02-23,69
-"hospitalizations","BC","Fraser",2022-02-24,241
-"hospitalizations","BC","Interior",2022-02-24,156
-"hospitalizations","BC","Northern",2022-02-24,66
-"hospitalizations","BC","Out of Canada",2022-02-24,15
-"hospitalizations","BC","Vancouver Coastal",2022-02-24,105
-"hospitalizations","BC","Vancouver Island",2022-02-24,70
-"hospitalizations","BC","Fraser",2022-02-25,235
-"hospitalizations","BC","Interior",2022-02-25,135
-"hospitalizations","BC","Northern",2022-02-25,65
-"hospitalizations","BC","Out of Canada",2022-02-25,9
-"hospitalizations","BC","Vancouver Coastal",2022-02-25,100
-"hospitalizations","BC","Vancouver Island",2022-02-25,68
+"hospitalizations","BC","Fraser",2022-02-22,274
+"hospitalizations","BC","Interior",2022-02-22,162
+"hospitalizations","BC","Northern",2022-02-22,59
+"hospitalizations","BC","Out of Canada",2022-02-22,14
+"hospitalizations","BC","Vancouver Coastal",2022-02-22,110
+"hospitalizations","BC","Vancouver Island",2022-02-22,69
+"hospitalizations","BC","Fraser",2022-02-23,241
+"hospitalizations","BC","Interior",2022-02-23,156
+"hospitalizations","BC","Northern",2022-02-23,66
+"hospitalizations","BC","Out of Canada",2022-02-23,15
+"hospitalizations","BC","Vancouver Coastal",2022-02-23,105
+"hospitalizations","BC","Vancouver Island",2022-02-23,70
+"hospitalizations","BC","Fraser",2022-02-24,235
+"hospitalizations","BC","Interior",2022-02-24,135
+"hospitalizations","BC","Northern",2022-02-24,65
+"hospitalizations","BC","Out of Canada",2022-02-24,9
+"hospitalizations","BC","Vancouver Coastal",2022-02-24,100
+"hospitalizations","BC","Vancouver Island",2022-02-24,68
+"hospitalizations","BC","Fraser",2022-02-25,225
+"hospitalizations","BC","Interior",2022-02-25,124
+"hospitalizations","BC","Northern",2022-02-25,66
+"hospitalizations","BC","Out of Canada",2022-02-25,11
+"hospitalizations","BC","Vancouver Coastal",2022-02-25,106
+"hospitalizations","BC","Vancouver Island",2022-02-25,67
 "hospitalizations","BC","Fraser",2022-02-26,225
 "hospitalizations","BC","Interior",2022-02-26,124
 "hospitalizations","BC","Northern",2022-02-26,66
@@ -2118,36 +2111,36 @@
 "hospitalizations","BC","Out of Canada",2022-02-27,11
 "hospitalizations","BC","Vancouver Coastal",2022-02-27,106
 "hospitalizations","BC","Vancouver Island",2022-02-27,67
-"hospitalizations","BC","Fraser",2022-02-28,225
-"hospitalizations","BC","Interior",2022-02-28,124
-"hospitalizations","BC","Northern",2022-02-28,66
+"hospitalizations","BC","Fraser",2022-02-28,218
+"hospitalizations","BC","Interior",2022-02-28,114
+"hospitalizations","BC","Northern",2022-02-28,47
 "hospitalizations","BC","Out of Canada",2022-02-28,11
-"hospitalizations","BC","Vancouver Coastal",2022-02-28,106
-"hospitalizations","BC","Vancouver Island",2022-02-28,67
-"hospitalizations","BC","Fraser",2022-03-01,218
-"hospitalizations","BC","Interior",2022-03-01,114
-"hospitalizations","BC","Northern",2022-03-01,47
-"hospitalizations","BC","Out of Canada",2022-03-01,11
-"hospitalizations","BC","Vancouver Coastal",2022-03-01,95
-"hospitalizations","BC","Vancouver Island",2022-03-01,64
-"hospitalizations","BC","Fraser",2022-03-02,215
-"hospitalizations","BC","Interior",2022-03-02,106
-"hospitalizations","BC","Northern",2022-03-02,43
-"hospitalizations","BC","Out of Canada",2022-03-02,8
-"hospitalizations","BC","Vancouver Coastal",2022-03-02,88
-"hospitalizations","BC","Vancouver Island",2022-03-02,63
-"hospitalizations","BC","Fraser",2022-03-03,220
-"hospitalizations","BC","Interior",2022-03-03,99
-"hospitalizations","BC","Northern",2022-03-03,42
-"hospitalizations","BC","Out of Canada",2022-03-03,10
-"hospitalizations","BC","Vancouver Coastal",2022-03-03,86
-"hospitalizations","BC","Vancouver Island",2022-03-03,60
-"hospitalizations","BC","Fraser",2022-03-04,217
-"hospitalizations","BC","Interior",2022-03-04,96
-"hospitalizations","BC","Northern",2022-03-04,49
-"hospitalizations","BC","Out of Canada",2022-03-04,8
-"hospitalizations","BC","Vancouver Coastal",2022-03-04,83
-"hospitalizations","BC","Vancouver Island",2022-03-04,58
+"hospitalizations","BC","Vancouver Coastal",2022-02-28,95
+"hospitalizations","BC","Vancouver Island",2022-02-28,64
+"hospitalizations","BC","Fraser",2022-03-01,215
+"hospitalizations","BC","Interior",2022-03-01,106
+"hospitalizations","BC","Northern",2022-03-01,43
+"hospitalizations","BC","Out of Canada",2022-03-01,8
+"hospitalizations","BC","Vancouver Coastal",2022-03-01,88
+"hospitalizations","BC","Vancouver Island",2022-03-01,63
+"hospitalizations","BC","Fraser",2022-03-02,220
+"hospitalizations","BC","Interior",2022-03-02,99
+"hospitalizations","BC","Northern",2022-03-02,42
+"hospitalizations","BC","Out of Canada",2022-03-02,10
+"hospitalizations","BC","Vancouver Coastal",2022-03-02,86
+"hospitalizations","BC","Vancouver Island",2022-03-02,60
+"hospitalizations","BC","Fraser",2022-03-03,217
+"hospitalizations","BC","Interior",2022-03-03,96
+"hospitalizations","BC","Northern",2022-03-03,49
+"hospitalizations","BC","Out of Canada",2022-03-03,8
+"hospitalizations","BC","Vancouver Coastal",2022-03-03,83
+"hospitalizations","BC","Vancouver Island",2022-03-03,58
+"hospitalizations","BC","Fraser",2022-03-04,198
+"hospitalizations","BC","Interior",2022-03-04,93
+"hospitalizations","BC","Northern",2022-03-04,38
+"hospitalizations","BC","Out of Canada",2022-03-04,9
+"hospitalizations","BC","Vancouver Coastal",2022-03-04,87
+"hospitalizations","BC","Vancouver Island",2022-03-04,59
 "hospitalizations","BC","Fraser",2022-03-05,198
 "hospitalizations","BC","Interior",2022-03-05,93
 "hospitalizations","BC","Northern",2022-03-05,38
@@ -2160,36 +2153,36 @@
 "hospitalizations","BC","Out of Canada",2022-03-06,9
 "hospitalizations","BC","Vancouver Coastal",2022-03-06,87
 "hospitalizations","BC","Vancouver Island",2022-03-06,59
-"hospitalizations","BC","Fraser",2022-03-07,198
-"hospitalizations","BC","Interior",2022-03-07,93
-"hospitalizations","BC","Northern",2022-03-07,38
-"hospitalizations","BC","Out of Canada",2022-03-07,9
-"hospitalizations","BC","Vancouver Coastal",2022-03-07,87
-"hospitalizations","BC","Vancouver Island",2022-03-07,59
-"hospitalizations","BC","Fraser",2022-03-08,179
-"hospitalizations","BC","Interior",2022-03-08,89
-"hospitalizations","BC","Northern",2022-03-08,22
+"hospitalizations","BC","Fraser",2022-03-07,179
+"hospitalizations","BC","Interior",2022-03-07,89
+"hospitalizations","BC","Northern",2022-03-07,22
+"hospitalizations","BC","Out of Canada",2022-03-07,10
+"hospitalizations","BC","Vancouver Coastal",2022-03-07,86
+"hospitalizations","BC","Vancouver Island",2022-03-07,63
+"hospitalizations","BC","Fraser",2022-03-08,155
+"hospitalizations","BC","Interior",2022-03-08,90
+"hospitalizations","BC","Northern",2022-03-08,26
 "hospitalizations","BC","Out of Canada",2022-03-08,10
-"hospitalizations","BC","Vancouver Coastal",2022-03-08,86
-"hospitalizations","BC","Vancouver Island",2022-03-08,63
-"hospitalizations","BC","Fraser",2022-03-09,155
+"hospitalizations","BC","Vancouver Coastal",2022-03-08,81
+"hospitalizations","BC","Vancouver Island",2022-03-08,57
+"hospitalizations","BC","Fraser",2022-03-09,143
 "hospitalizations","BC","Interior",2022-03-09,90
-"hospitalizations","BC","Northern",2022-03-09,26
-"hospitalizations","BC","Out of Canada",2022-03-09,10
-"hospitalizations","BC","Vancouver Coastal",2022-03-09,81
-"hospitalizations","BC","Vancouver Island",2022-03-09,57
-"hospitalizations","BC","Fraser",2022-03-10,143
-"hospitalizations","BC","Interior",2022-03-10,90
-"hospitalizations","BC","Northern",2022-03-10,32
+"hospitalizations","BC","Northern",2022-03-09,32
+"hospitalizations","BC","Out of Canada",2022-03-09,9
+"hospitalizations","BC","Vancouver Coastal",2022-03-09,78
+"hospitalizations","BC","Vancouver Island",2022-03-09,53
+"hospitalizations","BC","Fraser",2022-03-10,142
+"hospitalizations","BC","Interior",2022-03-10,86
+"hospitalizations","BC","Northern",2022-03-10,31
 "hospitalizations","BC","Out of Canada",2022-03-10,9
-"hospitalizations","BC","Vancouver Coastal",2022-03-10,78
-"hospitalizations","BC","Vancouver Island",2022-03-10,53
-"hospitalizations","BC","Fraser",2022-03-11,142
-"hospitalizations","BC","Interior",2022-03-11,86
-"hospitalizations","BC","Northern",2022-03-11,31
+"hospitalizations","BC","Vancouver Coastal",2022-03-10,64
+"hospitalizations","BC","Vancouver Island",2022-03-10,56
+"hospitalizations","BC","Fraser",2022-03-11,136
+"hospitalizations","BC","Interior",2022-03-11,83
+"hospitalizations","BC","Northern",2022-03-11,34
 "hospitalizations","BC","Out of Canada",2022-03-11,9
-"hospitalizations","BC","Vancouver Coastal",2022-03-11,64
-"hospitalizations","BC","Vancouver Island",2022-03-11,56
+"hospitalizations","BC","Vancouver Coastal",2022-03-11,59
+"hospitalizations","BC","Vancouver Island",2022-03-11,47
 "hospitalizations","BC","Fraser",2022-03-12,136
 "hospitalizations","BC","Interior",2022-03-12,83
 "hospitalizations","BC","Northern",2022-03-12,34
@@ -2472,17 +2465,11 @@
 "hospitalizations","BC","Out of Canada",2022-04-27,4
 "hospitalizations","BC","Vancouver Coastal",2022-04-27,95
 "hospitalizations","BC","Vancouver Island",2022-04-27,66
-"hospitalizations","BC","Fraser",2022-04-28,209
 "hospitalizations","BC","Fraser",2022-04-28,211
 "hospitalizations","BC","Interior",2022-04-28,98
-"hospitalizations","BC","Interior",2022-04-28,98
-"hospitalizations","BC","Northern",2022-04-28,24
 "hospitalizations","BC","Northern",2022-04-28,24
 "hospitalizations","BC","Out of Canada",2022-04-28,8
-"hospitalizations","BC","Out of Canada",2022-04-28,8
-"hospitalizations","BC","Vancouver Coastal",2022-04-28,155
 "hospitalizations","BC","Vancouver Coastal",2022-04-28,102
-"hospitalizations","BC","Vancouver Island",2022-04-28,76
 "hospitalizations","BC","Vancouver Island",2022-04-28,76
 "hospitalizations","BC","Fraser",2022-04-29,211
 "hospitalizations","BC","Interior",2022-04-29,98
@@ -3024,12 +3011,12 @@
 "hospitalizations","BC","Out of Canada",2022-07-27,6
 "hospitalizations","BC","Vancouver Coastal",2022-07-27,123
 "hospitalizations","BC","Vancouver Island",2022-07-27,79
-"hospitalizations","BC","Fraser",2022-07-28,134
-"hospitalizations","BC","Interior",2022-07-28,56
-"hospitalizations","BC","Northern",2022-07-28,8
-"hospitalizations","BC","Out of Canada",2022-07-28,6
-"hospitalizations","BC","Vancouver Coastal",2022-07-28,123
-"hospitalizations","BC","Vancouver Island",2022-07-28,79
+"hospitalizations","BC","Fraser",2022-07-28,138
+"hospitalizations","BC","Interior",2022-07-28,63
+"hospitalizations","BC","Northern",2022-07-28,11
+"hospitalizations","BC","Out of Canada",2022-07-28,4
+"hospitalizations","BC","Vancouver Coastal",2022-07-28,116
+"hospitalizations","BC","Vancouver Island",2022-07-28,69
 "hospitalizations","BC","Fraser",2022-07-29,138
 "hospitalizations","BC","Interior",2022-07-29,63
 "hospitalizations","BC","Northern",2022-07-29,11
@@ -3151,16 +3138,10 @@
 "hospitalizations","BC","Vancouver Coastal",2022-08-17,111
 "hospitalizations","BC","Vancouver Island",2022-08-17,72
 "hospitalizations","BC","Fraser",2022-08-18,138
-"hospitalizations","BC","Fraser",2022-08-18,138
-"hospitalizations","BC","Interior",2022-08-18,72
 "hospitalizations","BC","Interior",2022-08-18,72
 "hospitalizations","BC","Northern",2022-08-18,21
-"hospitalizations","BC","Northern",2022-08-18,21
 "hospitalizations","BC","Out of Canada",2022-08-18,3
-"hospitalizations","BC","Out of Canada",2022-08-18,3
-"hospitalizations","BC","Vancouver Coastal",2022-08-18,66
 "hospitalizations","BC","Vancouver Coastal",2022-08-18,90
-"hospitalizations","BC","Vancouver Island",2022-08-18,66
 "hospitalizations","BC","Vancouver Island",2022-08-18,66
 "hospitalizations","BC","Fraser",2022-08-19,138
 "hospitalizations","BC","Interior",2022-08-19,72
