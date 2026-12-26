@@ -55,7 +55,8 @@ tab <- tab |>
 tab <- tab |>
   dplyr::mutate(
     date = gsub("-.*|\\.", "", date),
-    date = as.Date(date, format = "%b %d"),
+    date = lubridate::date(lubridate::parse_date_time(
+      paste(date, lubridate::year(date_local)), "%b %d %Y", locale = "C", exact = TRUE)),
     date = as.Date(ifelse(date > date_local, date - lubridate::years(1), date), "1970-01-01") # ensure year is correct
   )
 
@@ -85,7 +86,8 @@ tab <- tab |>
 # extract date of hospitalization data
 hosp_date <- rvest::html_element(ds, "#curr_hosp_dt") |>
   rvest::html_text2() |>
-  as.Date(format = "%B %d, %Y")
+  lubridate::parse_date_time("%B %d, %Y", locale = "C", exact = TRUE) |>
+  lubridate::date()
 
 # add hospitalization and ICU data
 tab_hosp <- rvest::html_table(rvest::html_element(ds, "#table3"), header = FALSE)
