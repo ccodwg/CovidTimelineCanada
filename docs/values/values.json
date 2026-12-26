@@ -85,6 +85,14 @@
                     "source": "https://www.gnb.ca/content/dam/GNB3/t/ls/hea/respiratory-report-2023-24-week-31-34.pdf (Figure 1, p. 4); https://www.gnb.ca/content/dam/GNB3/t/ls/hea/Respiratory-Report-2023-24_Week-50-52.pdf (Table 2, p. 6)"
                 }
             ],
+            "nl": [
+                {
+                    "date_start": "2022-05-05",
+                    "date_end": "2022-05-05",
+                    "note": "We restored 104 cases assigned to May 5, 2022. The dashboard initially placed 469 cases from March 5 on May 5, then reused that record for the actual May 5 count. Our date correction had moved the revised count back to March. All 104 cases enter Unknown (9999) because regional reporting ended on March 11.",
+                    "source": "https://archive.org/download/cc19da_b19daaca-6b32-47f5-944f-c69eebd63c07/cc19da_b19daaca-6b32-47f5-944f-c69eebd63c07.zip/Case_overTime_2022-05-04_22-08.json; https://archive.org/download/cc19da_b19daaca-6b32-47f5-944f-c69eebd63c07/cc19da_b19daaca-6b32-47f5-944f-c69eebd63c07.zip/Case_overTime_2022-05-06_22-09.json; https://archive.org/download/cc19da_b19daaca-6b32-47f5-944f-c69eebd63c07/cc19da_b19daaca-6b32-47f5-944f-c69eebd63c07.zip/Case_overTime_2023-10-25_22-18.json"
+                }
+            ],
             "ns": [
                 {
                     "date_start": "2021-12-10",
@@ -651,6 +659,44 @@
                     "date_end": "",
                     "note": "In the supplementary CSV, the February 8, 2024 release retains Québec's earlier ICU breakdown and is generally preferable for historical ICU comparisons where coverage permits. The January 18, 2024 release predates the January 25 revision and may be more informative for April 2020 and autumn 2023. Both appear to carry Québec's December 4, 2023 counts forward through year-end.",
                     "source": "https://github.com/ccodwg/CovidTimelineCanada/blob/main/extra_data/can_occupancy/can_occupancy.csv; https://github.com/ccodwg/CovidTimelineCanada/blob/1581b46796e28cd589b28391f7a65ffa5f5eadac/data/can/icu_can.csv; https://github.com/ccodwg/CovidTimelineCanada/blob/6ad61d68c49b81427c45b7e9676276ae76a87fb6/data/can/icu_can.csv"
+                }
+            ],
+            "nl": [
+                {
+                    "date_start": "2021-02-04",
+                    "date_end": "2021-02-04",
+                    "note": "The provincial release reported no COVID-19 patients in hospital. We therefore recorded zero ICU patients in place of the one listed by COVID-19 Tracker Canada.",
+                    "source": "https://www.gov.nl.ca/releases/2021/health/0204n01/"
+                },
+                {
+                    "date_start": "2021-02-23",
+                    "date_end": "2021-02-23",
+                    "note": "The province reported two of five hospital patients in intensive care. COVID-19 Tracker Canada listed zero.",
+                    "source": "https://www.gov.nl.ca/releases/2021/health/0223n01/"
+                },
+                {
+                    "date_start": "2021-02-27",
+                    "date_end": "2021-02-28",
+                    "note": "The province reported six ICU patients on each day. COVID-19 Tracker Canada listed five.",
+                    "source": "https://www.gov.nl.ca/releases/2021/health/0227n02/; https://www.gov.nl.ca/releases/2021/health/0228n01/"
+                },
+                {
+                    "date_start": "2021-03-02",
+                    "date_end": "2021-03-04",
+                    "note": "Provincial releases reported five, three and two ICU patients on March 2, 3 and 4, respectively. COVID-19 Tracker Canada listed six, five and five.",
+                    "source": "https://www.gov.nl.ca/releases/2021/health/0302n02/; https://www.gov.nl.ca/releases/2021/health/0303n03/; https://www.gov.nl.ca/releases/2021/health/0304n02/"
+                },
+                {
+                    "date_start": "2021-03-07",
+                    "date_end": "2021-03-08",
+                    "note": "The province reported that all three hospital patients were in intensive care on both days. COVID-19 Tracker Canada listed two ICU patients.",
+                    "source": "https://www.gov.nl.ca/releases/2021/health/0307n01/; https://www.gov.nl.ca/releases/2021/health/0308n03/"
+                },
+                {
+                    "date_start": "2021-03-11",
+                    "date_end": "2021-03-15",
+                    "note": "The province reported two ICU patients each day. COVID-19 Tracker Canada listed three. The provincial dashboard series begins on March 16 with two ICU patients.",
+                    "source": "https://www.gov.nl.ca/releases/2021/health/0311n03/; https://www.gov.nl.ca/releases/2021/health/0312n04/; https://www.gov.nl.ca/releases/2021/health/0313n01/; https://www.gov.nl.ca/releases/2021/health/0314n01/; https://www.gov.nl.ca/releases/2021/health/0315n01/"
                 }
             ]
         },
