@@ -979,10 +979,46 @@
             ],
             "sk": [
                 {
-                    "date_start": "",
-                    "date_end": "",
-                    "note": "ICU admissions begin being counted on 2022-06-19.",
-                    "source": "https://web.archive.org/web/20220810005453/https://pubsaskdev.blob.core.windows.net/pubsask-prod/136327/Integrated%2BEpi%2BSit%2BMonthly%2BReport%2BJuly%2B21%2B2022.pdf"
+                    "date_start": "2020-03-29",
+                    "date_end": "2023-12-30",
+                    "note": "Saskatchewan reports COVID-positive ICU admissions. Infection may be incidental to the reason for admission. Later Community Respiratory Illness Surveillance Program (CRISP) reports specify a positive laboratory test within 21 days before admission, during the hospital stay or within seven days of discharge. Historical eligibility criteria and the treatment of repeat ICU admissions are incompletely documented.",
+                    "source": "https://pubsaskdev.blob.core.windows.net/pubsask-prod/143700/CRISP%252BApril%252B26%252B2024.pdf#page=5 (Table 4, p. 5 and technical note 7, p. 10)"
+                },
+                {
+                    "date_start": "2020-03-29",
+                    "date_end": "2023-12-30",
+                    "note": "The 2022-11-24 CRISP report expanded the co-infection category to include combinations involving COVID-19. The effective date and impact on reported COVID-19 ICU admissions are uncertain.",
+                    "source": "https://pubsaskdev.blob.core.windows.net/pubsask-prod/137986/CRISP%252BREPORT%252B2022%252B11%252B10.pdf#page=8 (technical note 9, p. 8); https://pubsaskdev.blob.core.windows.net/pubsask-prod/138096/Nov%252B24%252BCRISP%252BREPORT.pdf#page=9 (technical note 9, p. 9)"
+                },
+                {
+                    "date_start": "2020-03-29",
+                    "date_end": "2023-12-30",
+                    "note": "We assign each period's admissions to its end date and carry the cumulative total forward. Zeros between period ends do not rule out admissions on those days. Counts by age are available separately through 2022-09-10.",
+                    "source": "https://github.com/ccodwg/CovidTimelineCanada/blob/main/extra_data/sk_icu_admissions/sk_icu_admissions.csv"
+                },
+                {
+                    "date_start": "2020-03-29",
+                    "date_end": "2021-09-11",
+                    "note": "We extracted exact counts for 19 four-week periods through 2021-09-11 from the 2022-07-21 monthly report's vector graphic. The first observation on 2020-04-25 covers six admissions in the four weeks beginning 2020-03-29. Patients were already in ICU on 2020-03-28. We added no opening balance for earlier admissions.",
+                    "source": "https://archive.org/download/cc19da_105cb0f6-2565-48fa-beee-7d36cbdc7ef1/cc19da_105cb0f6-2565-48fa-beee-7d36cbdc7ef1.zip/covid-monthly-epi-report_2022-07-21_22-21.pdf#page=4 (Figure 4b, p. 4); https://www.saskatchewan.ca/government/news-and-media/2020/march/28/covid-19-update-march-28"
+                },
+                {
+                    "date_start": "2021-09-12",
+                    "date_end": "2022-09-10",
+                    "note": "Weekly counts begin with the week ending 2021-09-18. We recovered integer counts from CRISP raster charts by measuring bar heights and independently counting pixels by colour. The age counts agreed across methods and the totals matched the chart captions. All four October and November 2022 reports agree by age for the first 40 weeks through 2022-06-18.",
+                    "source": "https://pubsaskdev.blob.core.windows.net/pubsask-prod/137344/CRISP%252BREPORT%252B2022%252B10%252B13.pdf#page=6 (Figure 5, p. 6); https://pubsaskdev.blob.core.windows.net/pubsask-prod/137597/CRISP%252BREPORT%252B2022%252B10%252B27.pdf#page=6 (Figure 5, p. 6)"
+                },
+                {
+                    "date_start": "2022-06-19",
+                    "date_end": "2022-09-10",
+                    "note": "The 2022-11-10 and 2022-11-24 CRISP reports agree by age for all 12 weeks and revise the monthly reports' total from 90 to 104. We retained the full weeks ending 2022-09-03 and 2022-09-10 (11 and 17 admissions). Later charts may cover only part of the first week.",
+                    "source": "https://pubsaskdev.blob.core.windows.net/pubsask-prod/137986/CRISP%252BREPORT%252B2022%252B11%252B10.pdf#page=6 (Figure 5, p. 6); https://pubsaskdev.blob.core.windows.net/pubsask-prod/138096/Nov%252B24%252BCRISP%252BREPORT.pdf#page=7 (Figure 5, p. 7)"
+                },
+                {
+                    "date_start": "2022-09-11",
+                    "date_end": "2023-12-30",
+                    "note": "We extracted identical revised counts for all 68 weeks (500 admissions) from the vector graphics in the 2024-03-15 and 2024-04-26 CRISP reports. Both reports postdate the Canadian COVID-19 Data Archive's CRISP collection. Subsequent revisions are excluded.",
+                    "source": "https://pubsaskdev.blob.core.windows.net/pubsask-prod/143318/CRISP%252BMarch%252B15%252B2024.pdf#page=8 (Figure 3, p. 8); https://pubsaskdev.blob.core.windows.net/pubsask-prod/143700/CRISP%252BApril%252B26%252B2024.pdf#page=7 (Figure 3, p. 7)"
                 }
             ]
         }

@@ -118,7 +118,7 @@
 | ON    | - Not available                                                                                                                                                                                                                                                  |
 | PE    | - PEI daily news releases (2021-04-18–2021-12-30)<br>- PEI COVID-19 testing and case data webpage (2021-12-31–2023-08-26)<br>- PEI Respiratory Illness Summary (2023-09-23–2023-12-30)                                                                           |
 | QC    | - INSPQ time series data CSV (2020-01-24–2023-11-29)                                                                                                                                                                                                             |
-| SK    | - Saskatchewan monthly COVID-19 situation report (2022-06-25–2022-09-10)<br>- Saskatchewan community respiratory illness surveillance program (CRISP) report (2022-09-17–2023-12-30)                                                                             |
+| SK    | - Monthly COVID-19 situation report, July 21, 2022 (2020-04-25–2021-09-11)<br>- CRISP, Oct 13 & 27 and Nov 10 & 24, 2022 (2021-09-18–2022-06-18)<br>- CRISP, Nov 10 & 24, 2022 (2022-06-25–2022-09-10)<br>- CRISP, Mar 15 & Apr 26, 2024 (2022-09-17–2023-12-30) |
 | YT    | - Not available                                                                                                                                                                                                                                                  |
 </details>
 

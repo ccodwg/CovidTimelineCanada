@@ -191,8 +191,10 @@ icu_admissions,PE,PEI daily news releases,fff9248e-fa24-4efb-ae04-000f3e5c815f,r
 icu_admissions,PE,PEI COVID-19 testing and case data webpage,68e5cbb9-0dcc-4a4f-ade0-58a0b06b1455,archive_ts,static/pe/pe_icu_admissions_pt_ts.csv,province_territory,2021-12-31,2023-08-26,,,
 icu_admissions,PE,PEI Respiratory Illness Summary,0c7f33a3-5d07-4db9-9287-d88071e027bc,report,reports/pe/pe_respiratory_illness_report.csv,province_territory,2023-09-23,2023-12-30,,,
 icu_admissions,QC,INSPQ time series data CSV,3b93b663-4b3f-43b4-a23d-cbf6d149d2c5,ts,static/qc/qc_icu_admissions_pt_ts.csv,province_territory,2020-01-24,2023-11-29,1 day forward,,
-icu_admissions,SK,Saskatchewan monthly COVID-19 situation report,105cb0f6-2565-48fa-beee-7d36cbdc7ef1,report,reports/sk/sk_monthly_report.csv,province_territory,2022-06-25,2022-09-10,,,
-icu_admissions,SK,Saskatchewan community respiratory illness surveillance program (CRISP) report,b22d4896-160d-432b-b02a-ba933d14a58a,report,reports/sk/sk_crisp_report.csv,province_territory,2022-09-17,2023-12-30,,,
+icu_admissions,SK,"Monthly COVID-19 situation report, July 21, 2022",105cb0f6-2565-48fa-beee-7d36cbdc7ef1,ts,static/sk/sk_icu_admissions_intervals.csv,province_territory,2020-04-25,2021-09-11,,,
+icu_admissions,SK,"CRISP, Oct 13 & 27 and Nov 10 & 24, 2022",b22d4896-160d-432b-b02a-ba933d14a58a,ts,static/sk/sk_icu_admissions_intervals.csv,province_territory,2021-09-18,2022-06-18,,,
+icu_admissions,SK,"CRISP, Nov 10 & 24, 2022",b22d4896-160d-432b-b02a-ba933d14a58a,ts,static/sk/sk_icu_admissions_intervals.csv,province_territory,2022-06-25,2022-09-10,,,
+icu_admissions,SK,"CRISP, Mar 15 & Apr 26, 2024",b22d4896-160d-432b-b02a-ba933d14a58a,ts,static/sk/sk_icu_admissions_intervals.csv,province_territory,2022-09-17,2023-12-30,,,
 icu_admissions,YT,,,,,,,,,,1
 tests_completed,AB,COVID-19 Alberta statistics app,24a572ea-0de3-4f83-b9b7-8764ea203eb6,ts,static/ab/ab_tests_completed_pt_ts_1.csv,province_territory,2020-01-04,2020-03-05,,,
 tests_completed,AB,COVID-19 Alberta summary statistics,3ced816d-8524-4875-bd69-61fb5603b596,ts,static/ab/ab_tests_completed_pt_ts_2.csv,province_territory,2020-03-06,2023-08-26,,,
