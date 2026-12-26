@@ -182,21 +182,33 @@
             "nb": [
                 {
                     "date_start": "",
-                    "date_end": "2022-04-01",
-                    "note": "Definition unknown.",
-                    "source": ""
+                    "date_end": "2022-10-15",
+                    "note": "Deaths are assigned by date of death and health region using revised data obtained from the New Brunswick Department of Health through access to information request ATI 9925. These data include retrospective revisions and differ from counts reported at the time. The precise inclusion criteria for all deaths in the disclosure are unavailable.",
+                    "source": "https://archive.org/download/cc19da_extra-datasets/nb/FOI-ATI-9925.zip (2026-12-09 ATI 9925_COVID Deaths.pdf); https://archive.org/download/cc19da_extra-datasets/nb/Deceased-Reconciliation.zip/Deceased-Reconciliation.pdf (pp. 1–4)"
                 },
                 {
-                    "date_start": "2022-04-02",
-                    "date_end": "2023-09-01",
-                    "note": "Definition: 'A death is determined to be COVID-19 related if the attending physician has identified that COVID-19 was a primary or contributing factor. If the cause of death is unclear, Public Health may request additional clarification from the vulnerable setting, or a Medical Officer of Health.' Included deceased cases reported within and outside of hospital.",
-                    "source": "https://web.archive.org/web/20220405174334/https://www2.gnb.ca/content/dam/gnb/Departments/eco-bce/Promo/covid-19/report-rapport/March27toApril2-2022.pdf (footnotes 6 and 7 on page 5); https://web.archive.org/web/20221220173512/https://www2.gnb.ca/content/dam/gnb/Departments/eco-bce/Promo/covid-19/report-rapport/covid-report-2022-week-50.pdf (Definitions)"
+                    "date_start": "2022-10-16",
+                    "date_end": "2023-08-26",
+                    "note": "Daily counts by date of death were extracted from Figure 5 of the final COVIDWATCH report. They include deaths inside and outside hospital for which the attending physician identified COVID-19 as a primary or contributing factor. Although public regional reporting continued through December 10, 2022, regional counts by date of death end on October 15. Deaths from October 16 onward are assigned to Unknown (9999).",
+                    "source": "https://www.gnb.ca/content/dam/GNB3/t/ls/hea/covid/covid-report-2023-weeks-30-34.pdf (Figure 5, p. 6 and definitions, p. 11); https://archive.org/download/cc19da_25a997a0-60b9-45e2-8e1c-3fbfe4ae99e7/cc19da_25a997a0-60b9-45e2-8e1c-3fbfe4ae99e7.zip/weekly-update-full-report_2022-04-05_20-00.pdf (footnotes 6 and 7, p. 5)"
                 },
                 {
-                    "date_start": "2023-09-02",
+                    "date_start": "2023-06-30",
+                    "date_end": "2023-08-26",
+                    "note": "Deaths may be undercounted because registration took about two months on average. The final COVIDWATCH report recorded only two deaths in its last 28 days, including none from August 13 to 26, 2023. The count for April 30 to May 27, 2023 rose from zero in the May report to eight in the final report.",
+                    "source": "https://www2.gnb.ca/content/dam/gnb/Departments/eco-bce/Promo/covid-19/report-rapport/covid-report-2023-week-5.pdf (p. 6); https://www.gnb.ca/content/dam/GNB3/t/ls/hea/covid/covid-report-2023-week-21.pdf (Figure 5, p. 6); https://www.gnb.ca/content/dam/GNB3/t/ls/hea/covid/covid-report-2023-weeks-30-34.pdf (Figure 5, p. 6)"
+                },
+                {
+                    "date_start": "2023-08-27",
                     "date_end": "",
-                    "note": "Definition: 'A confirmed case who was admitted to hospital and whose death occurred during their stay. A death due to COVID-19 or influenza does not mean that it was necessarily the primary or contributing factor to the cause of death.'",
-                    "source": "https://web.archive.org/web/20230913182732/https://www2.gnb.ca/content/dam/gnb/Corporate/Promo/respiratory-respiratoire/RespiratoryReport2023-24-Week-35.pdf (Appendix A); https://web.archive.org/web/20230913134246/https://www.cbc.ca/news/canada/new-brunswick/covid-19-new-brunswick-deaths-hospitalizations-respiratory-watch-influzenza-russell-1.6963073"
+                    "note": "Deaths are restricted to confirmed cases who died during a hospital admission, regardless of whether COVID-19 contributed to death. Weekly counts are assigned to the Saturday ending the week of death, beginning September 2, 2023.",
+                    "source": "https://archive.org/download/cc19da_2e985e29-fbf0-4039-99d5-4eb8870862cc/cc19da_2e985e29-fbf0-4039-99d5-4eb8870862cc.zip/RespiratoryReport_2023-09-13_22-18.pdf (Figure 7, p. 10 and Appendix A, p. 14); https://archive.org/download/cc19da_2e985e29-fbf0-4039-99d5-4eb8870862cc/cc19da_2e985e29-fbf0-4039-99d5-4eb8870862cc.zip/RespiratoryReport_2024-01-09_22-18.pdf (Figure 7, p. 10); https://archive.org/download/cc19da_314c507d-7e48-476e-937b-965499f51e8e/cc19da_314c507d-7e48-476e-937b-965499f51e8e.zip/covid19v2_2024-01-30_22-15.csv"
+                },
+                {
+                    "date_start": "",
+                    "date_end": "",
+                    "note": "An alternative time series based on publicly reported cumulative deaths is available in extra_data/nb_deaths. As of December 30, 2023, the main series includes 988 deaths, compared with 989 in the alternative series. The discrepancy remains unresolved.",
+                    "source": "https://github.com/ccodwg/CovidTimelineCanada/blob/main/extra_data/nb_deaths/README.md"
                 }
             ],
             "ns": [
