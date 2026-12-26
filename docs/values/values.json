@@ -113,10 +113,16 @@
                     "source": "https://novascotia.ca/news/release/?id=20220222005"
                 },
                 {
+                    "date_start": "2023-05-31",
+                    "date_end": "2023-05-31",
+                    "note": "The dashboard and monthly summary both count cases from 2022-07-01. Their cumulative totals rose from 38,324 on May 22 to 38,520 on May 31. The resulting increment of 196 adds one case to the previous estimate. Its date of occurrence is unknown.",
+                    "source": "https://archive.org/download/cc19da_369d8d34-c8f7-4594-8e5c-7c4ccc00a7a4/cc19da_369d8d34-c8f7-4594-8e5c-7c4ccc00a7a4.zip/COVID_TESTING_V6_PROD_2023-05-25_22-20.json; https://archive.org/download/cc19da_1bfed24d-51d3-443e-b13f-d36f55ae19d0/cc19da_1bfed24d-51d3-443e-b13f-d36f55ae19d0.zip/COVID-19-epidemiologic-summary_2023-06-23_22-20.pdf (Figure 1)"
+                },
+                {
                     "date_start": "2023-09-30",
                     "date_end": "2023-09-30",
-                    "note": "Values for 2023-09-30 may be slightly overcounted due to a small overlap between this report (2023-08-27 to 2023-09-30) and the previous report (2023-08-01 to 2023-08-31).",
-                    "source": "https://web.archive.org/web/20231014151241/https://novascotia.ca/dhw/cdpc/respiratory-watch/respiratory-watch-2023-35-39.pdf"
+                    "note": "The August summary and Respiratory Watch overlap by five days (August 27–31). The increase from 2022-08-28 through 2023-08-31 was 24,903 cases, compared with 24,800 for the season ending 2023-08-26. We used the estimated overlap of 103 to reconcile reporting vintages, reducing the September 30 increment from 1,476 to 1,373.",
+                    "source": "https://archive.org/download/cc19da_1bfed24d-51d3-443e-b13f-d36f55ae19d0/cc19da_1bfed24d-51d3-443e-b13f-d36f55ae19d0.zip/COVID-19-epidemiologic-summary_2023-09-18_22-19.pdf (Figure 1); https://web.archive.org/web/20231014151241/https://novascotia.ca/dhw/cdpc/respiratory-watch/respiratory-watch-2023-35-39.pdf; https://novascotia.ca/dhw/populationhealth/documents/influenza-surveillance-report-2023-2024.pdf (p. 3)"
                 }
             ],
             "nt": [
@@ -323,8 +329,8 @@
                 {
                     "date_start": "2023-09-30",
                     "date_end": "2023-09-30",
-                    "note": "Values for 2023-09-30 may be slightly overcounted due to a small overlap between this report (2023-08-27 to 2023-09-30) and the previous report (2023-08-01 to 2023-08-31).",
-                    "source": "https://web.archive.org/web/20231014151241/https://novascotia.ca/dhw/cdpc/respiratory-watch/respiratory-watch-2023-35-39.pdf"
+                    "note": "The August summary’s daily death chart places both August deaths before the August 27–31 overlap with Respiratory Watch, so we made no adjustment.",
+                    "source": "https://archive.org/download/cc19da_1bfed24d-51d3-443e-b13f-d36f55ae19d0/cc19da_1bfed24d-51d3-443e-b13f-d36f55ae19d0.zip/COVID-19-epidemiologic-summary_2023-09-18_22-19.pdf (Figure 4); https://web.archive.org/web/20231014151241/https://novascotia.ca/dhw/cdpc/respiratory-watch/respiratory-watch-2023-35-39.pdf"
                 }
             ],
             "nt": [
