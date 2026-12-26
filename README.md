@@ -103,6 +103,8 @@ For New Brunswick provincial cases, we use daily COVIDWATCH counts from August 2
 
 New Brunswick deaths are a retrospective exception to the report-date convention. We use the date of death through August 26, 2023 and the Saturday ending each week of death from August 27, 2023. Canadian totals combine jurisdiction-specific date conventions. See the [death data notes](docs/values/values.json) and the [alternative New Brunswick reporting history](extra_data/nb_deaths/README.md).
 
+National hospital and ICU occupancy data from the Public Health Agency of Canada (PHAC) have incomplete coverage that varies over time. PHAC's final series appears to include Québec in hospital totals but omit its separate ICU counts for much of the pandemic. Compare hospital and ICU occupancy with caution and see the [national occupancy notes](docs/values/values.json) and [historical PHAC releases](extra_data/can_occupancy/can_occupancy.csv).
+
 For vaccine administration, we sample cumulative counts on Saturdays through January 22, 2022 and Sundays beginning January 30, 2022. We use Quebec's vaccination dates without shifting them forward. Alberta and Canada have data by dose number through September 10, 2023 and totals through December 3, including an incomplete estimate for Alberta. The other provinces and territories have data through December 3, except Quebec, which continues through December 31. See the [vaccine administration notes](docs/values/values.json).
 
 The `CovidTimelineCanada` dataset excludes recovered and active cases, as regions ceased reporting these values, and they provided little additional value beyond the case and death numbers.

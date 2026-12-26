@@ -21,6 +21,8 @@ This repository contains several datasets that do not fit into the main datasets
 
 ### Extra hospital/ICU data
 
+- Historical releases of Canadian COVID-19 hospital and ICU occupancy ([`extra_data/can_occupancy/can_occupancy.csv`](/extra_data/can_occupancy/can_occupancy.csv))
+  - The January 18 and February 8, 2024 releases preserve PHAC counts before [major retrospective revisions](../docs/values/values.json).
 - Extra hospital/ICU occupancy or admission data ([`extra_data/hospital_icu_extra/hosp_icu_extra.csv`](/extra_data/hospital_icu_extra/hospital_icu_extra.csv))
   - This dataset supplements the main hospital/ICU occupancy and admission datasets. Most columns distinguish occupancy or admissions "for" COVID-19 from those "with" COVID-19. The exact meaning of each column is described in the [README file](/extra_data/hospital_icu_extra/README.md).
 - Canadian Critical Care Society (CCCS) hospitalization/ICU time series ([`extra_data/cccs_hospitalization_icu/cccs_hospitalization_icu_ts.csv`](/extra_data/cccs_hospitalization_icu_ts/cccs_hospitalization_icu_ts.csv))

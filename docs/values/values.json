@@ -334,12 +334,56 @@
             "hr": "na"
         },
         "data_notes": {
-            "can": {
-                "date_start": "",
-                "date_end": "",
-                "note": "Described as 'the total number of hospital beds occupied by COVID-19 patients'.",
-                "source": "https://web.archive.org/web/20231220092425/https://health-infobase.canada.ca/covid-19/current-situation.html (Hospital use)"
-            },
+            "can": [
+                {
+                    "date_start": "",
+                    "date_end": "",
+                    "note": "Described as 'the total number of hospital beds occupied by COVID-19 patients'.",
+                    "source": "https://web.archive.org/web/20231220092425/https://health-infobase.canada.ca/covid-19/current-situation.html (Hospital use)"
+                },
+                {
+                    "date_start": "",
+                    "date_end": "",
+                    "note": "PHAC's final release provides a broad hospital census. It includes reported ICU patients and may also include patients whose ICU status is unknown. Subtracting reported ICU occupancy therefore does not reliably give the number of patients outside the ICU.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2024-03-25/covid19-epiSummary-hospVentICU.csv (COVID_HOSP, COVID_ICU and COVID_OTHER)"
+                },
+                {
+                    "date_start": "",
+                    "date_end": "",
+                    "note": "Timeline uses COVID_HOSP directly from the Public Health Agency of Canada (PHAC), without summing provincial and territorial counts. Coverage is incomplete. Reporting jurisdictions, frequency and definitions vary, and daily counts can include earlier reports.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2024-03-25/covid19-epiSummary-hospVentICU.csv"
+                },
+                {
+                    "date_start": "",
+                    "date_end": "",
+                    "note": "Timeline uses observations through December 31, 2023 from PHAC's final release of March 28, 2024. The last federal census was March 26, 2024. PHAC discontinued reporting on April 4, 2024, citing insufficient data for a valid national count and weekly trend.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2024-03-25/covid19-epiSummary-hospVentICU.csv; https://health-infobase.canada.ca/covid-19/archive/2024-04-15/current-situation.html"
+                },
+                {
+                    "date_start": "",
+                    "date_end": "",
+                    "note": "On December 6, 2023, Québec changed how it identified COVID-19 hospitalizations, revised its historical totals and stopped providing the ICU breakdown. Timeline's provincial series retains the earlier definition.",
+                    "source": "https://www.donneesquebec.ca/recherche/dataset/99517f1f-9e4d-4853-98da-47f7cafb4d77/resource/2227d1b2-8449-4a3d-9c3b-682226dfe687/download/listevariables_notesmetho_hospit_20231205.pdf (p. 2); https://github.com/ccodwg/CovidTimelineCanada/issues/129#issuecomment-1844194919"
+                },
+                {
+                    "date_start": "2020-04-06",
+                    "date_end": "",
+                    "note": "PHAC's February 15, 2024 revision generally increased hospital counts and reduced ICU counts for observations from April 6, 2020 onward. Comparisons with archived Québec data strongly suggest that PHAC incorporated a broader Québec hospital census without the separate ICU count. The match is closer in 2020–2022 than in 2023. We could not verify PHAC's exact method.",
+                    "source": "https://web.archive.org/web/20240213221118id_/https://health-infobase.canada.ca/src/data/covidLive/covid19-epiSummary-hospVentICU.csv; https://web.archive.org/web/20240216155754id_/https://health-infobase.canada.ca/src/data/covidLive/covid19-epiSummary-hospVentICU.csv; https://archive.org/download/cc19da_f0c25e20-2a6c-4f9a-adc3-61b28ab97245/cc19da_f0c25e20-2a6c-4f9a-adc3-61b28ab97245.zip/COVID19_Qc_HistoHospit_2023-12-05_22-27.csv; https://archive.org/download/cc19da_3b93b663-4b3f-43b4-a23d-cbf6d149d2c5/cc19da_3b93b663-4b3f-43b4-a23d-cbf6d149d2c5.zip/covid19-hist_2024-01-31_22-45.csv"
+                },
+                {
+                    "date_start": "2023-08-01",
+                    "date_end": "",
+                    "note": "PHAC's February 22, 2024 revision appears to update an Alberta contribution held constant at July 24 levels. For August 1–28, 2023, the adjustments closely match the differences between Alberta's daily counts and those July counts. Reporting frequency and coverage remain uncertain later in 2023.",
+                    "source": "https://web.archive.org/web/20240222235933id_/https://health-infobase.canada.ca/src/data/covidLive/covid19-epiSummary-hospVentICU.csv; https://archive.org/download/cc19da_3ced816d-8524-4875-bd69-61fb5603b596/cc19da_3ced816d-8524-4875-bd69-61fb5603b596.zip/covid-19-alberta-statistics-summary-data_2023-07-26_22-11.csv; https://archive.org/download/cc19da_3ced816d-8524-4875-bd69-61fb5603b596/cc19da_3ced816d-8524-4875-bd69-61fb5603b596.zip/covid-19-alberta-statistics-summary-data_2023-10-02_22-10.csv"
+                },
+                {
+                    "date_start": "",
+                    "date_end": "",
+                    "note": "The supplementary CSV pairs hospital and ICU counts by PHAC release date. The January 18, 2024 release predates the January 25 revision that appears to have changed Ontario's ICU contribution. The February 8 release retains Québec's earlier ICU breakdown. Both appear to carry Québec's December 4, 2023 counts forward through year-end. No single release is preferable for every period.",
+                    "source": "https://github.com/ccodwg/CovidTimelineCanada/blob/main/extra_data/can_occupancy/can_occupancy.csv; https://github.com/ccodwg/CovidTimelineCanada/blob/1581b46796e28cd589b28391f7a65ffa5f5eadac/data/can/hospitalizations_can.csv; https://github.com/ccodwg/CovidTimelineCanada/blob/6ad61d68c49b81427c45b7e9676276ae76a87fb6/data/can/hospitalizations_can.csv"
+                }
+            ],
             "ab": [
                 {
                     "date_start": "",
@@ -504,12 +548,70 @@
             "pt": "pt",
             "hr": "na"
         },
-        "can": {
-                "date_start": "",
-                "date_end": "",
-                "note": "Described as 'the number of ICU beds occupied by COVID-19 patients'.",
-                "source": "https://web.archive.org/web/20231220092425/https://health-infobase.canada.ca/covid-19/current-situation.html (Hospital use)"
-            },
+        "data_notes": {
+            "can": [
+                {
+                    "date_start": "",
+                    "date_end": "",
+                    "note": "Described as 'the number of ICU beds occupied by COVID-19 patients'.",
+                    "source": "https://web.archive.org/web/20231220092425/https://health-infobase.canada.ca/covid-19/current-situation.html (Hospital use)"
+                },
+                {
+                    "date_start": "",
+                    "date_end": "",
+                    "note": "PHAC's final ICU series appears to omit Québec's ICU contribution for much of the pandemic. This can put the national count below the sum of reported provincial counts. Because hospital and ICU coverage differ, the national ICU-to-hospital occupancy ratio cannot reliably measure the proportion of hospitalized COVID-19 patients in intensive care.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2024-03-25/covid19-epiSummary-hospVentICU.csv"
+                },
+                {
+                    "date_start": "",
+                    "date_end": "",
+                    "note": "Timeline uses COVID_ICU directly from the Public Health Agency of Canada (PHAC), without summing provincial and territorial counts. Coverage is incomplete. Reporting jurisdictions, frequency and definitions vary, and daily counts can include earlier reports.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2024-03-25/covid19-epiSummary-hospVentICU.csv"
+                },
+                {
+                    "date_start": "",
+                    "date_end": "",
+                    "note": "Retrospective revisions materially affect historical comparisons. For April 1, 2020 through December 31, 2023, Timeline uses PHAC's final March 28, 2024 release, which reports 18.2% fewer ICU bed-days than the February 8, 2024 release.",
+                    "source": "https://web.archive.org/web/20240213221118id_/https://health-infobase.canada.ca/src/data/covidLive/covid19-epiSummary-hospVentICU.csv; https://health-infobase.canada.ca/src/data/covidLive/archive/2024-03-25/covid19-epiSummary-hospVentICU.csv"
+                },
+                {
+                    "date_start": "2020-04-06",
+                    "date_end": "",
+                    "note": "Québec changed its hospitalization methodology on December 6, 2023 and stopped providing the ICU breakdown. PHAC's February 15, 2024 revision lowered every national ICU count from April 6, 2020 through December 31, 2023. The reductions closely track Québec's earlier ICU counts in 2020–2022, less so in 2023.",
+                    "source": "https://www.donneesquebec.ca/recherche/dataset/99517f1f-9e4d-4853-98da-47f7cafb4d77/resource/2227d1b2-8449-4a3d-9c3b-682226dfe687/download/listevariables_notesmetho_hospit_20231205.pdf (p. 2); https://web.archive.org/web/20240213221118id_/https://health-infobase.canada.ca/src/data/covidLive/covid19-epiSummary-hospVentICU.csv; https://web.archive.org/web/20240216155754id_/https://health-infobase.canada.ca/src/data/covidLive/covid19-epiSummary-hospVentICU.csv; https://archive.org/download/cc19da_f0c25e20-2a6c-4f9a-adc3-61b28ab97245/cc19da_f0c25e20-2a6c-4f9a-adc3-61b28ab97245.zip/COVID19_Qc_HistoHospit_2023-12-05_22-27.csv"
+                },
+                {
+                    "date_start": "2020-04-01",
+                    "date_end": "2020-04-30",
+                    "note": "PHAC's January 25, 2024 revision suggests a shift from Ontario's count of ICU patients currently testing positive to its broader count of COVID-related critical illness, which includes formerly positive patients. Throughout April 2020, Ontario recorded zero in the broader field even as it reported ICU patients testing positive. This apparent shift cannot explain the full revision.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2024-01-15/covid19-epiSummary-hospVentICU.csv; https://archive.org/download/cc19da_f1e1a857-fab8-4c25-a132-f474fab93622/cc19da_f1e1a857-fab8-4c25-a132-f474fab93622.zip/covid19-epiSummary-hospVentICU_2024-01-25_22-15.csv; https://archive.org/download/cc19da_4b214c24-8542-4d26-a850-b58fc4ef6a30/cc19da_4b214c24-8542-4d26-a850-b58fc4ef6a30.zip/lhin_hospital_icu_covid_data_2024-01-25_22-19.csv"
+                },
+                {
+                    "date_start": "2020-07-03",
+                    "date_end": "2020-07-03",
+                    "note": "Both Ontario ICU fields were zero on July 3, 2020. The final national count fell from 86 to 15 that day and rebounded to 81 the next day.",
+                    "source": "https://archive.org/download/cc19da_4b214c24-8542-4d26-a850-b58fc4ef6a30/cc19da_4b214c24-8542-4d26-a850-b58fc4ef6a30.zip/lhin_hospital_icu_covid_data_2024-01-25_22-19.csv; https://health-infobase.canada.ca/src/data/covidLive/archive/2024-03-25/covid19-epiSummary-hospVentICU.csv"
+                },
+                {
+                    "date_start": "2023-09-10",
+                    "date_end": "2023-10-21",
+                    "note": "Technical problems interrupted Ontario's ICU reporting from September 9 through October 20, 2023. This interruption appears to affect national counts from September 10 through October 21, 2023 in both the February 8 and final releases.",
+                    "source": "https://data.ontario.ca/dataset/covid-19-cases-in-hospital-and-icu-by-ontario-health-region/resource/e760480e-1f95-4634-a923-98161cfb02fa; https://web.archive.org/web/20240213221118id_/https://health-infobase.canada.ca/src/data/covidLive/covid19-epiSummary-hospVentICU.csv; https://health-infobase.canada.ca/src/data/covidLive/archive/2024-03-25/covid19-epiSummary-hospVentICU.csv"
+                },
+                {
+                    "date_start": "2023-08-01",
+                    "date_end": "",
+                    "note": "PHAC's February 22, 2024 revision appears to replace repeated July counts with updated Alberta ICU counts for August 1–28, 2023. Coverage later that year remains uncertain.",
+                    "source": "https://web.archive.org/web/20240222235933id_/https://health-infobase.canada.ca/src/data/covidLive/covid19-epiSummary-hospVentICU.csv; https://archive.org/download/cc19da_3ced816d-8524-4875-bd69-61fb5603b596/cc19da_3ced816d-8524-4875-bd69-61fb5603b596.zip/covid-19-alberta-statistics-summary-data_2023-10-02_22-10.csv"
+                },
+                {
+                    "date_start": "",
+                    "date_end": "",
+                    "note": "In the supplementary CSV, the February 8, 2024 release retains Québec's earlier ICU breakdown and is generally preferable for historical ICU comparisons where coverage permits. The January 18, 2024 release predates the January 25 revision and may be more informative for April 2020 and autumn 2023. Both appear to carry Québec's December 4, 2023 counts forward through year-end.",
+                    "source": "https://github.com/ccodwg/CovidTimelineCanada/blob/main/extra_data/can_occupancy/can_occupancy.csv; https://github.com/ccodwg/CovidTimelineCanada/blob/1581b46796e28cd589b28391f7a65ffa5f5eadac/data/can/icu_can.csv; https://github.com/ccodwg/CovidTimelineCanada/blob/6ad61d68c49b81427c45b7e9676276ae76a87fb6/data/can/icu_can.csv"
+                }
+            ]
+        },
         "ab": [
             {
                 "date_start": "",
