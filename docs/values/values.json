@@ -87,6 +87,24 @@
             ],
             "ns": [
                 {
+                    "date_start": "2021-12-10",
+                    "date_end": "2022-03-04",
+                    "note": "Beginning 2021-12-10, Nova Scotia reported cases by health zone using positive laboratory results in place of Panorama records. Counts may include multiple positive results for the same person.",
+                    "source": "https://novascotia.ca/news/release/?id=20211210011"
+                },
+                {
+                    "date_start": "2021-12-25",
+                    "date_end": "2022-02-20",
+                    "note": "Nova Scotia subsequently identified 399 repeat positives across nine weekend and holiday reporting periods. The original counts were retained because no breakdown by health zone was provided.",
+                    "source": "https://novascotia.ca/news/release/?id=20211229002; https://novascotia.ca/news/release/?id=20220104001; https://novascotia.ca/news/release/?id=20220110002; https://novascotia.ca/news/release/?id=20220117005; https://novascotia.ca/news/release/?id=20220124001; https://novascotia.ca/news/release/?id=20220131001; https://novascotia.ca/news/release/?id=20220207003; https://novascotia.ca/news/release/?id=20220214003; https://novascotia.ca/news/release/?id=20220222005"
+                },
+                {
+                    "date_start": "2022-02-21",
+                    "date_end": "2022-02-22",
+                    "note": "All 263 cases reported for 2022-02-21 and 2022-02-22 combined are assigned to 2022-02-22. The cumulative count is unchanged on 2022-02-21.",
+                    "source": "https://novascotia.ca/news/release/?id=20220222005"
+                },
+                {
                     "date_start": "2023-09-30",
                     "date_end": "2023-09-30",
                     "note": "Values for 2023-09-30 may be slightly overcounted due to a small overlap between this report (2023-08-27 to 2023-09-30) and the previous report (2023-08-01 to 2023-08-31).",
@@ -270,6 +288,30 @@
                 }
             ],
             "ns": [
+                {
+                    "date_start": "2021-12-10",
+                    "date_end": "2022-03-04",
+                    "note": "Deaths are assigned to the date they were announced, which may differ from the date of death. Zeros for zones with no deaths announced are inferred.",
+                    "source": "https://novascotia.ca/news/release/?id=20220216003"
+                },
+                {
+                    "date_start": "2021-12-10",
+                    "date_end": "2022-03-04",
+                    "note": "On 51 dates with no death announcement, zero deaths were inferred. Release citations for 50 of these dates support case counts only.",
+                    "source": "https://novascotia.ca/news/release/?id=20220121006 (example)"
+                },
+                {
+                    "date_start": "2022-02-11",
+                    "date_end": "2022-02-11",
+                    "note": "The death announced on 2022-02-11 is assigned to Unknown because no health zone was reported.",
+                    "source": "https://novascotia.ca/news/release/?id=20220211005"
+                },
+                {
+                    "date_start": "2022-03-04",
+                    "date_end": "2022-03-04",
+                    "note": "As of 2022-03-04, cumulative deaths totalled 211 based on announcements and 212 on the provincial dashboard. Both increased by four that day. No additional death could be assigned to a date or health zone.",
+                    "source": "https://novascotia.ca/news/release/?id=20220304004; https://archive.org/download/cc19da_c02c61b2-5950-4c78-b2a0-c6b7810a0288/cc19da_c02c61b2-5950-4c78-b2a0-c6b7810a0288.zip/Deaths_V5_PROD_2022-03-04_22-10.json"
+                },
                 {
                     "date_start": "2023-09-30",
                     "date_end": "2023-09-30",
