@@ -111,6 +111,42 @@
             ],
             "sk": [
                 {
+                    "date_start": "2020-03-11",
+                    "date_end": "2020-08-02",
+                    "note": "Timeline reconstructs cases in the 13 reporting zones from Ministry of Health disclosure HE10-22G. Through August 2, dates follow the Roy Romanow Provincial Laboratory (RRPL) field “Date Tested Overall” and may differ from public report dates.",
+                    "source": "https://archive.org/download/cc19da_extra-datasets/sk/FOI-HE10-22G.zip (HE10-22G, By zones, rows 180–181)"
+                },
+                {
+                    "date_start": "2020-08-03",
+                    "date_end": "2020-08-03",
+                    "note": "August 3 is the first day based on Ministry reporting summaries and the last day Timeline uses the disclosure. The Ministry identified six cases counted under both date conventions. The records cannot establish which, if any, were counted twice in Timeline.",
+                    "source": "https://github.com/jeanpaulrsoucy/data-gripes/blob/1df60b762757622ec18b8422f2d91f473e38a2dd/covid-19-in-saskatchewan/raw/sk-foi.pdf (p. 4)"
+                },
+                {
+                    "date_start": "2020-08-04",
+                    "date_end": "2020-08-04",
+                    "note": "Saskatchewan replaced six regions with 13 zones. As Timeline switches to dashboard cumulative counts, Not Assigned (Unknown) falls from 45 to zero and named zones gain 53 cases. The provincial total rises by eight despite nine newly announced cases.",
+                    "source": "https://www.saskatchewan.ca/government/news-and-media/2020/august/04/covid-19-update-august-4; https://github.com/jeanpaulrsoucy/data-gripes/blob/1df60b762757622ec18b8422f2d91f473e38a2dd/covid-19-in-saskatchewan/process_data.R (combined series)"
+                },
+                {
+                    "date_start": "2022-02-06",
+                    "date_end": "2022-02-12",
+                    "note": "The final daily dashboard total on February 6 matches the first weekly report’s cumulative count through February 5 (123,258). Timeline carries 1,486 cases pending geographic assignment into the week of February 6–12 as Unknown. From then on, Unknown includes cases unallocated in Timeline even if the province later assigned them to a zone.",
+                    "source": "https://archive.org/download/cc19da_95de79d5-5e5c-45c2-bbab-41daf3dbee5d/cc19da_95de79d5-5e5c-45c2-bbab-41daf3dbee5d.zip/health-wellness-covid-19-cases_2022-02-06_22-29.json (highlights); https://archive.org/download/cc19da_2b3954e7-a659-4555-b02e-3fcc4b1f0960/cc19da_2b3954e7-a659-4555-b02e-3fcc4b1f0960.zip/covid-weekly-epi-report_2022-02-10_22-31.pdf (pp. 4–5, Table 2 and Figure 3)"
+                },
+                {
+                    "date_start": "2022-02-12",
+                    "date_end": "2022-06-25",
+                    "note": "Saskatchewan restricted PCR testing to priority groups and switched to weekly reporting. Regional totals accumulate weekly laboratory-confirmed cases by zone, including revisions when available. Timeline uses weekly PHAC provincial totals, which match Saskatchewan’s cumulative Panorama counts. Reporting delays and revisions can make provincial increases differ from the sum of new cases reported by zone.",
+                    "source": "https://www.saskatchewan.ca/government/news-and-media/2022/february/03/living-with-covid-transition-of-public-health-management; https://archive.org/download/cc19da_2b3954e7-a659-4555-b02e-3fcc4b1f0960/cc19da_2b3954e7-a659-4555-b02e-3fcc4b1f0960.zip/covid-weekly-epi-report_2022-02-17_22-33.pdf (pp. 7–9 and 18, Table 2, Figure 3 and methods); https://archive.org/download/cc19da_314c507d-7e48-476e-937b-965499f51e8e/cc19da_314c507d-7e48-476e-937b-965499f51e8e.zip/covid19v2_2024-01-30_22-15.csv"
+                },
+                {
+                    "date_start": "2022-07-02",
+                    "date_end": "2023-12-30",
+                    "note": "After zone reporting ended on June 25, Timeline adds provincial PHAC changes to Unknown and holds named zones constant. The regional sum remains 157 cases above the provincial total. Weekly counts during monthly reporting may reflect retrospective allocation.",
+                    "source": "https://health-infobase.canada.ca/covid-19/archive/2022-07-22/ (Current situation); https://github.com/ccodwg/CovidTimelineCanada/issues/120#issuecomment-1784180120"
+                },
+                {
                     "date_start": "2022-11-05",
                     "date_end": "",
                     "note": "Note: 'Effective Oct 30, 2022 includes cases who tested positive more than once >= 90 days apart.'",
@@ -247,6 +283,20 @@
                     "date_end": "",
                     "note": "Note regarding health regions: 'Confirmed cases are broken down according to the RSS of residence. Homeless people are associated with the support region'.",
                     "source": "https://web.archive.org/web/20231014190201/https://www.inspq.qc.ca/covid-19/donnees/methodologie (Cas confirmés)"
+                }
+            ],
+            "sk": [
+                {
+                    "date_start": "2020-04-04",
+                    "date_end": "2020-08-03",
+                    "note": "Timeline reconstructs deaths from six-region dashboard counts and the August 4 cumulative totals for 13 zones, assuming geographic continuity. The dashboard first showed the regions of three earlier deaths on April 4. Dates reflect changes in the dashboard and may differ from dates of death.",
+                    "source": "https://github.com/jeanpaulrsoucy/data-gripes/blob/1df60b762757622ec18b8422f2d91f473e38a2dd/covid-19-in-saskatchewan/process_data_deaths.R; https://github.com/jeanpaulrsoucy/data-gripes/blob/1df60b762757622ec18b8422f2d91f473e38a2dd/covid-19-in-saskatchewan/raw/cases_2020-09-13.csv (Deaths)"
+                },
+                {
+                    "date_start": "2020-04-04",
+                    "date_end": "2020-07-23",
+                    "note": "Of five deaths in the former North region, four were attributed to North West and one to North Central. Assigning the July 23 increase to North Central is an arbitrary convention. The records cannot independently establish which of the five reporting dates applies.",
+                    "source": "https://github.com/jeanpaulrsoucy/data-gripes/blob/1df60b762757622ec18b8422f2d91f473e38a2dd/covid-19-in-saskatchewan/process_data_deaths.R (North assignment); https://datagripes.substack.com/p/covid-19-in-saskatchewan (addendum)"
                 }
             ]
         }
