@@ -63,6 +63,14 @@
                     "source": "https://web.archive.org/web/20231204225226/https://bccdc.shinyapps.io/respiratory_covid_sitrep/ (Definitions)"
                 }
             ],
+            "mb": [
+                {
+                    "date_start": "2023-07-08",
+                    "date_end": "2023-12-30",
+                    "note": "We estimated regional case counts from Figure 3 of Manitoba's weekly surveillance reports. For September 23 through November 11, we reconstructed regional changes using calibrated pixel measurements of bars in successive reports to account for retrospective revisions to earlier weeks. Manitoba reported 200 cases for the week ending October 21, but the provincial cumulative count rose by 201. From November 18 onward, we retained the original estimates because we could not reliably attribute revisions to individual regions. All regional counts for this period remain estimates.",
+                    "source": "https://www.gov.mb.ca/health/publichealth/surveillance/influenza/historical.html (Figure 3)"
+                }
+            ],
             "nb": [
                 {
                     "date_start": "2022-08-28",
