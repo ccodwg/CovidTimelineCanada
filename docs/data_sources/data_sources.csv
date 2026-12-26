@@ -104,7 +104,7 @@ hosp_occupancy,NS,CTV Atlantic,,report,reports/ns/ns_daily_news_release.csv,prov
 hosp_occupancy,NS,Nova Scotia daily news releases,,report,reports/ns/ns_daily_news_release.csv,province_territory,2020-03-21,2021-01-18,,,,active_hospitalizations,
 hosp_occupancy,NS,Nova Scotia dashboard,0e7a1f46-5d31-4267-be97-831172fa7081,archive_ts,static/ns/ns_hospitalizations_pt_ts_1.csv,province_territory,2021-01-19,2022-01-18,,,,value,
 hosp_occupancy,NS,Nova Scotia dashboard,9bdda695-ee83-4bcc-9d3e-d6a641cae362,archive_ts,static/ns/ns_hospitalizations_pt_ts_2.csv,province_territory,2022-01-19,2022-03-04,,,,value,
-hosp_occupancy,NS,Nova Scotia news releases,7b7be246-cd65-4f35-b354-faa705cacecc,report,reports/ns/ns_weekly_report.csv,province_territory,2022-03-08,2022-04-05,,,,active_hospitalizations,
+hosp_occupancy,NS,Nova Scotia news releases,7b7be246-cd65-4f35-b354-faa705cacecc,report,reports/ns/ns_weekly_report.csv,province_territory,2022-03-08,2022-04-06,,,,active_hospitalizations,"Use the stated hospital census date when available, otherwise the end of the reporting period (March 8 and 22)."
 hosp_occupancy,NS,Nova Scotia dashboard,5d37261a-fcb0-46aa-ab53-9f86dccb2902; 63a4e248-f451-456c-a837-3da75b8fcc5c,report,reports/ns/ns_weekly_report.csv,province_territory,2022-04-12,2023-05-22,,,,active_hospitalizations,"Dashboard snapshots show H_TOTAL, then activehosp from the 2023-02-16 release."
 hosp_occupancy,NT,,,,,,,,,,1,,
 hosp_occupancy,NU,,,,,,,,,,1,,
@@ -137,6 +137,7 @@ icu_occupancy,NL,Newfoundland & Labrador dashboard,34f45670-34ed-415c-86a6-e14d7
 icu_occupancy,NS,Nova Scotia daily news releases,,report,reports/ns/ns_daily_news_release.csv,province_territory,2020-04-08,2021-01-18,,,,active_icu,
 icu_occupancy,NS,Nova Scotia dashboard,0e7a1f46-5d31-4267-be97-831172fa7081,archive_ts,static/ns/ns_icu_pt_ts_1.csv,province_territory,2021-01-19,2022-01-18,,,,value,
 icu_occupancy,NS,Nova Scotia dashboard,9bdda695-ee83-4bcc-9d3e-d6a641cae362,archive_ts,static/ns/ns_icu_pt_ts_2.csv,province_territory,2022-01-19,2022-03-04,,,,value,
+icu_occupancy,NS,Nova Scotia dashboard,5d37261a-fcb0-46aa-ab53-9f86dccb2902,report,reports/ns/ns_weekly_report.csv,province_territory,2022-03-17,2022-04-06,,,,active_icu,In four snapshots H_TOTAL matches the weekly news release. We assign the paired H_ICU count to the same date as the hospital total.
 icu_occupancy,NS,Nova Scotia dashboard,5d37261a-fcb0-46aa-ab53-9f86dccb2902; 63a4e248-f451-456c-a837-3da75b8fcc5c,report,reports/ns/ns_weekly_report.csv,province_territory,2022-04-12,2023-05-22,,,,active_icu,"Dashboard snapshots show H_ICU, then activeicu from the 2023-02-16 release."
 icu_occupancy,NT,,,,,,,,,,1,,
 icu_occupancy,NU,,,,,,,,,,1,,

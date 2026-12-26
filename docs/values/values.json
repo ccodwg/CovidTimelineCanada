@@ -526,6 +526,12 @@
                     "date_end": "",
                     "note": "It is not clear how COVID-19 hospital or ICU occupancy was defined throughout the pandemic, but a sample report from March 2022 notes 'there are 42 people currently hospitalized for COVID-19'.",
                     "source": "https://web.archive.org/web/20250809003606/https://news.novascotia.ca/en/2022/03/25/covid-19-weekly-data-report-march-24"
+                },
+                {
+                    "date_start": "2022-03-08",
+                    "date_end": "2022-04-06",
+                    "note": "We use the hospital census dates given in the weekly news releases (March 17, March 30 and April 6). The March 10 and 24 releases give no census date, so we use the last day of each reporting period (March 8 and 22, respectively).",
+                    "source": "https://novascotia.ca/news/release/?id=20220310001; https://novascotia.ca/news/release/?id=20220318004; https://novascotia.ca/news/release/?id=20220324008; https://novascotia.ca/news/release/?id=20220331008; https://novascotia.ca/news/release/?id=20220407006"
                 }
             ],
             "nu": [
@@ -754,6 +760,20 @@
                     "note": "The province reported two ICU patients each day. COVID-19 Tracker Canada listed three. The provincial dashboard series begins on March 16 with two ICU patients.",
                     "source": "https://www.gov.nl.ca/releases/2021/health/0311n03/; https://www.gov.nl.ca/releases/2021/health/0312n04/; https://www.gov.nl.ca/releases/2021/health/0313n01/; https://www.gov.nl.ca/releases/2021/health/0314n01/; https://www.gov.nl.ca/releases/2021/health/0315n01/"
                 }
+            ],
+            "ns": [
+                {
+                    "date_start": "",
+                    "date_end": "",
+                    "note": "It is not clear how COVID-19 hospital or ICU occupancy was defined throughout the pandemic, but a sample report from March 2022 notes 'there are 42 people currently hospitalized for COVID-19'.",
+                    "source": "https://web.archive.org/web/20250809003606/https://news.novascotia.ca/en/2022/03/25/covid-19-weekly-data-report-march-24"
+                },
+                {
+                    "date_start": "2022-03-17",
+                    "date_end": "2022-04-06",
+                    "note": "We carry the March 4 ICU count forward through March 16. The dashboard reported 12, 13, 11 and 9 ICU patients (H_ICU) alongside hospital totals (H_TOTAL) that match the weekly news releases. Assuming each pair shares a census date, we use March 17, March 22, March 30 and April 6, respectively. The March 24 release gave no census date, so we use the end of the reporting period (March 22).",
+                    "source": "https://archive.org/download/cc19da_5d37261a-fcb0-46aa-ab53-9f86dccb2902/cc19da_5d37261a-fcb0-46aa-ab53-9f86dccb2902.zip"
+                }
             ]
         },
         "ab": [
@@ -802,14 +822,6 @@
                 "date_end": "",
                 "note": "ICU occupancy included only 'with' COVID-19.",
                 "source": "https://web.archive.org/web/20220405174334/https://www2.gnb.ca/content/dam/gnb/Departments/eco-bce/Promo/covid-19/report-rapport/March27toApril2-2022.pdf (footnote 3 on page 1)"
-            }
-        ],
-        "ns": [
-            {
-                "date_start": "",
-                "date_end": "",
-                "note": "It is not clear how COVID-19 hospital or ICU occupancy was defined throughout the pandemic, but a sample report from March 2022 notes 'there are 42 people currently hospitalized for COVID-19'.",
-                "source": "https://web.archive.org/web/20250809003606/https://news.novascotia.ca/en/2022/03/25/covid-19-weekly-data-report-march-24"
             }
         ],
         "nu": [
