@@ -80,7 +80,7 @@ To contribute to this project, please [open an issue on GitHub](https://github.c
 
 ## Technical report and detailed description of data sources
 
-See [Technical report](docs/technical_report/technical_report.md) and [Detailed description of data sources](docs/data_sources/data_sources.md).
+See the [Technical report](docs/technical_report/technical_report.md), [Detailed description of data sources](docs/data_sources/data_sources.md) and [source inventory schema](docs/data_sources/SCHEMA.md).
 
 ## Methodology
 
