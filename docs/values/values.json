@@ -707,6 +707,12 @@
                     "source": "https://web.archive.org/web/20200328023631/https://news.gov.bc.ca/releases/2020EMBC0014-000582"
                 },
                 {
+                    "date_start": "2021-03-04",
+                    "date_end": "2021-03-04",
+                    "note": "The written provincial statement lists 64 ICU patients. We retain the 63 recorded by COVID-19 Tracker Canada and reported by iNFOnews and Victoria Buzz. The discrepancy remains unresolved. Our dashboard series begins March 13.",
+                    "source": "https://news.gov.bc.ca/releases/2021HLTH0018-000401; https://infonews.ca/news/76657/564-new-covid-19-cases-in-bc-36-in-interior-health/; https://victoriabuzz.com/2021/03/bc-reports-564-new-covid-19-cases-and-four-new-deaths-on-march-4th/"
+                },
+                {
                     "date_start": "2021-03-13",
                     "date_end": "2023-04-20",
                     "note": "We date each six-entry dashboard snapshot in Vancouver time. This separates reports that shared a UTC date in April and May 2021. For 85 reports from November 8, 2021 through March 11, 2022, midnight UTC fell on the previous afternoon in B.C. We use the corrected issues for April 28 and August 18, 2022 and carry counts forward between reports.",
