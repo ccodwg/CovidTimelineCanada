@@ -281,6 +281,14 @@
                     "source": "https://web.archive.org/web/20231204225226/https://bccdc.shinyapps.io/respiratory_covid_sitrep/ (Definitions)"
                 }
             ],
+            "mb": [
+                {
+                    "date_start": "2023-12-09",
+                    "date_end": "2023-12-30",
+                    "note": "The cumulative series ends at 2,571 on December 9. In raw_data/reports/mb/mb_weekly_report_2.csv, deaths_weekly records 10, 18 and 9 COVID-associated deaths for the weeks ending December 16, 23 and 30. Cumulative counts were unavailable. Revisions can make weekly counts differ from cumulative changes, as on December 9 (20 versus 37).",
+                    "source": "https://github.com/ccodwg/CovidTimelineCanada/blob/main/raw_data/reports/mb/mb_weekly_report_2.csv"
+                }
+            ],
             "nb": [
                 {
                     "date_start": "",
