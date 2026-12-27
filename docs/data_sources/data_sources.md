@@ -145,22 +145,22 @@
 <details>
 <summary><b>Vaccine coverage</b></summary>
 
-| P/T   | Data sources                                                                  |
-|:------|:------------------------------------------------------------------------------|
-| AB    | - Public Health Agency of Canada vaccination coverage (2020-12-19–2023-09-10) |
-| BC    | - Public Health Agency of Canada vaccination coverage (2020-12-19–2023-09-10) |
-| CAN   | - Public Health Agency of Canada vaccination coverage (2020-12-19–2023-09-10) |
-| MB    | - Public Health Agency of Canada vaccination coverage (2020-12-19–2023-09-10) |
-| NB    | - Public Health Agency of Canada vaccination coverage (2020-12-19–2023-09-10) |
-| NL    | - Public Health Agency of Canada vaccination coverage (2020-12-19–2023-09-10) |
-| NS    | - Public Health Agency of Canada vaccination coverage (2020-12-19–2023-09-10) |
-| NT    | - Public Health Agency of Canada vaccination coverage (2020-12-19–2023-09-10) |
-| NU    | - Public Health Agency of Canada vaccination coverage (2020-12-19–2023-09-10) |
-| ON    | - Public Health Agency of Canada vaccination coverage (2020-12-19–2023-09-10) |
-| PE    | - Public Health Agency of Canada vaccination coverage (2020-12-19–2023-09-10) |
-| QC    | - Public Health Agency of Canada vaccination coverage (2020-12-19–2022-07-17) |
-| SK    | - Public Health Agency of Canada vaccination coverage (2020-12-19–2023-09-10) |
-| YT    | - Public Health Agency of Canada vaccination coverage (2020-12-19–2023-09-10) |
+| P/T   | Data sources                                                                                                                                                                                                                                                                                                                                                |
+|:------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| AB    | - Public Health Agency of Canada vaccination coverage (2020-12-19–2023-09-10)                                                                                                                                                                                                                                                                               |
+| BC    | - Public Health Agency of Canada vaccination coverage (2020-12-19–2023-09-10)<br>- Public Health Agency of Canada vaccination coverage (dose 1) (2023-12-03–2023-12-03)                                                                                                                                                                                     |
+| CAN   | - Public Health Agency of Canada vaccination coverage (2020-12-19–2023-09-10)                                                                                                                                                                                                                                                                               |
+| MB    | - Public Health Agency of Canada vaccination coverage (2020-12-19–2023-09-10)<br>- Public Health Agency of Canada vaccination coverage (dose 1) (2023-12-03–2023-12-03)                                                                                                                                                                                     |
+| NB    | - Public Health Agency of Canada vaccination coverage (2020-12-19–2023-09-10)<br>- Public Health Agency of Canada vaccination coverage (dose 1) (2023-12-03–2023-12-03)                                                                                                                                                                                     |
+| NL    | - Public Health Agency of Canada vaccination coverage (2020-12-19–2023-09-10)<br>- Public Health Agency of Canada vaccination coverage (dose 1) (2023-12-03–2023-12-03)                                                                                                                                                                                     |
+| NS    | - Public Health Agency of Canada vaccination coverage (2020-12-19–2023-09-10)<br>- Public Health Agency of Canada vaccination coverage (dose 1) (2023-12-03–2023-12-03)                                                                                                                                                                                     |
+| NT    | - Public Health Agency of Canada vaccination coverage (2020-12-19–2023-09-10)<br>- Public Health Agency of Canada vaccination coverage (dose 1) (2023-12-03–2023-12-03)                                                                                                                                                                                     |
+| NU    | - Public Health Agency of Canada vaccination coverage (2020-12-19–2023-09-10)<br>- Public Health Agency of Canada vaccination coverage (dose 1) (2023-12-03–2023-12-03)                                                                                                                                                                                     |
+| ON    | - Public Health Agency of Canada vaccination coverage (2020-12-19–2023-09-10)<br>- Public Health Agency of Canada vaccination coverage (dose 1) (2023-12-03–2023-12-03)                                                                                                                                                                                     |
+| PE    | - Public Health Agency of Canada vaccination coverage (2020-12-19–2023-09-10)<br>- Public Health Agency of Canada vaccination coverage (dose 1) (2023-12-03–2023-12-03)                                                                                                                                                                                     |
+| QC    | - Public Health Agency of Canada vaccination coverage (2020-12-19–2022-07-17)<br>- Public Health Agency of Canada vaccination coverage (dose 1) (2022-08-14–2023-12-03)<br>- Public Health Agency of Canada vaccination coverage (dose 3) (2022-08-14–2023-09-10)<br>- Public Health Agency of Canada vaccination coverage (dose 4) (2022-09-11–2023-09-10) |
+| SK    | - Public Health Agency of Canada vaccination coverage (2020-12-19–2023-09-10)<br>- Public Health Agency of Canada vaccination coverage (dose 1) (2023-12-03–2023-12-03)                                                                                                                                                                                     |
+| YT    | - Public Health Agency of Canada vaccination coverage (2020-12-19–2023-09-10)<br>- Public Health Agency of Canada vaccination coverage (dose 1) (2023-12-03–2023-12-03)                                                                                                                                                                                     |
 </details>
 
 <details>

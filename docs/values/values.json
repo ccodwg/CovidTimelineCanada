@@ -1458,29 +1458,37 @@
     "vaccine_coverage_dose_1": {
         "name": "vaccine_coverage_dose_1",
         "name_long": "Vaccine coverage (dose 1)",
-        "value": "The cumulative percent coverage of first doses of COVID-19 vaccines in the population reported up to a given day.",
-        "value_daily": "The change in the percent coverage of first doses of COVID-19 vaccines reported compared to the previous day.",
+        "value": "PHAC’s all-ages coverage estimate for at least one dose, as a percentage.",
+        "value_daily": "Change from the previous day in percentage points.",
         "geo": {
             "can": "can",
             "pt": "pt",
             "hr": "na"
         },
-        "general_notes": "Data reported on Saturdays.",
+        "general_notes": "PHAC's dose categories may differ from the number of injections received. We use the last day of the reporting week and carry estimates forward between reports. We use PHAC's national estimates, which depend on the jurisdictions reporting.",
         "data_notes": {
             "can": [
                 {
                     "date_start": "",
-                    "date_end": "",
-                    "note": "Vaccine coverage calculations are based on eligibility (see PHAC technical notes). The calculation of Canada-level coverage depends on the number of provinces/territories reporting that value at each time point. For example, if only five provinces have begun reporting third dose coverage by a particular day, the Canada-level third dose coverage will be a function of only those five provinces for that week. All Canada-level vaccine coverage calculations exclude QC beginning 2022-08-14 due to data incompatibilities (last report from QC was 2022-07-17).",
-                    "source": "https://health-infobase.canada.ca/covid-19/vaccination-coverage/archive/2023-09-11/technical-notes.html"
+                    "date_end": "2023-09-10",
+                    "note": "Québec remains included after the change in methodology. The Canadian series ends on 2023-09-10 because PHAC excluded Alberta from the 2023-12-03 estimate.",
+                    "source": "https://archive.org/download/cc19da_d0bfcd85-9552-47a5-a699-aa6fe4815e00/cc19da_d0bfcd85-9552-47a5-a699-aa6fe4815e00.zip/vaccination-coverage-map_2023-12-08_22-16.csv; https://health-infobase.canada.ca/covid-19/vaccination-coverage/archive/2023-12-18/index.html"
                 }
             ],
             "qc": [
                 {
-                    "date_start": "",
+                    "date_start": "2022-08-14",
                     "date_end": "",
-                    "note": "Vaccine coverage data from QC are only available up to 2022-07-17 due to data incompatibilities.",
-                    "source": "https://health-infobase.canada.ca/covid-19/vaccination-coverage/archive/2023-09-11/technical-notes.html"
+                    "note": "PHAC's revisions published later in 2022 apply to Québec from the week ending 2022-08-14. Québec began counting only vaccination records linked to the RAMQ user registry with a Québec residential address. Previously, unmatched records could count and the vaccination site could stand in for an unknown residence. The drop in coverage cannot be interpreted as a decline in uptake.",
+                    "source": "https://www.inspq.qc.ca/sites/default/files/2024-08/Rapport_evaluation_CV_COVID_QC_difrestreinte.pdf; https://archive.org/download/cc19da_d0bfcd85-9552-47a5-a699-aa6fe4815e00/cc19da_d0bfcd85-9552-47a5-a699-aa6fe4815e00.zip/vaccination-coverage-map_2023-12-08_22-16.csv; https://archive.org/download/cc19da_d0bfcd85-9552-47a5-a699-aa6fe4815e00/cc19da_d0bfcd85-9552-47a5-a699-aa6fe4815e00.zip/vaccination-coverage-map_2022-11-14_22-08.csv"
+                }
+            ],
+            "ab": [
+                {
+                    "date_start": "2023-09-10",
+                    "date_end": "",
+                    "note": "Alberta's series ends on 2023-09-10. PHAC reported coverage for all other provinces and territories on 2023-12-03.",
+                    "source": "https://health-infobase.canada.ca/covid-19/vaccination-coverage/archive/2023-12-18/index.html; https://archive.org/download/cc19da_d0bfcd85-9552-47a5-a699-aa6fe4815e00/cc19da_d0bfcd85-9552-47a5-a699-aa6fe4815e00.zip/vaccination-coverage-map_2023-12-08_22-16.csv"
                 }
             ]
         }
@@ -1488,29 +1496,29 @@
     "vaccine_coverage_dose_2": {
         "name": "vaccine_coverage_dose_2",
         "name_long": "Vaccine coverage (dose 2)",
-        "value": "The cumulative percent coverage of second doses of COVID-19 vaccines in the population reported up to a given day.",
-        "value_daily": "The change in the percent coverage of second doses of COVID-19 vaccines reported compared to the previous day.",
+        "value": "PHAC’s all-ages coverage estimate for a completed primary series, as a percentage.",
+        "value_daily": "Change from the previous day in percentage points.",
         "geo": {
             "can": "can",
             "pt": "pt",
             "hr": "na"
         },
-        "general_notes": "Data reported on Saturdays.",
+        "general_notes": "PHAC's dose categories may differ from the number of injections received. We use the last day of the reporting week and carry estimates forward between reports. We use PHAC's national estimates, which depend on the jurisdictions reporting.",
         "data_notes": {
             "can": [
                 {
                     "date_start": "",
-                    "date_end": "",
-                    "note": "Vaccine coverage calculations are based on eligibility (see PHAC technical notes). The calculation of Canada-level coverage depends on the number of provinces/territories reporting that value at each time point. For example, if only five provinces have begun reporting third dose coverage by a particular day, the Canada-level third dose coverage will be a function of only those five provinces for that week. All Canada-level vaccine coverage calculations exclude QC beginning 2022-08-14 due to data incompatibilities (last report from QC was 2022-07-17).",
-                    "source": "https://health-infobase.canada.ca/covid-19/vaccination-coverage/archive/2023-09-11/technical-notes.html"
+                    "date_end": "2023-09-10",
+                    "note": "PHAC stopped including Québec in the national estimate on 2022-08-14.",
+                    "source": "https://archive.org/download/cc19da_d0bfcd85-9552-47a5-a699-aa6fe4815e00/cc19da_d0bfcd85-9552-47a5-a699-aa6fe4815e00.zip/vaccination-coverage-map_2023-12-08_22-16.csv"
                 }
             ],
             "qc": [
                 {
-                    "date_start": "",
+                    "date_start": "2022-07-17",
                     "date_end": "",
-                    "note": "Vaccine coverage data from QC are only available up to 2022-07-17 due to data incompatibilities.",
-                    "source": "https://health-infobase.canada.ca/covid-19/vaccination-coverage/archive/2023-09-11/technical-notes.html"
+                    "note": "Québec's definition of baseline vaccination (vaccination de base) depends on age and laboratory-confirmed infection history. The revised primary series category excludes adults, so the last comparable all-ages estimate is for 2022-07-17.",
+                    "source": "https://health-infobase.canada.ca/covid-19/archive/2023-05-08/technical-notes-content.html; https://archive.org/download/cc19da_d0bfcd85-9552-47a5-a699-aa6fe4815e00/cc19da_d0bfcd85-9552-47a5-a699-aa6fe4815e00.zip/vaccination-coverage-map_2023-12-08_22-16.csv"
                 }
             ]
         }
@@ -1518,29 +1526,29 @@
     "vaccine_coverage_dose_3": {
         "name": "vaccine_coverage_dose_3",
         "name_long": "Vaccine coverage (dose 3)",
-        "value": "The cumulative percent coverage of third doses of COVID-19 vaccines in the population reported up to a given day.",
-        "value_daily": "The change in the percent coverage of third doses of COVID-19 vaccines reported compared to the previous day.",
+        "value": "PHAC’s all-ages coverage estimate for at least one additional dose, as a percentage.",
+        "value_daily": "Change from the previous day in percentage points.",
         "geo": {
             "can": "can",
             "pt": "pt",
             "hr": "na"
         },
-        "general_notes": "Data reported on Saturdays.",
+        "general_notes": "PHAC's dose categories may differ from the number of injections received. We use the last day of the reporting week and carry estimates forward between reports. We use PHAC's national estimates, which depend on the jurisdictions reporting.",
         "data_notes": {
             "can": [
                 {
                     "date_start": "",
-                    "date_end": "",
-                    "note": "Vaccine coverage calculations are based on eligibility (see PHAC technical notes). The calculation of Canada-level coverage depends on the number of provinces/territories reporting that value at each time point. For example, if only five provinces have begun reporting third dose coverage by a particular day, the Canada-level third dose coverage will be a function of only those five provinces for that week. All Canada-level vaccine coverage calculations exclude QC beginning 2022-08-14 due to data incompatibilities (last report from QC was 2022-07-17).",
-                    "source": "https://health-infobase.canada.ca/covid-19/vaccination-coverage/archive/2023-09-11/technical-notes.html"
+                    "date_end": "2023-09-10",
+                    "note": "PHAC includes Québec under the revised definition beginning 2022-08-14.",
+                    "source": "https://archive.org/download/cc19da_d0bfcd85-9552-47a5-a699-aa6fe4815e00/cc19da_d0bfcd85-9552-47a5-a699-aa6fe4815e00.zip/vaccination-coverage-map_2023-12-08_22-16.csv"
                 }
             ],
             "qc": [
                 {
-                    "date_start": "",
+                    "date_start": "2022-08-14",
                     "date_end": "",
-                    "note": "Vaccine coverage data from QC are only available up to 2022-07-17 due to data incompatibilities.",
-                    "source": "https://health-infobase.canada.ca/covid-19/vaccination-coverage/archive/2023-09-11/technical-notes.html"
+                    "note": "Under Québec's revised definition, adults qualified on completing baseline vaccination, generally after three doses or two doses and a laboratory-confirmed infection. Those under 18 needed baseline vaccination and a booster after 2022-08-14. Estimates before and after the change are not directly comparable.",
+                    "source": "https://health-infobase.canada.ca/covid-19/archive/2023-05-08/technical-notes-content.html; https://sante-infobase.canada.ca/covid-19/vaccins-administres/archive/2022-11-18/notes-techniques.html; https://archive.org/download/cc19da_d0bfcd85-9552-47a5-a699-aa6fe4815e00/cc19da_d0bfcd85-9552-47a5-a699-aa6fe4815e00.zip/vaccination-coverage-map_2023-12-08_22-16.csv"
                 }
             ]
         }
@@ -1548,29 +1556,29 @@
     "vaccine_coverage_dose_4": {
         "name": "vaccine_coverage_dose_4",
         "name_long": "Vaccine coverage (dose 4)",
-        "value": "The cumulative percent coverage of fourth doses of COVID-19 vaccines in the population reported up to a given day.",
-        "value_daily": "The change in the percent coverage of fourth doses of COVID-19 vaccines reported compared to the previous day.",
+        "value": "PHAC’s all-ages coverage estimate for a second additional dose, as a percentage.",
+        "value_daily": "Change from the previous day in percentage points.",
         "geo": {
             "can": "can",
             "pt": "pt",
             "hr": "na"
         },
-        "general_notes": "Data reported on Saturdays.",
+        "general_notes": "PHAC's dose categories may differ from the number of injections received. We use the last day of the reporting week and carry estimates forward between reports, except during the gap in Québec. We use PHAC's national estimates, which depend on the jurisdictions reporting.",
         "data_notes": {
             "can": [
                 {
                     "date_start": "",
-                    "date_end": "",
-                    "note": "Vaccine coverage calculations are based on eligibility (see PHAC technical notes). The calculation of Canada-level coverage depends on the number of provinces/territories reporting that value at each time point. For example, if only five provinces have begun reporting third dose coverage by a particular day, the Canada-level third dose coverage will be a function of only those five provinces for that week. All Canada-level vaccine coverage calculations exclude QC beginning 2022-08-14 due to data incompatibilities (last report from QC was 2022-07-17).",
-                    "source": "https://health-infobase.canada.ca/covid-19/vaccination-coverage/archive/2023-09-11/technical-notes.html"
+                    "date_end": "2023-09-10",
+                    "note": "PHAC excluded Québec from the national estimate for 2022-08-14 and included it again on 2022-09-11.",
+                    "source": "https://archive.org/download/cc19da_d0bfcd85-9552-47a5-a699-aa6fe4815e00/cc19da_d0bfcd85-9552-47a5-a699-aa6fe4815e00.zip/vaccination-coverage-map_2023-12-08_22-16.csv"
                 }
             ],
             "qc": [
                 {
-                    "date_start": "",
+                    "date_start": "2022-08-14",
                     "date_end": "",
-                    "note": "Vaccine coverage data from QC are only available up to 2022-07-17 due to data incompatibilities.",
-                    "source": "https://health-infobase.canada.ca/covid-19/vaccination-coverage/archive/2023-09-11/technical-notes.html"
+                    "note": "Québec reset the qualifying period. Adults needed baseline vaccination and a booster after 2022-08-14. We carry the 2022-07-17 estimate through 2022-08-13. Both coverage and daily change are missing from 2022-08-14 through 2022-09-10. Coverage resumes on 2022-09-11 without a daily change.",
+                    "source": "https://sante-infobase.canada.ca/covid-19/vaccins-administres/archive/2022-11-18/notes-techniques.html; https://archive.org/download/cc19da_d0bfcd85-9552-47a5-a699-aa6fe4815e00/cc19da_d0bfcd85-9552-47a5-a699-aa6fe4815e00.zip/vaccination-coverage-map_2023-12-08_22-16.csv"
                 }
             ]
         }
