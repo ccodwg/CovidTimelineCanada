@@ -1088,6 +1088,14 @@
                     "source": "https://web.archive.org/web/20231011210717/https://www.publichealthontario.ca/-/media/Data-Files/respiratory-virus-tool-technical-notes.pdf (SEVERITY INDICATORS (HOSPITAL ADMISSIONS AND DEATHS)"
                 }
             ],
+            "pe": [
+                {
+                    "date_start": "2022-12-31",
+                    "date_end": "2023-01-07",
+                    "note": "The final 2022 total of 355 replaces the provisional 359. With five earlier admissions the balance reaches 360 on December 31 and 363 on January 7.",
+                    "source": "https://www.princeedwardisland.ca/sites/default/files/publications/annual_covid_summary_2022_final.pdf; https://www.princeedwardisland.ca/sites/default/files/b373/pei_respiratory_illness_annual_summary_2024-25_season.pdf"
+                }
+            ],
             "qc": [
                 {
                     "date_start": "",
@@ -1259,6 +1267,14 @@
                     "date_end": "",
                     "note": "Many individuals requiring hospitalization in Nunavut may be hospitalized in other provinces.",
                     "source": "https://web.archive.org/web/20220101111037/https://gov.nu.ca/health/news/covid-19-department-health-services-update"
+                }
+            ],
+            "pe": [
+                {
+                    "date_start": "2022-12-31",
+                    "date_end": "2023-01-07",
+                    "note": "The final 2022 total of 29 replaces the provisional 30. With one earlier admission the balance is 30 on both December 31 and January 7. The decrease of one on December 31 is a retrospective revision. The event dates are unknown.",
+                    "source": "https://www.princeedwardisland.ca/sites/default/files/publications/annual_covid_summary_2022_final.pdf; https://www.princeedwardisland.ca/sites/default/files/b373/pei_respiratory_illness_annual_summary_2024-25_season.pdf"
                 }
             ],
             "qc": [
