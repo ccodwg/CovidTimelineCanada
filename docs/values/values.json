@@ -87,6 +87,18 @@
             ],
             "nl": [
                 {
+                    "date_start": "2021-12-06",
+                    "date_end": "2021-12-07",
+                    "note": "We date seven Western cases to December 6, the dashboard update date. The record was created the next day.",
+                    "source": "https://archive.org/download/cc19da_f0e10f54-a4db-48d8-9c4e-8571e663ca28/cc19da_f0e10f54-a4db-48d8-9c4e-8571e663ca28.zip/RHA_CurrentStats2_Public2_2021-12-07_22-35.json"
+                },
+                {
+                    "date_start": "2022-03-07",
+                    "date_end": "2022-03-08",
+                    "note": "We assign the full increase of 1,244 cases to March 7, the dashboard update date and the date of the provincial advisory. The snapshot was created March 8.",
+                    "source": "https://archive.org/download/cc19da_f0e10f54-a4db-48d8-9c4e-8571e663ca28/cc19da_f0e10f54-a4db-48d8-9c4e-8571e663ca28.zip/RHA_CurrentStats2_Public2_2022-03-08_22-11.json; https://www.gov.nl.ca/releases/2022/health/0307n04/"
+                },
+                {
                     "date_start": "2022-05-05",
                     "date_end": "2022-05-05",
                     "note": "We restored 104 cases assigned to May 5, 2022. The dashboard initially placed 469 cases from March 5 on May 5, then reused that record for the actual May 5 count. Our date correction had moved the revised count back to March. All 104 cases enter Unknown (9999) because regional reporting ended on March 11.",
@@ -299,6 +311,14 @@
                     "date_end": "",
                     "note": "An alternative time series based on publicly reported cumulative deaths is available in extra_data/nb_deaths. As of December 30, 2023, the main series includes 988 deaths, compared with 989 in the alternative series. The discrepancy remains unresolved.",
                     "source": "https://github.com/ccodwg/CovidTimelineCanada/blob/main/extra_data/nb_deaths/README.md"
+                }
+            ],
+            "nl": [
+                {
+                    "date_start": "2022-03-07",
+                    "date_end": "2022-03-08",
+                    "note": "The March 7 dashboard and advisory record one death each in Eastern and Central. We use March 7 even though the snapshot was created March 8.",
+                    "source": "https://archive.org/download/cc19da_f0e10f54-a4db-48d8-9c4e-8571e663ca28/cc19da_f0e10f54-a4db-48d8-9c4e-8571e663ca28.zip/RHA_CurrentStats2_Public2_2022-03-08_22-11.json; https://www.gov.nl.ca/releases/2022/health/0307n04/"
                 }
             ],
             "ns": [
@@ -765,6 +785,12 @@
                     "date_end": "2021-03-15",
                     "note": "The province reported two ICU patients each day. COVID-19 Tracker Canada listed three. The provincial dashboard series begins on March 16 with two ICU patients.",
                     "source": "https://www.gov.nl.ca/releases/2021/health/0311n03/; https://www.gov.nl.ca/releases/2021/health/0312n04/; https://www.gov.nl.ca/releases/2021/health/0313n01/; https://www.gov.nl.ca/releases/2021/health/0314n01/; https://www.gov.nl.ca/releases/2021/health/0315n01/"
+                },
+                {
+                    "date_start": "2022-03-07",
+                    "date_end": "2022-03-08",
+                    "note": "The March 7 advisory reported five people in critical care. Regional counts on the dashboard labelled March 7 sum to nine. The timing remains uncertain. We carry six on March 7 and record nine on March 8, when the snapshot was created.",
+                    "source": "https://archive.org/download/cc19da_f0e10f54-a4db-48d8-9c4e-8571e663ca28/cc19da_f0e10f54-a4db-48d8-9c4e-8571e663ca28.zip/RHA_CurrentStats2_Public2_2022-03-08_22-11.json; https://www.gov.nl.ca/releases/2022/health/0307n04/"
                 }
             ],
             "ns": [
