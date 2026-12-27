@@ -1473,13 +1473,13 @@
         "name": "vaccine_coverage_dose_1",
         "name_long": "Vaccine coverage (dose 1)",
         "value": "PHAC’s all-ages coverage estimate for at least one dose, as a percentage.",
-        "value_daily": "Change from the previous day in percentage points.",
+        "value_daily": "Change from the previous day in percentage points. Blank for the first estimate.",
         "geo": {
             "can": "can",
             "pt": "pt",
             "hr": "na"
         },
-        "general_notes": "PHAC's dose categories may differ from the number of injections received. We use the last day of the reporting week and carry estimates forward between reports. We use PHAC's national estimates, which depend on the jurisdictions reporting.",
+        "general_notes": "PHAC's dose categories may differ from the number of injections received. Each series starts on the week-ending date of PHAC's first all-ages estimate for that dose and jurisdiction, including a reported zero. We carry estimates forward between reports. We use PHAC's national estimates, which depend on the jurisdictions reporting.",
         "data_notes": {
             "can": [
                 {
@@ -1511,13 +1511,13 @@
         "name": "vaccine_coverage_dose_2",
         "name_long": "Vaccine coverage (dose 2)",
         "value": "PHAC’s all-ages coverage estimate for a completed primary series, as a percentage.",
-        "value_daily": "Change from the previous day in percentage points.",
+        "value_daily": "Change from the previous day in percentage points. Blank for the first estimate.",
         "geo": {
             "can": "can",
             "pt": "pt",
             "hr": "na"
         },
-        "general_notes": "PHAC's dose categories may differ from the number of injections received. We use the last day of the reporting week and carry estimates forward between reports. We use PHAC's national estimates, which depend on the jurisdictions reporting.",
+        "general_notes": "PHAC's dose categories may differ from the number of injections received. Each series starts on the week-ending date of PHAC's first all-ages estimate for that dose and jurisdiction, including a reported zero. We carry estimates forward between reports. We use PHAC's national estimates, which depend on the jurisdictions reporting.",
         "data_notes": {
             "can": [
                 {
@@ -1541,13 +1541,13 @@
         "name": "vaccine_coverage_dose_3",
         "name_long": "Vaccine coverage (dose 3)",
         "value": "PHAC’s all-ages coverage estimate for at least one additional dose, as a percentage.",
-        "value_daily": "Change from the previous day in percentage points.",
+        "value_daily": "Change from the previous day in percentage points. Blank for the first estimate.",
         "geo": {
             "can": "can",
             "pt": "pt",
             "hr": "na"
         },
-        "general_notes": "PHAC's dose categories may differ from the number of injections received. We use the last day of the reporting week and carry estimates forward between reports. We use PHAC's national estimates, which depend on the jurisdictions reporting.",
+        "general_notes": "PHAC's dose categories may differ from the number of injections received. Each series starts on the week-ending date of PHAC's first all-ages estimate for that dose and jurisdiction, including a reported zero. We carry estimates forward between reports. We use PHAC's national estimates, which depend on the jurisdictions reporting.",
         "data_notes": {
             "can": [
                 {
@@ -1571,13 +1571,13 @@
         "name": "vaccine_coverage_dose_4",
         "name_long": "Vaccine coverage (dose 4)",
         "value": "PHAC’s all-ages coverage estimate for a second additional dose, as a percentage.",
-        "value_daily": "Change from the previous day in percentage points.",
+        "value_daily": "Change from the previous day in percentage points. Blank for the first estimate.",
         "geo": {
             "can": "can",
             "pt": "pt",
             "hr": "na"
         },
-        "general_notes": "PHAC's dose categories may differ from the number of injections received. We use the last day of the reporting week and carry estimates forward between reports, except during the gap in Québec. We use PHAC's national estimates, which depend on the jurisdictions reporting.",
+        "general_notes": "PHAC's dose categories may differ from the number of injections received. Each series starts on the week-ending date of PHAC's first all-ages estimate for that dose and jurisdiction, including a reported zero. We carry estimates forward between reports, except during the gap in Québec. We use PHAC's national estimates, which depend on the jurisdictions reporting.",
         "data_notes": {
             "can": [
                 {
