@@ -1036,14 +1036,14 @@
                 {
                     "date_start": "2023-05-31",
                     "date_end": "2023-08-31",
-                    "note": "We assign calendar-month admissions from Nova Scotia's epidemiologic summaries to the last day of each month. For May to July 2023, we use the following report's previous-month count to capture revisions. For August, we use the current-month count.",
+                    "note": "We assign calendar-month admissions from Nova Scotia's epidemiologic summaries to the last day of each month. For May to July 2023, we use the following report's previous-month count to capture revisions. For August, we use the current-month count. Separately, admissions from July 2022 through August 2023 sum to 1,889, one below the September summary’s 1,890.",
                     "source": "https://novascotia.ca/coronavirus/docs/COVID-19-epidemiologic-summary_2023-07-11.pdf (Table 1); https://novascotia.ca/coronavirus/docs/COVID-19-epidemiologic-summary_2023-08-10.pdf (Table 1); https://novascotia.ca/coronavirus/docs/COVID-19-epidemiologic-summary_2023-09-13.pdf (Table 1)"
                 },
                 {
                     "date_start": "2023-09-01",
                     "date_end": "",
-                    "note": "We excluded the week of 2023-08-27 to 2023-09-02 because it overlaps the August monthly total. We carried the cumulative count forward without adjustment for the two uncovered days, 2023-09-01 and 2023-09-02. The daily zeros do not establish that no admissions occurred. All subsequent cumulative counts omit any admissions on those days.",
-                    "source": "https://novascotia.ca/coronavirus/docs/COVID-19-epidemiologic-summary_2023-09-13.pdf (Table 1); https://novascotia.ca/dhw/populationhealth/documents/influenza-surveillance-report-2023-2024.pdf (Figure 3, p. 8)"
+                    "note": "Five days of August 27–September 2 overlap the August total. The first weekly report counted 12 admissions and the annual report counted 11. Neither isolates September 1–2. We carry the August balance through those days, likely leaving a small undercount in subsequent totals.",
+                    "source": "https://novascotia.ca/coronavirus/docs/COVID-19-epidemiologic-summary_2023-09-13.pdf (Table 1); https://novascotia.ca/dhw/populationhealth/documents/influenza-surveillance-report-2023-2024.pdf (Figure 3, p. 8); https://web.archive.org/web/20231014151241id_/https://novascotia.ca/dhw/cdpc/respiratory-watch/respiratory-watch-2023-35-39.pdf"
                 },
                 {
                     "date_start": "2023-09-09",
@@ -1243,7 +1243,7 @@
                 {
                     "date_start": "2023-05-22",
                     "date_end": "",
-                    "note": "The daily series ends on 2023-05-22. Comparable daily counts are unavailable after that date, and coverage is missing from 2023-05-23 to 2023-08-26. Weekly ICU admissions for 2023-08-27 to 2023-12-30 are available separately in extra_data/hospital_icu_extra/hospital_icu_extra.csv and do not extend the cumulative series.",
+                    "note": "The continuous series ends at 415 on May 22, 2023. May 23 through August 26 is missing. The 65 ICU admissions from August 27 through December 30 are separate in extra_data/hospital_icu_extra/hospital_icu_extra.csv.",
                     "source": "https://novascotia.ca/dhw/populationhealth/documents/influenza-surveillance-report-2023-2024.pdf (Figure 3, p. 8)"
                 }
             ],
