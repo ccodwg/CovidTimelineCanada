@@ -10257,7 +10257,7 @@
 "wastewater_copies_per_ml","SK","North Battleford","North Battleford","2023-05-26","covN2","mixed",0.85,0.24,1.04,-3.56666666666667
 "wastewater_copies_per_ml","SK","North Battleford","North Battleford","2023-05-29","covN2","mixed",1.86,1.01,1.10666666666667,0.06666666666667
 "wastewater_copies_per_ml","SK","North Battleford","North Battleford","2023-05-31","covN2","mixed",1.56,-0.3,1.42333333333333,0.31666666666666
-"wastewater_copies_per_ml","SK","North Battleford","North Battleford","2023-06-01","covN2","liquid",1.65,0.0899999999999999,1.65,0.22666666666667
+"wastewater_copies_per_ml","SK","North Battleford","North Battleford","2023-06-01","covN2","liquid",1.65,,1.65,
 "wastewater_copies_per_ml","SK","North Battleford","North Battleford","2023-06-02","covN2","liquid",10.2,8.55,3.36,1.71
 "wastewater_copies_per_ml","SK","North Battleford","North Battleford","2023-06-05","covN2","liquid",1.65,-8.55,3.36,0
 "wastewater_copies_per_ml","SK","North Battleford","North Battleford","2023-06-06","covN2","liquid",1.65,0,3.36,0
@@ -10603,7 +10603,7 @@
 "wastewater_copies_per_ml","SK","Prince Albert","Prince Albert","2023-05-25","covN2","mixed",2.07,-2.86,3.6325,-0.52083333333333
 "wastewater_copies_per_ml","SK","Prince Albert","Prince Albert","2023-05-29","covN2","mixed",4.71,2.64,3.90333333333333,0.27083333333333
 "wastewater_copies_per_ml","SK","Prince Albert","Prince Albert","2023-05-31","covN2","mixed",0.65,-4.06,2.47666666666667,-1.42666666666666
-"wastewater_copies_per_ml","SK","Prince Albert","Prince Albert","2023-06-02","covN2","liquid",10.2,9.55,7.35,4.87333333333333
+"wastewater_copies_per_ml","SK","Prince Albert","Prince Albert","2023-06-02","covN2","liquid",10.2,,7.35,
 "wastewater_copies_per_ml","SK","Prince Albert","Prince Albert","2023-06-05","covN2","liquid",10.2,0,10.2,2.85
 "wastewater_copies_per_ml","SK","Prince Albert","Prince Albert","2023-06-07","covN2","liquid",1.65,-8.55,7.35,-2.85
 "wastewater_copies_per_ml","SK","Prince Albert","Prince Albert","2023-06-09","covN2","liquid",1.65,0,4.5,-2.85
@@ -11195,7 +11195,7 @@
 "wastewater_copies_per_ml","SK","Saskatoon","Saskatoon","2023-05-26","covN2","mixed",8.2,-13.68,12.3866666666667,-2.0933333333333
 "wastewater_copies_per_ml","SK","Saskatoon","Saskatoon","2023-05-28","covN2","mixed",3.62,-4.58,10.195,-2.1916666666667
 "wastewater_copies_per_ml","SK","Saskatoon","Saskatoon","2023-05-31","covN2","mixed",5.3,1.68,5.70666666666667,-4.48833333333333
-"wastewater_copies_per_ml","SK","Saskatoon","Saskatoon","2023-06-02","covN2","liquid",1.65,-3.65,1.65,-4.05666666666667
+"wastewater_copies_per_ml","SK","Saskatoon","Saskatoon","2023-06-02","covN2","liquid",1.65,,1.65,
 "wastewater_copies_per_ml","SK","Saskatoon","Saskatoon","2023-06-04","covN2","liquid",20.4,18.75,7.9,6.25
 "wastewater_copies_per_ml","SK","Saskatoon","Saskatoon","2023-06-07","covN2","liquid",1.65,-18.75,7.9,0
 "wastewater_copies_per_ml","SK","Saskatoon","Saskatoon","2023-06-10","covN2","liquid",10.2,8.55,10.75,2.85
