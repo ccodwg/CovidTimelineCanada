@@ -107,23 +107,17 @@
 "icu","BC","Out of Canada",2021-03-30,0
 "icu","BC","Vancouver Coastal",2021-03-30,19
 "icu","BC","Vancouver Island",2021-03-30,1
-"icu","BC","Fraser",2021-03-31,40
-"icu","BC","Interior",2021-03-31,6
-"icu","BC","Northern",2021-03-31,12
+"icu","BC","Fraser",2021-03-31,39
+"icu","BC","Interior",2021-03-31,8
+"icu","BC","Northern",2021-03-31,13
 "icu","BC","Out of Canada",2021-03-31,0
 "icu","BC","Vancouver Coastal",2021-03-31,19
 "icu","BC","Vancouver Island",2021-03-31,1
-"icu","BC","Fraser",2021-04-01,39
 "icu","BC","Fraser",2021-04-01,37
 "icu","BC","Interior",2021-04-01,8
-"icu","BC","Interior",2021-04-01,8
-"icu","BC","Northern",2021-04-01,13
 "icu","BC","Northern",2021-04-01,13
 "icu","BC","Out of Canada",2021-04-01,0
-"icu","BC","Out of Canada",2021-04-01,0
 "icu","BC","Vancouver Coastal",2021-04-01,19
-"icu","BC","Vancouver Coastal",2021-04-01,19
-"icu","BC","Vancouver Island",2021-04-01,1
 "icu","BC","Vancouver Island",2021-04-01,2
 "icu","BC","Fraser",2021-04-02,37
 "icu","BC","Interior",2021-04-02,8
@@ -317,13 +311,12 @@
 "icu","BC","Out of Canada",2021-05-03,0
 "icu","BC","Vancouver Coastal",2021-05-03,48
 "icu","BC","Vancouver Island",2021-05-03,5
-"icu","BC","Fraser",2021-05-04,97
+"icu","BC","Fraser",2021-05-04,95
 "icu","BC","Interior",2021-05-04,17
 "icu","BC","Northern",2021-05-04,8
 "icu","BC","Out of Canada",2021-05-04,0
 "icu","BC","Vancouver Coastal",2021-05-04,48
 "icu","BC","Vancouver Island",2021-05-04,5
-"icu","BC","Fraser",2021-05-05,95
 "icu","BC","Fraser",2021-05-05,87
 "icu","BC","Interior",2021-05-05,16
 "icu","BC","Northern",2021-05-05,8
@@ -1446,36 +1439,36 @@
 "icu","BC","Out of Canada",2021-11-07,1
 "icu","BC","Vancouver Coastal",2021-11-07,24
 "icu","BC","Vancouver Island",2021-11-07,19
-"icu","BC","Fraser",2021-11-08,42
+"icu","BC","Fraser",2021-11-08,40
 "icu","BC","Interior",2021-11-08,27
 "icu","BC","Northern",2021-11-08,16
 "icu","BC","Out of Canada",2021-11-08,1
-"icu","BC","Vancouver Coastal",2021-11-08,24
-"icu","BC","Vancouver Island",2021-11-08,19
-"icu","BC","Fraser",2021-11-09,40
-"icu","BC","Interior",2021-11-09,27
-"icu","BC","Northern",2021-11-09,16
+"icu","BC","Vancouver Coastal",2021-11-08,22
+"icu","BC","Vancouver Island",2021-11-08,15
+"icu","BC","Fraser",2021-11-09,37
+"icu","BC","Interior",2021-11-09,30
+"icu","BC","Northern",2021-11-09,19
 "icu","BC","Out of Canada",2021-11-09,1
-"icu","BC","Vancouver Coastal",2021-11-09,22
-"icu","BC","Vancouver Island",2021-11-09,15
-"icu","BC","Fraser",2021-11-10,37
-"icu","BC","Interior",2021-11-10,30
-"icu","BC","Northern",2021-11-10,19
+"icu","BC","Vancouver Coastal",2021-11-09,21
+"icu","BC","Vancouver Island",2021-11-09,16
+"icu","BC","Fraser",2021-11-10,35
+"icu","BC","Interior",2021-11-10,33
+"icu","BC","Northern",2021-11-10,17
 "icu","BC","Out of Canada",2021-11-10,1
-"icu","BC","Vancouver Coastal",2021-11-10,21
-"icu","BC","Vancouver Island",2021-11-10,16
+"icu","BC","Vancouver Coastal",2021-11-10,17
+"icu","BC","Vancouver Island",2021-11-10,14
 "icu","BC","Fraser",2021-11-11,35
 "icu","BC","Interior",2021-11-11,33
 "icu","BC","Northern",2021-11-11,17
 "icu","BC","Out of Canada",2021-11-11,1
 "icu","BC","Vancouver Coastal",2021-11-11,17
 "icu","BC","Vancouver Island",2021-11-11,14
-"icu","BC","Fraser",2021-11-12,35
-"icu","BC","Interior",2021-11-12,33
-"icu","BC","Northern",2021-11-12,17
-"icu","BC","Out of Canada",2021-11-12,1
-"icu","BC","Vancouver Coastal",2021-11-12,17
-"icu","BC","Vancouver Island",2021-11-12,14
+"icu","BC","Fraser",2021-11-12,36
+"icu","BC","Interior",2021-11-12,38
+"icu","BC","Northern",2021-11-12,19
+"icu","BC","Out of Canada",2021-11-12,0
+"icu","BC","Vancouver Coastal",2021-11-12,18
+"icu","BC","Vancouver Island",2021-11-12,13
 "icu","BC","Fraser",2021-11-13,36
 "icu","BC","Interior",2021-11-13,38
 "icu","BC","Northern",2021-11-13,19
@@ -1488,36 +1481,36 @@
 "icu","BC","Out of Canada",2021-11-14,0
 "icu","BC","Vancouver Coastal",2021-11-14,18
 "icu","BC","Vancouver Island",2021-11-14,13
-"icu","BC","Fraser",2021-11-15,36
+"icu","BC","Fraser",2021-11-15,34
 "icu","BC","Interior",2021-11-15,38
-"icu","BC","Northern",2021-11-15,19
-"icu","BC","Out of Canada",2021-11-15,0
-"icu","BC","Vancouver Coastal",2021-11-15,18
-"icu","BC","Vancouver Island",2021-11-15,13
-"icu","BC","Fraser",2021-11-16,34
-"icu","BC","Interior",2021-11-16,38
-"icu","BC","Northern",2021-11-16,13
+"icu","BC","Northern",2021-11-15,13
+"icu","BC","Out of Canada",2021-11-15,1
+"icu","BC","Vancouver Coastal",2021-11-15,15
+"icu","BC","Vancouver Island",2021-11-15,15
+"icu","BC","Fraser",2021-11-16,31
+"icu","BC","Interior",2021-11-16,33
+"icu","BC","Northern",2021-11-16,16
 "icu","BC","Out of Canada",2021-11-16,1
-"icu","BC","Vancouver Coastal",2021-11-16,15
-"icu","BC","Vancouver Island",2021-11-16,15
-"icu","BC","Fraser",2021-11-17,31
+"icu","BC","Vancouver Coastal",2021-11-16,13
+"icu","BC","Vancouver Island",2021-11-16,13
+"icu","BC","Fraser",2021-11-17,29
 "icu","BC","Interior",2021-11-17,33
-"icu","BC","Northern",2021-11-17,16
+"icu","BC","Northern",2021-11-17,18
 "icu","BC","Out of Canada",2021-11-17,1
-"icu","BC","Vancouver Coastal",2021-11-17,13
-"icu","BC","Vancouver Island",2021-11-17,13
-"icu","BC","Fraser",2021-11-18,29
-"icu","BC","Interior",2021-11-18,33
+"icu","BC","Vancouver Coastal",2021-11-17,16
+"icu","BC","Vancouver Island",2021-11-17,12
+"icu","BC","Fraser",2021-11-18,28
+"icu","BC","Interior",2021-11-18,32
 "icu","BC","Northern",2021-11-18,18
-"icu","BC","Out of Canada",2021-11-18,1
+"icu","BC","Out of Canada",2021-11-18,2
 "icu","BC","Vancouver Coastal",2021-11-18,16
-"icu","BC","Vancouver Island",2021-11-18,12
-"icu","BC","Fraser",2021-11-19,28
-"icu","BC","Interior",2021-11-19,32
-"icu","BC","Northern",2021-11-19,18
+"icu","BC","Vancouver Island",2021-11-18,14
+"icu","BC","Fraser",2021-11-19,30
+"icu","BC","Interior",2021-11-19,28
+"icu","BC","Northern",2021-11-19,17
 "icu","BC","Out of Canada",2021-11-19,2
-"icu","BC","Vancouver Coastal",2021-11-19,16
-"icu","BC","Vancouver Island",2021-11-19,14
+"icu","BC","Vancouver Coastal",2021-11-19,19
+"icu","BC","Vancouver Island",2021-11-19,13
 "icu","BC","Fraser",2021-11-20,30
 "icu","BC","Interior",2021-11-20,28
 "icu","BC","Northern",2021-11-20,17
@@ -1532,34 +1525,34 @@
 "icu","BC","Vancouver Island",2021-11-21,13
 "icu","BC","Fraser",2021-11-22,30
 "icu","BC","Interior",2021-11-22,28
-"icu","BC","Northern",2021-11-22,17
+"icu","BC","Northern",2021-11-22,18
 "icu","BC","Out of Canada",2021-11-22,2
-"icu","BC","Vancouver Coastal",2021-11-22,19
+"icu","BC","Vancouver Coastal",2021-11-22,24
 "icu","BC","Vancouver Island",2021-11-22,13
 "icu","BC","Fraser",2021-11-23,30
-"icu","BC","Interior",2021-11-23,28
-"icu","BC","Northern",2021-11-23,18
+"icu","BC","Interior",2021-11-23,30
+"icu","BC","Northern",2021-11-23,17
 "icu","BC","Out of Canada",2021-11-23,2
 "icu","BC","Vancouver Coastal",2021-11-23,24
-"icu","BC","Vancouver Island",2021-11-23,13
-"icu","BC","Fraser",2021-11-24,30
-"icu","BC","Interior",2021-11-24,30
-"icu","BC","Northern",2021-11-24,17
+"icu","BC","Vancouver Island",2021-11-23,12
+"icu","BC","Fraser",2021-11-24,32
+"icu","BC","Interior",2021-11-24,26
+"icu","BC","Northern",2021-11-24,15
 "icu","BC","Out of Canada",2021-11-24,2
-"icu","BC","Vancouver Coastal",2021-11-24,24
+"icu","BC","Vancouver Coastal",2021-11-24,22
 "icu","BC","Vancouver Island",2021-11-24,12
-"icu","BC","Fraser",2021-11-25,32
-"icu","BC","Interior",2021-11-25,26
-"icu","BC","Northern",2021-11-25,15
+"icu","BC","Fraser",2021-11-25,30
+"icu","BC","Interior",2021-11-25,29
+"icu","BC","Northern",2021-11-25,17
 "icu","BC","Out of Canada",2021-11-25,2
-"icu","BC","Vancouver Coastal",2021-11-25,22
-"icu","BC","Vancouver Island",2021-11-25,12
-"icu","BC","Fraser",2021-11-26,30
-"icu","BC","Interior",2021-11-26,29
-"icu","BC","Northern",2021-11-26,17
+"icu","BC","Vancouver Coastal",2021-11-25,20
+"icu","BC","Vancouver Island",2021-11-25,14
+"icu","BC","Fraser",2021-11-26,33
+"icu","BC","Interior",2021-11-26,30
+"icu","BC","Northern",2021-11-26,14
 "icu","BC","Out of Canada",2021-11-26,2
-"icu","BC","Vancouver Coastal",2021-11-26,20
-"icu","BC","Vancouver Island",2021-11-26,14
+"icu","BC","Vancouver Coastal",2021-11-26,21
+"icu","BC","Vancouver Island",2021-11-26,15
 "icu","BC","Fraser",2021-11-27,33
 "icu","BC","Interior",2021-11-27,30
 "icu","BC","Northern",2021-11-27,14
@@ -1572,36 +1565,36 @@
 "icu","BC","Out of Canada",2021-11-28,2
 "icu","BC","Vancouver Coastal",2021-11-28,21
 "icu","BC","Vancouver Island",2021-11-28,15
-"icu","BC","Fraser",2021-11-29,33
-"icu","BC","Interior",2021-11-29,30
+"icu","BC","Fraser",2021-11-29,32
+"icu","BC","Interior",2021-11-29,31
 "icu","BC","Northern",2021-11-29,14
-"icu","BC","Out of Canada",2021-11-29,2
-"icu","BC","Vancouver Coastal",2021-11-29,21
-"icu","BC","Vancouver Island",2021-11-29,15
-"icu","BC","Fraser",2021-11-30,32
-"icu","BC","Interior",2021-11-30,31
-"icu","BC","Northern",2021-11-30,14
+"icu","BC","Out of Canada",2021-11-29,1
+"icu","BC","Vancouver Coastal",2021-11-29,20
+"icu","BC","Vancouver Island",2021-11-29,17
+"icu","BC","Fraser",2021-11-30,29
+"icu","BC","Interior",2021-11-30,29
+"icu","BC","Northern",2021-11-30,12
 "icu","BC","Out of Canada",2021-11-30,1
-"icu","BC","Vancouver Coastal",2021-11-30,20
-"icu","BC","Vancouver Island",2021-11-30,17
-"icu","BC","Fraser",2021-12-01,29
+"icu","BC","Vancouver Coastal",2021-11-30,18
+"icu","BC","Vancouver Island",2021-11-30,15
+"icu","BC","Fraser",2021-12-01,30
 "icu","BC","Interior",2021-12-01,29
-"icu","BC","Northern",2021-12-01,12
+"icu","BC","Northern",2021-12-01,8
 "icu","BC","Out of Canada",2021-12-01,1
-"icu","BC","Vancouver Coastal",2021-12-01,18
+"icu","BC","Vancouver Coastal",2021-12-01,15
 "icu","BC","Vancouver Island",2021-12-01,15
 "icu","BC","Fraser",2021-12-02,30
-"icu","BC","Interior",2021-12-02,29
-"icu","BC","Northern",2021-12-02,8
+"icu","BC","Interior",2021-12-02,28
+"icu","BC","Northern",2021-12-02,10
 "icu","BC","Out of Canada",2021-12-02,1
 "icu","BC","Vancouver Coastal",2021-12-02,15
-"icu","BC","Vancouver Island",2021-12-02,15
-"icu","BC","Fraser",2021-12-03,30
-"icu","BC","Interior",2021-12-03,28
-"icu","BC","Northern",2021-12-03,10
-"icu","BC","Out of Canada",2021-12-03,1
-"icu","BC","Vancouver Coastal",2021-12-03,15
-"icu","BC","Vancouver Island",2021-12-03,13
+"icu","BC","Vancouver Island",2021-12-02,13
+"icu","BC","Fraser",2021-12-03,26
+"icu","BC","Interior",2021-12-03,31
+"icu","BC","Northern",2021-12-03,8
+"icu","BC","Out of Canada",2021-12-03,0
+"icu","BC","Vancouver Coastal",2021-12-03,16
+"icu","BC","Vancouver Island",2021-12-03,14
 "icu","BC","Fraser",2021-12-04,26
 "icu","BC","Interior",2021-12-04,31
 "icu","BC","Northern",2021-12-04,8
@@ -1614,36 +1607,36 @@
 "icu","BC","Out of Canada",2021-12-05,0
 "icu","BC","Vancouver Coastal",2021-12-05,16
 "icu","BC","Vancouver Island",2021-12-05,14
-"icu","BC","Fraser",2021-12-06,26
-"icu","BC","Interior",2021-12-06,31
-"icu","BC","Northern",2021-12-06,8
+"icu","BC","Fraser",2021-12-06,25
+"icu","BC","Interior",2021-12-06,29
+"icu","BC","Northern",2021-12-06,9
 "icu","BC","Out of Canada",2021-12-06,0
-"icu","BC","Vancouver Coastal",2021-12-06,16
-"icu","BC","Vancouver Island",2021-12-06,14
-"icu","BC","Fraser",2021-12-07,25
-"icu","BC","Interior",2021-12-07,29
+"icu","BC","Vancouver Coastal",2021-12-06,17
+"icu","BC","Vancouver Island",2021-12-06,9
+"icu","BC","Fraser",2021-12-07,23
+"icu","BC","Interior",2021-12-07,27
 "icu","BC","Northern",2021-12-07,9
 "icu","BC","Out of Canada",2021-12-07,0
 "icu","BC","Vancouver Coastal",2021-12-07,17
-"icu","BC","Vancouver Island",2021-12-07,9
-"icu","BC","Fraser",2021-12-08,23
-"icu","BC","Interior",2021-12-08,27
-"icu","BC","Northern",2021-12-08,9
+"icu","BC","Vancouver Island",2021-12-07,6
+"icu","BC","Fraser",2021-12-08,20
+"icu","BC","Interior",2021-12-08,25
+"icu","BC","Northern",2021-12-08,10
 "icu","BC","Out of Canada",2021-12-08,0
-"icu","BC","Vancouver Coastal",2021-12-08,17
-"icu","BC","Vancouver Island",2021-12-08,6
-"icu","BC","Fraser",2021-12-09,20
-"icu","BC","Interior",2021-12-09,25
-"icu","BC","Northern",2021-12-09,10
+"icu","BC","Vancouver Coastal",2021-12-08,15
+"icu","BC","Vancouver Island",2021-12-08,7
+"icu","BC","Fraser",2021-12-09,18
+"icu","BC","Interior",2021-12-09,24
+"icu","BC","Northern",2021-12-09,9
 "icu","BC","Out of Canada",2021-12-09,0
-"icu","BC","Vancouver Coastal",2021-12-09,15
-"icu","BC","Vancouver Island",2021-12-09,7
-"icu","BC","Fraser",2021-12-10,18
-"icu","BC","Interior",2021-12-10,24
-"icu","BC","Northern",2021-12-10,9
-"icu","BC","Out of Canada",2021-12-10,0
+"icu","BC","Vancouver Coastal",2021-12-09,14
+"icu","BC","Vancouver Island",2021-12-09,8
+"icu","BC","Fraser",2021-12-10,21
+"icu","BC","Interior",2021-12-10,21
+"icu","BC","Northern",2021-12-10,6
+"icu","BC","Out of Canada",2021-12-10,1
 "icu","BC","Vancouver Coastal",2021-12-10,14
-"icu","BC","Vancouver Island",2021-12-10,8
+"icu","BC","Vancouver Island",2021-12-10,9
 "icu","BC","Fraser",2021-12-11,21
 "icu","BC","Interior",2021-12-11,21
 "icu","BC","Northern",2021-12-11,6
@@ -1656,36 +1649,36 @@
 "icu","BC","Out of Canada",2021-12-12,1
 "icu","BC","Vancouver Coastal",2021-12-12,14
 "icu","BC","Vancouver Island",2021-12-12,9
-"icu","BC","Fraser",2021-12-13,21
-"icu","BC","Interior",2021-12-13,21
-"icu","BC","Northern",2021-12-13,6
-"icu","BC","Out of Canada",2021-12-13,1
-"icu","BC","Vancouver Coastal",2021-12-13,14
-"icu","BC","Vancouver Island",2021-12-13,9
-"icu","BC","Fraser",2021-12-14,20
-"icu","BC","Interior",2021-12-14,19
+"icu","BC","Fraser",2021-12-13,20
+"icu","BC","Interior",2021-12-13,19
+"icu","BC","Northern",2021-12-13,8
+"icu","BC","Out of Canada",2021-12-13,0
+"icu","BC","Vancouver Coastal",2021-12-13,13
+"icu","BC","Vancouver Island",2021-12-13,12
+"icu","BC","Fraser",2021-12-14,23
+"icu","BC","Interior",2021-12-14,25
 "icu","BC","Northern",2021-12-14,8
 "icu","BC","Out of Canada",2021-12-14,0
-"icu","BC","Vancouver Coastal",2021-12-14,13
-"icu","BC","Vancouver Island",2021-12-14,12
-"icu","BC","Fraser",2021-12-15,23
-"icu","BC","Interior",2021-12-15,25
-"icu","BC","Northern",2021-12-15,8
+"icu","BC","Vancouver Coastal",2021-12-14,12
+"icu","BC","Vancouver Island",2021-12-14,13
+"icu","BC","Fraser",2021-12-15,22
+"icu","BC","Interior",2021-12-15,23
+"icu","BC","Northern",2021-12-15,7
 "icu","BC","Out of Canada",2021-12-15,0
-"icu","BC","Vancouver Coastal",2021-12-15,12
-"icu","BC","Vancouver Island",2021-12-15,13
-"icu","BC","Fraser",2021-12-16,22
-"icu","BC","Interior",2021-12-16,23
-"icu","BC","Northern",2021-12-16,7
+"icu","BC","Vancouver Coastal",2021-12-15,11
+"icu","BC","Vancouver Island",2021-12-15,14
+"icu","BC","Fraser",2021-12-16,23
+"icu","BC","Interior",2021-12-16,21
+"icu","BC","Northern",2021-12-16,9
 "icu","BC","Out of Canada",2021-12-16,0
-"icu","BC","Vancouver Coastal",2021-12-16,11
-"icu","BC","Vancouver Island",2021-12-16,14
-"icu","BC","Fraser",2021-12-17,23
-"icu","BC","Interior",2021-12-17,21
-"icu","BC","Northern",2021-12-17,9
+"icu","BC","Vancouver Coastal",2021-12-16,10
+"icu","BC","Vancouver Island",2021-12-16,7
+"icu","BC","Fraser",2021-12-17,24
+"icu","BC","Interior",2021-12-17,20
+"icu","BC","Northern",2021-12-17,8
 "icu","BC","Out of Canada",2021-12-17,0
-"icu","BC","Vancouver Coastal",2021-12-17,10
-"icu","BC","Vancouver Island",2021-12-17,7
+"icu","BC","Vancouver Coastal",2021-12-17,8
+"icu","BC","Vancouver Island",2021-12-17,14
 "icu","BC","Fraser",2021-12-18,24
 "icu","BC","Interior",2021-12-18,20
 "icu","BC","Northern",2021-12-18,8
@@ -1698,36 +1691,36 @@
 "icu","BC","Out of Canada",2021-12-19,0
 "icu","BC","Vancouver Coastal",2021-12-19,8
 "icu","BC","Vancouver Island",2021-12-19,14
-"icu","BC","Fraser",2021-12-20,24
-"icu","BC","Interior",2021-12-20,20
-"icu","BC","Northern",2021-12-20,8
+"icu","BC","Fraser",2021-12-20,21
+"icu","BC","Interior",2021-12-20,26
+"icu","BC","Northern",2021-12-20,6
 "icu","BC","Out of Canada",2021-12-20,0
-"icu","BC","Vancouver Coastal",2021-12-20,8
+"icu","BC","Vancouver Coastal",2021-12-20,10
 "icu","BC","Vancouver Island",2021-12-20,14
-"icu","BC","Fraser",2021-12-21,21
+"icu","BC","Fraser",2021-12-21,20
 "icu","BC","Interior",2021-12-21,26
-"icu","BC","Northern",2021-12-21,6
+"icu","BC","Northern",2021-12-21,5
 "icu","BC","Out of Canada",2021-12-21,0
 "icu","BC","Vancouver Coastal",2021-12-21,10
-"icu","BC","Vancouver Island",2021-12-21,14
-"icu","BC","Fraser",2021-12-22,20
-"icu","BC","Interior",2021-12-22,26
+"icu","BC","Vancouver Island",2021-12-21,15
+"icu","BC","Fraser",2021-12-22,19
+"icu","BC","Interior",2021-12-22,23
 "icu","BC","Northern",2021-12-22,5
 "icu","BC","Out of Canada",2021-12-22,0
-"icu","BC","Vancouver Coastal",2021-12-22,10
+"icu","BC","Vancouver Coastal",2021-12-22,9
 "icu","BC","Vancouver Island",2021-12-22,15
-"icu","BC","Fraser",2021-12-23,19
+"icu","BC","Fraser",2021-12-23,20
 "icu","BC","Interior",2021-12-23,23
 "icu","BC","Northern",2021-12-23,5
 "icu","BC","Out of Canada",2021-12-23,0
 "icu","BC","Vancouver Coastal",2021-12-23,9
-"icu","BC","Vancouver Island",2021-12-23,15
-"icu","BC","Fraser",2021-12-24,20
-"icu","BC","Interior",2021-12-24,23
-"icu","BC","Northern",2021-12-24,5
+"icu","BC","Vancouver Island",2021-12-23,18
+"icu","BC","Fraser",2021-12-24,19
+"icu","BC","Interior",2021-12-24,21
+"icu","BC","Northern",2021-12-24,6
 "icu","BC","Out of Canada",2021-12-24,0
-"icu","BC","Vancouver Coastal",2021-12-24,9
-"icu","BC","Vancouver Island",2021-12-24,18
+"icu","BC","Vancouver Coastal",2021-12-24,8
+"icu","BC","Vancouver Island",2021-12-24,17
 "icu","BC","Fraser",2021-12-25,19
 "icu","BC","Interior",2021-12-25,21
 "icu","BC","Northern",2021-12-25,6
@@ -1752,23 +1745,23 @@
 "icu","BC","Out of Canada",2021-12-28,0
 "icu","BC","Vancouver Coastal",2021-12-28,8
 "icu","BC","Vancouver Island",2021-12-28,17
-"icu","BC","Fraser",2021-12-29,19
-"icu","BC","Interior",2021-12-29,21
+"icu","BC","Fraser",2021-12-29,21
+"icu","BC","Interior",2021-12-29,22
 "icu","BC","Northern",2021-12-29,6
 "icu","BC","Out of Canada",2021-12-29,0
-"icu","BC","Vancouver Coastal",2021-12-29,8
-"icu","BC","Vancouver Island",2021-12-29,17
-"icu","BC","Fraser",2021-12-30,21
-"icu","BC","Interior",2021-12-30,22
-"icu","BC","Northern",2021-12-30,6
+"icu","BC","Vancouver Coastal",2021-12-29,5
+"icu","BC","Vancouver Island",2021-12-29,12
+"icu","BC","Fraser",2021-12-30,18
+"icu","BC","Interior",2021-12-30,25
+"icu","BC","Northern",2021-12-30,5
 "icu","BC","Out of Canada",2021-12-30,0
-"icu","BC","Vancouver Coastal",2021-12-30,5
+"icu","BC","Vancouver Coastal",2021-12-30,6
 "icu","BC","Vancouver Island",2021-12-30,12
-"icu","BC","Fraser",2021-12-31,18
-"icu","BC","Interior",2021-12-31,25
-"icu","BC","Northern",2021-12-31,5
+"icu","BC","Fraser",2021-12-31,23
+"icu","BC","Interior",2021-12-31,24
+"icu","BC","Northern",2021-12-31,6
 "icu","BC","Out of Canada",2021-12-31,0
-"icu","BC","Vancouver Coastal",2021-12-31,6
+"icu","BC","Vancouver Coastal",2021-12-31,8
 "icu","BC","Vancouver Island",2021-12-31,12
 "icu","BC","Fraser",2022-01-01,23
 "icu","BC","Interior",2022-01-01,24
@@ -1788,30 +1781,30 @@
 "icu","BC","Out of Canada",2022-01-03,0
 "icu","BC","Vancouver Coastal",2022-01-03,8
 "icu","BC","Vancouver Island",2022-01-03,12
-"icu","BC","Fraser",2022-01-04,23
-"icu","BC","Interior",2022-01-04,24
-"icu","BC","Northern",2022-01-04,6
+"icu","BC","Fraser",2022-01-04,27
+"icu","BC","Interior",2022-01-04,25
+"icu","BC","Northern",2022-01-04,5
 "icu","BC","Out of Canada",2022-01-04,0
-"icu","BC","Vancouver Coastal",2022-01-04,8
-"icu","BC","Vancouver Island",2022-01-04,12
-"icu","BC","Fraser",2022-01-05,27
-"icu","BC","Interior",2022-01-05,25
-"icu","BC","Northern",2022-01-05,5
-"icu","BC","Out of Canada",2022-01-05,0
-"icu","BC","Vancouver Coastal",2022-01-05,14
-"icu","BC","Vancouver Island",2022-01-05,15
-"icu","BC","Fraser",2022-01-06,26
-"icu","BC","Interior",2022-01-06,22
-"icu","BC","Northern",2022-01-06,4
+"icu","BC","Vancouver Coastal",2022-01-04,14
+"icu","BC","Vancouver Island",2022-01-04,15
+"icu","BC","Fraser",2022-01-05,26
+"icu","BC","Interior",2022-01-05,22
+"icu","BC","Northern",2022-01-05,4
+"icu","BC","Out of Canada",2022-01-05,1
+"icu","BC","Vancouver Coastal",2022-01-05,16
+"icu","BC","Vancouver Island",2022-01-05,14
+"icu","BC","Fraser",2022-01-06,30
+"icu","BC","Interior",2022-01-06,25
+"icu","BC","Northern",2022-01-06,3
 "icu","BC","Out of Canada",2022-01-06,1
-"icu","BC","Vancouver Coastal",2022-01-06,16
+"icu","BC","Vancouver Coastal",2022-01-06,17
 "icu","BC","Vancouver Island",2022-01-06,14
-"icu","BC","Fraser",2022-01-07,30
-"icu","BC","Interior",2022-01-07,25
+"icu","BC","Fraser",2022-01-07,35
+"icu","BC","Interior",2022-01-07,24
 "icu","BC","Northern",2022-01-07,3
-"icu","BC","Out of Canada",2022-01-07,1
-"icu","BC","Vancouver Coastal",2022-01-07,17
-"icu","BC","Vancouver Island",2022-01-07,14
+"icu","BC","Out of Canada",2022-01-07,0
+"icu","BC","Vancouver Coastal",2022-01-07,18
+"icu","BC","Vancouver Island",2022-01-07,13
 "icu","BC","Fraser",2022-01-08,35
 "icu","BC","Interior",2022-01-08,24
 "icu","BC","Northern",2022-01-08,3
@@ -1824,35 +1817,35 @@
 "icu","BC","Out of Canada",2022-01-09,0
 "icu","BC","Vancouver Coastal",2022-01-09,18
 "icu","BC","Vancouver Island",2022-01-09,13
-"icu","BC","Fraser",2022-01-10,35
-"icu","BC","Interior",2022-01-10,24
-"icu","BC","Northern",2022-01-10,3
+"icu","BC","Fraser",2022-01-10,39
+"icu","BC","Interior",2022-01-10,21
+"icu","BC","Northern",2022-01-10,2
 "icu","BC","Out of Canada",2022-01-10,0
-"icu","BC","Vancouver Coastal",2022-01-10,18
+"icu","BC","Vancouver Coastal",2022-01-10,20
 "icu","BC","Vancouver Island",2022-01-10,13
-"icu","BC","Fraser",2022-01-11,39
-"icu","BC","Interior",2022-01-11,21
-"icu","BC","Northern",2022-01-11,2
+"icu","BC","Fraser",2022-01-11,43
+"icu","BC","Interior",2022-01-11,23
+"icu","BC","Northern",2022-01-11,1
 "icu","BC","Out of Canada",2022-01-11,0
-"icu","BC","Vancouver Coastal",2022-01-11,20
-"icu","BC","Vancouver Island",2022-01-11,13
-"icu","BC","Fraser",2022-01-12,43
-"icu","BC","Interior",2022-01-12,23
-"icu","BC","Northern",2022-01-12,1
-"icu","BC","Out of Canada",2022-01-12,0
-"icu","BC","Vancouver Coastal",2022-01-12,19
+"icu","BC","Vancouver Coastal",2022-01-11,19
+"icu","BC","Vancouver Island",2022-01-11,11
+"icu","BC","Fraser",2022-01-12,45
+"icu","BC","Interior",2022-01-12,19
+"icu","BC","Northern",2022-01-12,3
+"icu","BC","Out of Canada",2022-01-12,1
+"icu","BC","Vancouver Coastal",2022-01-12,23
 "icu","BC","Vancouver Island",2022-01-12,11
-"icu","BC","Fraser",2022-01-13,45
-"icu","BC","Interior",2022-01-13,19
+"icu","BC","Fraser",2022-01-13,46
+"icu","BC","Interior",2022-01-13,16
 "icu","BC","Northern",2022-01-13,3
 "icu","BC","Out of Canada",2022-01-13,1
-"icu","BC","Vancouver Coastal",2022-01-13,23
-"icu","BC","Vancouver Island",2022-01-13,11
-"icu","BC","Fraser",2022-01-14,46
-"icu","BC","Interior",2022-01-14,16
+"icu","BC","Vancouver Coastal",2022-01-13,27
+"icu","BC","Vancouver Island",2022-01-13,9
+"icu","BC","Fraser",2022-01-14,47
+"icu","BC","Interior",2022-01-14,12
 "icu","BC","Northern",2022-01-14,3
 "icu","BC","Out of Canada",2022-01-14,1
-"icu","BC","Vancouver Coastal",2022-01-14,27
+"icu","BC","Vancouver Coastal",2022-01-14,23
 "icu","BC","Vancouver Island",2022-01-14,9
 "icu","BC","Fraser",2022-01-15,47
 "icu","BC","Interior",2022-01-15,12
@@ -1866,36 +1859,36 @@
 "icu","BC","Out of Canada",2022-01-16,1
 "icu","BC","Vancouver Coastal",2022-01-16,23
 "icu","BC","Vancouver Island",2022-01-16,9
-"icu","BC","Fraser",2022-01-17,47
-"icu","BC","Interior",2022-01-17,12
-"icu","BC","Northern",2022-01-17,3
+"icu","BC","Fraser",2022-01-17,42
+"icu","BC","Interior",2022-01-17,13
+"icu","BC","Northern",2022-01-17,7
 "icu","BC","Out of Canada",2022-01-17,1
-"icu","BC","Vancouver Coastal",2022-01-17,23
-"icu","BC","Vancouver Island",2022-01-17,9
-"icu","BC","Fraser",2022-01-18,42
-"icu","BC","Interior",2022-01-18,13
-"icu","BC","Northern",2022-01-18,7
+"icu","BC","Vancouver Coastal",2022-01-17,26
+"icu","BC","Vancouver Island",2022-01-17,10
+"icu","BC","Fraser",2022-01-18,46
+"icu","BC","Interior",2022-01-18,17
+"icu","BC","Northern",2022-01-18,9
 "icu","BC","Out of Canada",2022-01-18,1
-"icu","BC","Vancouver Coastal",2022-01-18,26
+"icu","BC","Vancouver Coastal",2022-01-18,29
 "icu","BC","Vancouver Island",2022-01-18,10
 "icu","BC","Fraser",2022-01-19,46
 "icu","BC","Interior",2022-01-19,17
-"icu","BC","Northern",2022-01-19,9
-"icu","BC","Out of Canada",2022-01-19,1
-"icu","BC","Vancouver Coastal",2022-01-19,29
-"icu","BC","Vancouver Island",2022-01-19,10
+"icu","BC","Northern",2022-01-19,11
+"icu","BC","Out of Canada",2022-01-19,3
+"icu","BC","Vancouver Coastal",2022-01-19,31
+"icu","BC","Vancouver Island",2022-01-19,7
 "icu","BC","Fraser",2022-01-20,46
 "icu","BC","Interior",2022-01-20,17
 "icu","BC","Northern",2022-01-20,11
 "icu","BC","Out of Canada",2022-01-20,3
 "icu","BC","Vancouver Coastal",2022-01-20,31
 "icu","BC","Vancouver Island",2022-01-20,7
-"icu","BC","Fraser",2022-01-21,46
-"icu","BC","Interior",2022-01-21,17
-"icu","BC","Northern",2022-01-21,11
-"icu","BC","Out of Canada",2022-01-21,3
-"icu","BC","Vancouver Coastal",2022-01-21,31
-"icu","BC","Vancouver Island",2022-01-21,7
+"icu","BC","Fraser",2022-01-21,52
+"icu","BC","Interior",2022-01-21,20
+"icu","BC","Northern",2022-01-21,12
+"icu","BC","Out of Canada",2022-01-21,1
+"icu","BC","Vancouver Coastal",2022-01-21,34
+"icu","BC","Vancouver Island",2022-01-21,11
 "icu","BC","Fraser",2022-01-22,52
 "icu","BC","Interior",2022-01-22,20
 "icu","BC","Northern",2022-01-22,12
@@ -1908,35 +1901,35 @@
 "icu","BC","Out of Canada",2022-01-23,1
 "icu","BC","Vancouver Coastal",2022-01-23,34
 "icu","BC","Vancouver Island",2022-01-23,11
-"icu","BC","Fraser",2022-01-24,52
-"icu","BC","Interior",2022-01-24,20
-"icu","BC","Northern",2022-01-24,12
-"icu","BC","Out of Canada",2022-01-24,1
-"icu","BC","Vancouver Coastal",2022-01-24,34
+"icu","BC","Fraser",2022-01-24,57
+"icu","BC","Interior",2022-01-24,16
+"icu","BC","Northern",2022-01-24,7
+"icu","BC","Out of Canada",2022-01-24,3
+"icu","BC","Vancouver Coastal",2022-01-24,35
 "icu","BC","Vancouver Island",2022-01-24,11
-"icu","BC","Fraser",2022-01-25,57
-"icu","BC","Interior",2022-01-25,16
+"icu","BC","Fraser",2022-01-25,68
+"icu","BC","Interior",2022-01-25,21
 "icu","BC","Northern",2022-01-25,7
-"icu","BC","Out of Canada",2022-01-25,3
-"icu","BC","Vancouver Coastal",2022-01-25,35
-"icu","BC","Vancouver Island",2022-01-25,11
-"icu","BC","Fraser",2022-01-26,68
-"icu","BC","Interior",2022-01-26,21
-"icu","BC","Northern",2022-01-26,7
-"icu","BC","Out of Canada",2022-01-26,2
-"icu","BC","Vancouver Coastal",2022-01-26,33
-"icu","BC","Vancouver Island",2022-01-26,13
-"icu","BC","Fraser",2022-01-27,65
-"icu","BC","Interior",2022-01-27,23
+"icu","BC","Out of Canada",2022-01-25,2
+"icu","BC","Vancouver Coastal",2022-01-25,33
+"icu","BC","Vancouver Island",2022-01-25,13
+"icu","BC","Fraser",2022-01-26,65
+"icu","BC","Interior",2022-01-26,23
+"icu","BC","Northern",2022-01-26,8
+"icu","BC","Out of Canada",2022-01-26,3
+"icu","BC","Vancouver Coastal",2022-01-26,27
+"icu","BC","Vancouver Island",2022-01-26,10
+"icu","BC","Fraser",2022-01-27,69
+"icu","BC","Interior",2022-01-27,20
 "icu","BC","Northern",2022-01-27,8
-"icu","BC","Out of Canada",2022-01-27,3
-"icu","BC","Vancouver Coastal",2022-01-27,27
-"icu","BC","Vancouver Island",2022-01-27,10
-"icu","BC","Fraser",2022-01-28,69
-"icu","BC","Interior",2022-01-28,20
-"icu","BC","Northern",2022-01-28,8
+"icu","BC","Out of Canada",2022-01-27,1
+"icu","BC","Vancouver Coastal",2022-01-27,32
+"icu","BC","Vancouver Island",2022-01-27,11
+"icu","BC","Fraser",2022-01-28,67
+"icu","BC","Interior",2022-01-28,22
+"icu","BC","Northern",2022-01-28,10
 "icu","BC","Out of Canada",2022-01-28,1
-"icu","BC","Vancouver Coastal",2022-01-28,32
+"icu","BC","Vancouver Coastal",2022-01-28,30
 "icu","BC","Vancouver Island",2022-01-28,11
 "icu","BC","Fraser",2022-01-29,67
 "icu","BC","Interior",2022-01-29,22
@@ -1950,35 +1943,35 @@
 "icu","BC","Out of Canada",2022-01-30,1
 "icu","BC","Vancouver Coastal",2022-01-30,30
 "icu","BC","Vancouver Island",2022-01-30,11
-"icu","BC","Fraser",2022-01-31,67
-"icu","BC","Interior",2022-01-31,22
-"icu","BC","Northern",2022-01-31,10
-"icu","BC","Out of Canada",2022-01-31,1
-"icu","BC","Vancouver Coastal",2022-01-31,30
-"icu","BC","Vancouver Island",2022-01-31,11
+"icu","BC","Fraser",2022-01-31,57
+"icu","BC","Interior",2022-01-31,27
+"icu","BC","Northern",2022-01-31,7
+"icu","BC","Out of Canada",2022-01-31,2
+"icu","BC","Vancouver Coastal",2022-01-31,36
+"icu","BC","Vancouver Island",2022-01-31,9
 "icu","BC","Fraser",2022-02-01,57
-"icu","BC","Interior",2022-02-01,27
-"icu","BC","Northern",2022-02-01,7
-"icu","BC","Out of Canada",2022-02-01,2
-"icu","BC","Vancouver Coastal",2022-02-01,36
-"icu","BC","Vancouver Island",2022-02-01,9
-"icu","BC","Fraser",2022-02-02,57
+"icu","BC","Interior",2022-02-01,29
+"icu","BC","Northern",2022-02-01,8
+"icu","BC","Out of Canada",2022-02-01,3
+"icu","BC","Vancouver Coastal",2022-02-01,35
+"icu","BC","Vancouver Island",2022-02-01,7
+"icu","BC","Fraser",2022-02-02,53
 "icu","BC","Interior",2022-02-02,29
-"icu","BC","Northern",2022-02-02,8
-"icu","BC","Out of Canada",2022-02-02,3
-"icu","BC","Vancouver Coastal",2022-02-02,35
-"icu","BC","Vancouver Island",2022-02-02,7
-"icu","BC","Fraser",2022-02-03,53
-"icu","BC","Interior",2022-02-03,29
+"icu","BC","Northern",2022-02-02,12
+"icu","BC","Out of Canada",2022-02-02,2
+"icu","BC","Vancouver Coastal",2022-02-02,32
+"icu","BC","Vancouver Island",2022-02-02,8
+"icu","BC","Fraser",2022-02-03,57
+"icu","BC","Interior",2022-02-03,32
 "icu","BC","Northern",2022-02-03,12
 "icu","BC","Out of Canada",2022-02-03,2
 "icu","BC","Vancouver Coastal",2022-02-03,32
-"icu","BC","Vancouver Island",2022-02-03,8
-"icu","BC","Fraser",2022-02-04,57
-"icu","BC","Interior",2022-02-04,32
-"icu","BC","Northern",2022-02-04,12
-"icu","BC","Out of Canada",2022-02-04,2
-"icu","BC","Vancouver Coastal",2022-02-04,32
+"icu","BC","Vancouver Island",2022-02-03,10
+"icu","BC","Fraser",2022-02-04,53
+"icu","BC","Interior",2022-02-04,31
+"icu","BC","Northern",2022-02-04,14
+"icu","BC","Out of Canada",2022-02-04,1
+"icu","BC","Vancouver Coastal",2022-02-04,30
 "icu","BC","Vancouver Island",2022-02-04,10
 "icu","BC","Fraser",2022-02-05,53
 "icu","BC","Interior",2022-02-05,31
@@ -1992,36 +1985,36 @@
 "icu","BC","Out of Canada",2022-02-06,1
 "icu","BC","Vancouver Coastal",2022-02-06,30
 "icu","BC","Vancouver Island",2022-02-06,10
-"icu","BC","Fraser",2022-02-07,53
-"icu","BC","Interior",2022-02-07,31
-"icu","BC","Northern",2022-02-07,14
-"icu","BC","Out of Canada",2022-02-07,1
-"icu","BC","Vancouver Coastal",2022-02-07,30
-"icu","BC","Vancouver Island",2022-02-07,10
-"icu","BC","Fraser",2022-02-08,56
-"icu","BC","Interior",2022-02-08,28
-"icu","BC","Northern",2022-02-08,13
-"icu","BC","Out of Canada",2022-02-08,2
-"icu","BC","Vancouver Coastal",2022-02-08,33
-"icu","BC","Vancouver Island",2022-02-08,9
-"icu","BC","Fraser",2022-02-09,58
-"icu","BC","Interior",2022-02-09,26
-"icu","BC","Northern",2022-02-09,15
+"icu","BC","Fraser",2022-02-07,56
+"icu","BC","Interior",2022-02-07,28
+"icu","BC","Northern",2022-02-07,13
+"icu","BC","Out of Canada",2022-02-07,2
+"icu","BC","Vancouver Coastal",2022-02-07,33
+"icu","BC","Vancouver Island",2022-02-07,9
+"icu","BC","Fraser",2022-02-08,58
+"icu","BC","Interior",2022-02-08,26
+"icu","BC","Northern",2022-02-08,15
+"icu","BC","Out of Canada",2022-02-08,1
+"icu","BC","Vancouver Coastal",2022-02-08,36
+"icu","BC","Vancouver Island",2022-02-08,10
+"icu","BC","Fraser",2022-02-09,54
+"icu","BC","Interior",2022-02-09,27
+"icu","BC","Northern",2022-02-09,16
 "icu","BC","Out of Canada",2022-02-09,1
-"icu","BC","Vancouver Coastal",2022-02-09,36
-"icu","BC","Vancouver Island",2022-02-09,10
-"icu","BC","Fraser",2022-02-10,54
-"icu","BC","Interior",2022-02-10,27
-"icu","BC","Northern",2022-02-10,16
+"icu","BC","Vancouver Coastal",2022-02-09,32
+"icu","BC","Vancouver Island",2022-02-09,13
+"icu","BC","Fraser",2022-02-10,55
+"icu","BC","Interior",2022-02-10,25
+"icu","BC","Northern",2022-02-10,15
 "icu","BC","Out of Canada",2022-02-10,1
-"icu","BC","Vancouver Coastal",2022-02-10,32
-"icu","BC","Vancouver Island",2022-02-10,13
-"icu","BC","Fraser",2022-02-11,55
+"icu","BC","Vancouver Coastal",2022-02-10,28
+"icu","BC","Vancouver Island",2022-02-10,14
+"icu","BC","Fraser",2022-02-11,62
 "icu","BC","Interior",2022-02-11,25
-"icu","BC","Northern",2022-02-11,15
-"icu","BC","Out of Canada",2022-02-11,1
-"icu","BC","Vancouver Coastal",2022-02-11,28
-"icu","BC","Vancouver Island",2022-02-11,14
+"icu","BC","Northern",2022-02-11,13
+"icu","BC","Out of Canada",2022-02-11,0
+"icu","BC","Vancouver Coastal",2022-02-11,21
+"icu","BC","Vancouver Island",2022-02-11,15
 "icu","BC","Fraser",2022-02-12,62
 "icu","BC","Interior",2022-02-12,25
 "icu","BC","Northern",2022-02-12,13
@@ -2034,36 +2027,36 @@
 "icu","BC","Out of Canada",2022-02-13,0
 "icu","BC","Vancouver Coastal",2022-02-13,21
 "icu","BC","Vancouver Island",2022-02-13,15
-"icu","BC","Fraser",2022-02-14,62
-"icu","BC","Interior",2022-02-14,25
-"icu","BC","Northern",2022-02-14,13
-"icu","BC","Out of Canada",2022-02-14,0
-"icu","BC","Vancouver Coastal",2022-02-14,21
-"icu","BC","Vancouver Island",2022-02-14,15
-"icu","BC","Fraser",2022-02-15,45
-"icu","BC","Interior",2022-02-15,18
+"icu","BC","Fraser",2022-02-14,45
+"icu","BC","Interior",2022-02-14,18
+"icu","BC","Northern",2022-02-14,15
+"icu","BC","Out of Canada",2022-02-14,1
+"icu","BC","Vancouver Coastal",2022-02-14,28
+"icu","BC","Vancouver Island",2022-02-14,12
+"icu","BC","Fraser",2022-02-15,50
+"icu","BC","Interior",2022-02-15,17
 "icu","BC","Northern",2022-02-15,15
-"icu","BC","Out of Canada",2022-02-15,1
-"icu","BC","Vancouver Coastal",2022-02-15,28
-"icu","BC","Vancouver Island",2022-02-15,12
-"icu","BC","Fraser",2022-02-16,50
-"icu","BC","Interior",2022-02-16,17
-"icu","BC","Northern",2022-02-16,15
+"icu","BC","Out of Canada",2022-02-15,2
+"icu","BC","Vancouver Coastal",2022-02-15,26
+"icu","BC","Vancouver Island",2022-02-15,14
+"icu","BC","Fraser",2022-02-16,49
+"icu","BC","Interior",2022-02-16,19
+"icu","BC","Northern",2022-02-16,14
 "icu","BC","Out of Canada",2022-02-16,2
-"icu","BC","Vancouver Coastal",2022-02-16,26
-"icu","BC","Vancouver Island",2022-02-16,14
-"icu","BC","Fraser",2022-02-17,49
-"icu","BC","Interior",2022-02-17,19
-"icu","BC","Northern",2022-02-17,14
-"icu","BC","Out of Canada",2022-02-17,2
-"icu","BC","Vancouver Coastal",2022-02-17,25
-"icu","BC","Vancouver Island",2022-02-17,12
-"icu","BC","Fraser",2022-02-18,44
+"icu","BC","Vancouver Coastal",2022-02-16,25
+"icu","BC","Vancouver Island",2022-02-16,12
+"icu","BC","Fraser",2022-02-17,44
+"icu","BC","Interior",2022-02-17,24
+"icu","BC","Northern",2022-02-17,13
+"icu","BC","Out of Canada",2022-02-17,1
+"icu","BC","Vancouver Coastal",2022-02-17,24
+"icu","BC","Vancouver Island",2022-02-17,14
+"icu","BC","Fraser",2022-02-18,41
 "icu","BC","Interior",2022-02-18,24
 "icu","BC","Northern",2022-02-18,13
 "icu","BC","Out of Canada",2022-02-18,1
-"icu","BC","Vancouver Coastal",2022-02-18,24
-"icu","BC","Vancouver Island",2022-02-18,14
+"icu","BC","Vancouver Coastal",2022-02-18,22
+"icu","BC","Vancouver Island",2022-02-18,12
 "icu","BC","Fraser",2022-02-19,41
 "icu","BC","Interior",2022-02-19,24
 "icu","BC","Northern",2022-02-19,13
@@ -2082,29 +2075,29 @@
 "icu","BC","Out of Canada",2022-02-21,1
 "icu","BC","Vancouver Coastal",2022-02-21,22
 "icu","BC","Vancouver Island",2022-02-21,12
-"icu","BC","Fraser",2022-02-22,41
-"icu","BC","Interior",2022-02-22,24
-"icu","BC","Northern",2022-02-22,13
+"icu","BC","Fraser",2022-02-22,36
+"icu","BC","Interior",2022-02-22,31
+"icu","BC","Northern",2022-02-22,12
 "icu","BC","Out of Canada",2022-02-22,1
-"icu","BC","Vancouver Coastal",2022-02-22,22
-"icu","BC","Vancouver Island",2022-02-22,12
-"icu","BC","Fraser",2022-02-23,36
-"icu","BC","Interior",2022-02-23,31
-"icu","BC","Northern",2022-02-23,12
-"icu","BC","Out of Canada",2022-02-23,1
-"icu","BC","Vancouver Coastal",2022-02-23,19
+"icu","BC","Vancouver Coastal",2022-02-22,19
+"icu","BC","Vancouver Island",2022-02-22,9
+"icu","BC","Fraser",2022-02-23,37
+"icu","BC","Interior",2022-02-23,28
+"icu","BC","Northern",2022-02-23,14
+"icu","BC","Out of Canada",2022-02-23,2
+"icu","BC","Vancouver Coastal",2022-02-23,18
 "icu","BC","Vancouver Island",2022-02-23,9
-"icu","BC","Fraser",2022-02-24,37
-"icu","BC","Interior",2022-02-24,28
-"icu","BC","Northern",2022-02-24,14
-"icu","BC","Out of Canada",2022-02-24,2
-"icu","BC","Vancouver Coastal",2022-02-24,18
-"icu","BC","Vancouver Island",2022-02-24,9
-"icu","BC","Fraser",2022-02-25,39
-"icu","BC","Interior",2022-02-25,21
+"icu","BC","Fraser",2022-02-24,39
+"icu","BC","Interior",2022-02-24,21
+"icu","BC","Northern",2022-02-24,15
+"icu","BC","Out of Canada",2022-02-24,1
+"icu","BC","Vancouver Coastal",2022-02-24,20
+"icu","BC","Vancouver Island",2022-02-24,6
+"icu","BC","Fraser",2022-02-25,40
+"icu","BC","Interior",2022-02-25,20
 "icu","BC","Northern",2022-02-25,15
-"icu","BC","Out of Canada",2022-02-25,1
-"icu","BC","Vancouver Coastal",2022-02-25,20
+"icu","BC","Out of Canada",2022-02-25,0
+"icu","BC","Vancouver Coastal",2022-02-25,15
 "icu","BC","Vancouver Island",2022-02-25,6
 "icu","BC","Fraser",2022-02-26,40
 "icu","BC","Interior",2022-02-26,20
@@ -2118,36 +2111,36 @@
 "icu","BC","Out of Canada",2022-02-27,0
 "icu","BC","Vancouver Coastal",2022-02-27,15
 "icu","BC","Vancouver Island",2022-02-27,6
-"icu","BC","Fraser",2022-02-28,40
-"icu","BC","Interior",2022-02-28,20
-"icu","BC","Northern",2022-02-28,15
+"icu","BC","Fraser",2022-02-28,34
+"icu","BC","Interior",2022-02-28,21
+"icu","BC","Northern",2022-02-28,12
 "icu","BC","Out of Canada",2022-02-28,0
-"icu","BC","Vancouver Coastal",2022-02-28,15
-"icu","BC","Vancouver Island",2022-02-28,6
-"icu","BC","Fraser",2022-03-01,34
-"icu","BC","Interior",2022-03-01,21
-"icu","BC","Northern",2022-03-01,12
+"icu","BC","Vancouver Coastal",2022-02-28,14
+"icu","BC","Vancouver Island",2022-02-28,4
+"icu","BC","Fraser",2022-03-01,33
+"icu","BC","Interior",2022-03-01,22
+"icu","BC","Northern",2022-03-01,11
 "icu","BC","Out of Canada",2022-03-01,0
 "icu","BC","Vancouver Coastal",2022-03-01,14
-"icu","BC","Vancouver Island",2022-03-01,4
-"icu","BC","Fraser",2022-03-02,33
-"icu","BC","Interior",2022-03-02,22
-"icu","BC","Northern",2022-03-02,11
+"icu","BC","Vancouver Island",2022-03-01,3
+"icu","BC","Fraser",2022-03-02,37
+"icu","BC","Interior",2022-03-02,14
+"icu","BC","Northern",2022-03-02,7
 "icu","BC","Out of Canada",2022-03-02,0
-"icu","BC","Vancouver Coastal",2022-03-02,14
+"icu","BC","Vancouver Coastal",2022-03-02,12
 "icu","BC","Vancouver Island",2022-03-02,3
-"icu","BC","Fraser",2022-03-03,37
+"icu","BC","Fraser",2022-03-03,40
 "icu","BC","Interior",2022-03-03,14
-"icu","BC","Northern",2022-03-03,7
+"icu","BC","Northern",2022-03-03,9
 "icu","BC","Out of Canada",2022-03-03,0
-"icu","BC","Vancouver Coastal",2022-03-03,12
+"icu","BC","Vancouver Coastal",2022-03-03,13
 "icu","BC","Vancouver Island",2022-03-03,3
-"icu","BC","Fraser",2022-03-04,40
+"icu","BC","Fraser",2022-03-04,33
 "icu","BC","Interior",2022-03-04,14
-"icu","BC","Northern",2022-03-04,9
+"icu","BC","Northern",2022-03-04,6
 "icu","BC","Out of Canada",2022-03-04,0
-"icu","BC","Vancouver Coastal",2022-03-04,13
-"icu","BC","Vancouver Island",2022-03-04,3
+"icu","BC","Vancouver Coastal",2022-03-04,15
+"icu","BC","Vancouver Island",2022-03-04,1
 "icu","BC","Fraser",2022-03-05,33
 "icu","BC","Interior",2022-03-05,14
 "icu","BC","Northern",2022-03-05,6
@@ -2160,36 +2153,36 @@
 "icu","BC","Out of Canada",2022-03-06,0
 "icu","BC","Vancouver Coastal",2022-03-06,15
 "icu","BC","Vancouver Island",2022-03-06,1
-"icu","BC","Fraser",2022-03-07,33
-"icu","BC","Interior",2022-03-07,14
-"icu","BC","Northern",2022-03-07,6
+"icu","BC","Fraser",2022-03-07,29
+"icu","BC","Interior",2022-03-07,11
+"icu","BC","Northern",2022-03-07,3
 "icu","BC","Out of Canada",2022-03-07,0
-"icu","BC","Vancouver Coastal",2022-03-07,15
-"icu","BC","Vancouver Island",2022-03-07,1
-"icu","BC","Fraser",2022-03-08,29
+"icu","BC","Vancouver Coastal",2022-03-07,17
+"icu","BC","Vancouver Island",2022-03-07,3
+"icu","BC","Fraser",2022-03-08,30
 "icu","BC","Interior",2022-03-08,11
-"icu","BC","Northern",2022-03-08,3
+"icu","BC","Northern",2022-03-08,4
 "icu","BC","Out of Canada",2022-03-08,0
-"icu","BC","Vancouver Coastal",2022-03-08,17
+"icu","BC","Vancouver Coastal",2022-03-08,15
 "icu","BC","Vancouver Island",2022-03-08,3
-"icu","BC","Fraser",2022-03-09,30
+"icu","BC","Fraser",2022-03-09,26
 "icu","BC","Interior",2022-03-09,11
-"icu","BC","Northern",2022-03-09,4
+"icu","BC","Northern",2022-03-09,5
 "icu","BC","Out of Canada",2022-03-09,0
-"icu","BC","Vancouver Coastal",2022-03-09,15
-"icu","BC","Vancouver Island",2022-03-09,3
-"icu","BC","Fraser",2022-03-10,26
+"icu","BC","Vancouver Coastal",2022-03-09,12
+"icu","BC","Vancouver Island",2022-03-09,4
+"icu","BC","Fraser",2022-03-10,24
 "icu","BC","Interior",2022-03-10,11
-"icu","BC","Northern",2022-03-10,5
+"icu","BC","Northern",2022-03-10,6
 "icu","BC","Out of Canada",2022-03-10,0
-"icu","BC","Vancouver Coastal",2022-03-10,12
+"icu","BC","Vancouver Coastal",2022-03-10,7
 "icu","BC","Vancouver Island",2022-03-10,4
-"icu","BC","Fraser",2022-03-11,24
-"icu","BC","Interior",2022-03-11,11
+"icu","BC","Fraser",2022-03-11,23
+"icu","BC","Interior",2022-03-11,7
 "icu","BC","Northern",2022-03-11,6
 "icu","BC","Out of Canada",2022-03-11,0
 "icu","BC","Vancouver Coastal",2022-03-11,7
-"icu","BC","Vancouver Island",2022-03-11,4
+"icu","BC","Vancouver Island",2022-03-11,3
 "icu","BC","Fraser",2022-03-12,23
 "icu","BC","Interior",2022-03-12,7
 "icu","BC","Northern",2022-03-12,6
@@ -2473,16 +2466,10 @@
 "icu","BC","Vancouver Coastal",2022-04-27,8
 "icu","BC","Vancouver Island",2022-04-27,5
 "icu","BC","Fraser",2022-04-28,22
-"icu","BC","Fraser",2022-04-28,22
-"icu","BC","Interior",2022-04-28,6
 "icu","BC","Interior",2022-04-28,6
 "icu","BC","Northern",2022-04-28,5
-"icu","BC","Northern",2022-04-28,5
-"icu","BC","Out of Canada",2022-04-28,0
 "icu","BC","Out of Canada",2022-04-28,0
 "icu","BC","Vancouver Coastal",2022-04-28,7
-"icu","BC","Vancouver Coastal",2022-04-28,7
-"icu","BC","Vancouver Island",2022-04-28,7
 "icu","BC","Vancouver Island",2022-04-28,7
 "icu","BC","Fraser",2022-04-29,22
 "icu","BC","Interior",2022-04-29,6
@@ -3024,12 +3011,12 @@
 "icu","BC","Out of Canada",2022-07-27,0
 "icu","BC","Vancouver Coastal",2022-07-27,12
 "icu","BC","Vancouver Island",2022-07-27,3
-"icu","BC","Fraser",2022-07-28,15
-"icu","BC","Interior",2022-07-28,0
-"icu","BC","Northern",2022-07-28,0
-"icu","BC","Out of Canada",2022-07-28,0
-"icu","BC","Vancouver Coastal",2022-07-28,12
-"icu","BC","Vancouver Island",2022-07-28,3
+"icu","BC","Fraser",2022-07-28,12
+"icu","BC","Interior",2022-07-28,6
+"icu","BC","Northern",2022-07-28,2
+"icu","BC","Out of Canada",2022-07-28,1
+"icu","BC","Vancouver Coastal",2022-07-28,10
+"icu","BC","Vancouver Island",2022-07-28,4
 "icu","BC","Fraser",2022-07-29,12
 "icu","BC","Interior",2022-07-29,6
 "icu","BC","Northern",2022-07-29,2
@@ -3151,16 +3138,10 @@
 "icu","BC","Vancouver Coastal",2022-08-17,2
 "icu","BC","Vancouver Island",2022-08-17,8
 "icu","BC","Fraser",2022-08-18,7
-"icu","BC","Fraser",2022-08-18,7
-"icu","BC","Interior",2022-08-18,6
 "icu","BC","Interior",2022-08-18,6
 "icu","BC","Northern",2022-08-18,2
-"icu","BC","Northern",2022-08-18,2
-"icu","BC","Out of Canada",2022-08-18,0
 "icu","BC","Out of Canada",2022-08-18,0
 "icu","BC","Vancouver Coastal",2022-08-18,5
-"icu","BC","Vancouver Coastal",2022-08-18,5
-"icu","BC","Vancouver Island",2022-08-18,2
 "icu","BC","Vancouver Island",2022-08-18,2
 "icu","BC","Fraser",2022-08-19,7
 "icu","BC","Interior",2022-08-19,6

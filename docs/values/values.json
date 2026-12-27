@@ -63,12 +63,78 @@
                     "source": "https://web.archive.org/web/20231204225226/https://bccdc.shinyapps.io/respiratory_covid_sitrep/ (Definitions)"
                 }
             ],
+            "mb": [
+                {
+                    "date_start": "2023-07-08",
+                    "date_end": "2023-12-30",
+                    "note": "We estimated regional case counts from Figure 3 of Manitoba's weekly surveillance reports. For September 23 through November 11, we reconstructed regional changes using calibrated pixel measurements of bars in successive reports to account for retrospective revisions to earlier weeks. Manitoba reported 200 cases for the week ending October 21, but the provincial cumulative count rose by 201. From November 18 onward, we retained the original estimates because we could not reliably attribute revisions to individual regions. All regional counts for this period remain estimates.",
+                    "source": "https://www.gov.mb.ca/health/publichealth/surveillance/influenza/historical.html (Figure 3)"
+                }
+            ],
+            "nb": [
+                {
+                    "date_start": "2022-08-28",
+                    "date_end": "2023-08-26",
+                    "note": "We extracted daily provincial PCR case counts by report date from Figure 1 of the final COVIDWATCH report. Regional counts retain their original reporting-period end dates. The provincial total can differ from the sum of regional counts between reports but agrees at every period end. Access to PCR testing was restricted, and public self-booking ended on April 1, 2023.",
+                    "source": "https://www.gnb.ca/content/dam/GNB3/t/ls/hea/covid/covid-report-2023-weeks-30-34.pdf (Figure 1, p. 3 and Table 4, p. 10); https://nanb.nb.ca/media/documents/2023-03-23-REVISED-Memo_REVISEE-NOTE-Change-in-Testing-Pathways-EN_FR.pdf (pp. 1–2)"
+                },
+                {
+                    "date_start": "2023-08-27",
+                    "date_end": "2023-12-30",
+                    "note": "We extracted revised weekly provincial case counts from Figure 1 of the final 2023–24 Respiratory Watch report. Cases are assigned to the Saturday ending the week in which laboratory confirmation was received. Regional counts retain the original reporting periods and may differ because of retrospective revisions and combined weeks. On December 30, 2023, the provincial cumulative count exceeds the sum of regional counts by one case.",
+                    "source": "https://www.gnb.ca/content/dam/GNB3/t/ls/hea/respiratory-report-2023-24-week-31-34.pdf (Figure 1, p. 4); https://www.gnb.ca/content/dam/GNB3/t/ls/hea/Respiratory-Report-2023-24_Week-50-52.pdf (Table 2, p. 6)"
+                }
+            ],
+            "nl": [
+                {
+                    "date_start": "2021-12-06",
+                    "date_end": "2021-12-07",
+                    "note": "We date seven Western cases to December 6, the dashboard update date. The record was created the next day.",
+                    "source": "https://archive.org/download/cc19da_f0e10f54-a4db-48d8-9c4e-8571e663ca28/cc19da_f0e10f54-a4db-48d8-9c4e-8571e663ca28.zip/RHA_CurrentStats2_Public2_2021-12-07_22-35.json"
+                },
+                {
+                    "date_start": "2022-03-07",
+                    "date_end": "2022-03-08",
+                    "note": "We assign the full increase of 1,244 cases to March 7, the dashboard update date and the date of the provincial advisory. The snapshot was created March 8.",
+                    "source": "https://archive.org/download/cc19da_f0e10f54-a4db-48d8-9c4e-8571e663ca28/cc19da_f0e10f54-a4db-48d8-9c4e-8571e663ca28.zip/RHA_CurrentStats2_Public2_2022-03-08_22-11.json; https://www.gov.nl.ca/releases/2022/health/0307n04/"
+                },
+                {
+                    "date_start": "2022-05-05",
+                    "date_end": "2022-05-05",
+                    "note": "We restored 104 cases assigned to May 5, 2022. The dashboard initially placed 469 cases from March 5 on May 5, then reused that record for the actual May 5 count. Our date correction had moved the revised count back to March. All 104 cases enter Unknown (9999) because regional reporting ended on March 11.",
+                    "source": "https://archive.org/download/cc19da_b19daaca-6b32-47f5-944f-c69eebd63c07/cc19da_b19daaca-6b32-47f5-944f-c69eebd63c07.zip/Case_overTime_2022-05-04_22-08.json; https://archive.org/download/cc19da_b19daaca-6b32-47f5-944f-c69eebd63c07/cc19da_b19daaca-6b32-47f5-944f-c69eebd63c07.zip/Case_overTime_2022-05-06_22-09.json; https://archive.org/download/cc19da_b19daaca-6b32-47f5-944f-c69eebd63c07/cc19da_b19daaca-6b32-47f5-944f-c69eebd63c07.zip/Case_overTime_2023-10-25_22-18.json"
+                }
+            ],
             "ns": [
+                {
+                    "date_start": "2021-12-10",
+                    "date_end": "2022-03-04",
+                    "note": "Beginning 2021-12-10, Nova Scotia reported cases by health zone using positive laboratory results in place of Panorama records. Counts may include multiple positive results for the same person.",
+                    "source": "https://novascotia.ca/news/release/?id=20211210011"
+                },
+                {
+                    "date_start": "2021-12-25",
+                    "date_end": "2022-02-20",
+                    "note": "Nova Scotia subsequently identified 399 repeat positives across nine weekend and holiday reporting periods. The original counts were retained because no breakdown by health zone was provided.",
+                    "source": "https://novascotia.ca/news/release/?id=20211229002; https://novascotia.ca/news/release/?id=20220104001; https://novascotia.ca/news/release/?id=20220110002; https://novascotia.ca/news/release/?id=20220117005; https://novascotia.ca/news/release/?id=20220124001; https://novascotia.ca/news/release/?id=20220131001; https://novascotia.ca/news/release/?id=20220207003; https://novascotia.ca/news/release/?id=20220214003; https://novascotia.ca/news/release/?id=20220222005"
+                },
+                {
+                    "date_start": "2022-02-21",
+                    "date_end": "2022-02-22",
+                    "note": "All 263 cases reported for 2022-02-21 and 2022-02-22 combined are assigned to 2022-02-22. The cumulative count is unchanged on 2022-02-21.",
+                    "source": "https://novascotia.ca/news/release/?id=20220222005"
+                },
+                {
+                    "date_start": "2023-05-31",
+                    "date_end": "2023-05-31",
+                    "note": "The dashboard and monthly summary both count cases from 2022-07-01. Their cumulative totals rose from 38,324 on May 22 to 38,520 on May 31. The resulting increment of 196 adds one case to the previous estimate. Its date of occurrence is unknown.",
+                    "source": "https://archive.org/download/cc19da_369d8d34-c8f7-4594-8e5c-7c4ccc00a7a4/cc19da_369d8d34-c8f7-4594-8e5c-7c4ccc00a7a4.zip/COVID_TESTING_V6_PROD_2023-05-25_22-20.json; https://archive.org/download/cc19da_1bfed24d-51d3-443e-b13f-d36f55ae19d0/cc19da_1bfed24d-51d3-443e-b13f-d36f55ae19d0.zip/COVID-19-epidemiologic-summary_2023-06-23_22-20.pdf (Figure 1)"
+                },
                 {
                     "date_start": "2023-09-30",
                     "date_end": "2023-09-30",
-                    "note": "Values for 2023-09-30 may be slightly overcounted due to a small overlap between this report (2023-08-27 to 2023-09-30) and the previous report (2023-08-01 to 2023-08-31).",
-                    "source": "https://web.archive.org/web/20231014151241/https://novascotia.ca/dhw/cdpc/respiratory-watch/respiratory-watch-2023-35-39.pdf"
+                    "note": "The August summary and Respiratory Watch overlap by five days (August 27–31). The increase from 2022-08-28 through 2023-08-31 was 24,903 cases, compared with 24,800 for the season ending 2023-08-26. We used the estimated overlap of 103 to reconcile reporting vintages, reducing the September 30 increment from 1,476 to 1,373.",
+                    "source": "https://archive.org/download/cc19da_1bfed24d-51d3-443e-b13f-d36f55ae19d0/cc19da_1bfed24d-51d3-443e-b13f-d36f55ae19d0.zip/COVID-19-epidemiologic-summary_2023-09-18_22-19.pdf (Figure 1); https://web.archive.org/web/20231014151241/https://novascotia.ca/dhw/cdpc/respiratory-watch/respiratory-watch-2023-35-39.pdf; https://novascotia.ca/dhw/populationhealth/documents/influenza-surveillance-report-2023-2024.pdf (p. 3)"
                 }
             ],
             "nt": [
@@ -110,6 +176,42 @@
                 }
             ],
             "sk": [
+                {
+                    "date_start": "2020-03-11",
+                    "date_end": "2020-08-02",
+                    "note": "Timeline reconstructs cases in the 13 reporting zones from Ministry of Health disclosure HE10-22G. Through August 2, dates follow the Roy Romanow Provincial Laboratory (RRPL) field “Date Tested Overall” and may differ from public report dates.",
+                    "source": "https://archive.org/download/cc19da_extra-datasets/sk/FOI-HE10-22G.zip (HE10-22G, By zones, rows 180–181)"
+                },
+                {
+                    "date_start": "2020-08-03",
+                    "date_end": "2020-08-03",
+                    "note": "August 3 is the first day based on Ministry reporting summaries and the last day Timeline uses the disclosure. The Ministry identified six cases counted under both date conventions. The records cannot establish which, if any, were counted twice in Timeline.",
+                    "source": "https://github.com/jeanpaulrsoucy/data-gripes/blob/1df60b762757622ec18b8422f2d91f473e38a2dd/covid-19-in-saskatchewan/raw/sk-foi.pdf (p. 4)"
+                },
+                {
+                    "date_start": "2020-08-04",
+                    "date_end": "2020-08-04",
+                    "note": "Saskatchewan replaced six regions with 13 zones. As Timeline switches to dashboard cumulative counts, Not Assigned (Unknown) falls from 45 to zero and named zones gain 53 cases. The provincial total rises by eight despite nine newly announced cases.",
+                    "source": "https://www.saskatchewan.ca/government/news-and-media/2020/august/04/covid-19-update-august-4; https://github.com/jeanpaulrsoucy/data-gripes/blob/1df60b762757622ec18b8422f2d91f473e38a2dd/covid-19-in-saskatchewan/process_data.R (combined series)"
+                },
+                {
+                    "date_start": "2022-02-06",
+                    "date_end": "2022-02-12",
+                    "note": "The final daily dashboard total on February 6 matches the first weekly report’s cumulative count through February 5 (123,258). Timeline carries 1,486 cases pending geographic assignment into the week of February 6–12 as Unknown. From then on, Unknown includes cases unallocated in Timeline even if the province later assigned them to a zone.",
+                    "source": "https://archive.org/download/cc19da_95de79d5-5e5c-45c2-bbab-41daf3dbee5d/cc19da_95de79d5-5e5c-45c2-bbab-41daf3dbee5d.zip/health-wellness-covid-19-cases_2022-02-06_22-29.json (highlights); https://archive.org/download/cc19da_2b3954e7-a659-4555-b02e-3fcc4b1f0960/cc19da_2b3954e7-a659-4555-b02e-3fcc4b1f0960.zip/covid-weekly-epi-report_2022-02-10_22-31.pdf (pp. 4–5, Table 2 and Figure 3)"
+                },
+                {
+                    "date_start": "2022-02-12",
+                    "date_end": "2022-06-25",
+                    "note": "Saskatchewan restricted PCR testing to priority groups and switched to weekly reporting. Regional totals accumulate weekly laboratory-confirmed cases by zone, including revisions when available. Timeline uses weekly PHAC provincial totals, which match Saskatchewan’s cumulative Panorama counts. Reporting delays and revisions can make provincial increases differ from the sum of new cases reported by zone.",
+                    "source": "https://www.saskatchewan.ca/government/news-and-media/2022/february/03/living-with-covid-transition-of-public-health-management; https://archive.org/download/cc19da_2b3954e7-a659-4555-b02e-3fcc4b1f0960/cc19da_2b3954e7-a659-4555-b02e-3fcc4b1f0960.zip/covid-weekly-epi-report_2022-02-17_22-33.pdf (pp. 7–9 and 18, Table 2, Figure 3 and methods); https://archive.org/download/cc19da_314c507d-7e48-476e-937b-965499f51e8e/cc19da_314c507d-7e48-476e-937b-965499f51e8e.zip/covid19v2_2024-01-30_22-15.csv"
+                },
+                {
+                    "date_start": "2022-07-02",
+                    "date_end": "2023-12-30",
+                    "note": "After zone reporting ended on June 25, Timeline adds provincial PHAC changes to Unknown and holds named zones constant. The regional sum remains 157 cases above the provincial total. Weekly counts during monthly reporting may reflect retrospective allocation.",
+                    "source": "https://health-infobase.canada.ca/covid-19/archive/2022-07-22/ (Current situation); https://github.com/ccodwg/CovidTimelineCanada/issues/120#issuecomment-1784180120"
+                },
                 {
                     "date_start": "2022-11-05",
                     "date_end": "",
@@ -179,32 +281,84 @@
                     "source": "https://web.archive.org/web/20231204225226/https://bccdc.shinyapps.io/respiratory_covid_sitrep/ (Definitions)"
                 }
             ],
+            "mb": [
+                {
+                    "date_start": "2023-12-09",
+                    "date_end": "2023-12-30",
+                    "note": "The cumulative series ends at 2,571 on December 9. In raw_data/reports/mb/mb_weekly_report_2.csv, deaths_weekly records 10, 18 and 9 COVID-associated deaths for the weeks ending December 16, 23 and 30. Cumulative counts were unavailable. Revisions can make weekly counts differ from cumulative changes, as on December 9 (20 versus 37).",
+                    "source": "https://github.com/ccodwg/CovidTimelineCanada/blob/main/raw_data/reports/mb/mb_weekly_report_2.csv"
+                }
+            ],
             "nb": [
                 {
                     "date_start": "",
-                    "date_end": "2022-04-01",
-                    "note": "Definition unknown.",
-                    "source": ""
+                    "date_end": "2022-10-15",
+                    "note": "Deaths are assigned by date of death and health region using revised data obtained from the New Brunswick Department of Health through access to information request ATI 9925. These data include retrospective revisions and differ from counts reported at the time. The precise inclusion criteria for all deaths in the disclosure are unavailable.",
+                    "source": "https://archive.org/download/cc19da_extra-datasets/nb/FOI-ATI-9925.zip (2026-12-09 ATI 9925_COVID Deaths.pdf); https://archive.org/download/cc19da_extra-datasets/nb/Deceased-Reconciliation.zip/Deceased-Reconciliation.pdf (pp. 1–4)"
                 },
                 {
-                    "date_start": "2022-04-02",
-                    "date_end": "2023-09-01",
-                    "note": "Definition: 'A death is determined to be COVID-19 related if the attending physician has identified that COVID-19 was a primary or contributing factor. If the cause of death is unclear, Public Health may request additional clarification from the vulnerable setting, or a Medical Officer of Health.' Included deceased cases reported within and outside of hospital.",
-                    "source": "https://web.archive.org/web/20220405174334/https://www2.gnb.ca/content/dam/gnb/Departments/eco-bce/Promo/covid-19/report-rapport/March27toApril2-2022.pdf (footnotes 6 and 7 on page 5); https://web.archive.org/web/20221220173512/https://www2.gnb.ca/content/dam/gnb/Departments/eco-bce/Promo/covid-19/report-rapport/covid-report-2022-week-50.pdf (Definitions)"
+                    "date_start": "2022-10-16",
+                    "date_end": "2023-08-26",
+                    "note": "Daily counts by date of death were extracted from Figure 5 of the final COVIDWATCH report. They include deaths inside and outside hospital for which the attending physician identified COVID-19 as a primary or contributing factor. Although public regional reporting continued through December 10, 2022, regional counts by date of death end on October 15. Deaths from October 16 onward are assigned to Unknown (9999).",
+                    "source": "https://www.gnb.ca/content/dam/GNB3/t/ls/hea/covid/covid-report-2023-weeks-30-34.pdf (Figure 5, p. 6 and definitions, p. 11); https://archive.org/download/cc19da_25a997a0-60b9-45e2-8e1c-3fbfe4ae99e7/cc19da_25a997a0-60b9-45e2-8e1c-3fbfe4ae99e7.zip/weekly-update-full-report_2022-04-05_20-00.pdf (footnotes 6 and 7, p. 5)"
                 },
                 {
-                    "date_start": "2023-09-02",
+                    "date_start": "2023-06-30",
+                    "date_end": "2023-08-26",
+                    "note": "Deaths may be undercounted because registration took about two months on average. The final COVIDWATCH report recorded only two deaths in its last 28 days, including none from August 13 to 26, 2023. The count for April 30 to May 27, 2023 rose from zero in the May report to eight in the final report.",
+                    "source": "https://www2.gnb.ca/content/dam/gnb/Departments/eco-bce/Promo/covid-19/report-rapport/covid-report-2023-week-5.pdf (p. 6); https://www.gnb.ca/content/dam/GNB3/t/ls/hea/covid/covid-report-2023-week-21.pdf (Figure 5, p. 6); https://www.gnb.ca/content/dam/GNB3/t/ls/hea/covid/covid-report-2023-weeks-30-34.pdf (Figure 5, p. 6)"
+                },
+                {
+                    "date_start": "2023-08-27",
                     "date_end": "",
-                    "note": "Definition: 'A confirmed case who was admitted to hospital and whose death occurred during their stay. A death due to COVID-19 or influenza does not mean that it was necessarily the primary or contributing factor to the cause of death.'",
-                    "source": "https://web.archive.org/web/20230913182732/https://www2.gnb.ca/content/dam/gnb/Corporate/Promo/respiratory-respiratoire/RespiratoryReport2023-24-Week-35.pdf (Appendix A); https://web.archive.org/web/20230913134246/https://www.cbc.ca/news/canada/new-brunswick/covid-19-new-brunswick-deaths-hospitalizations-respiratory-watch-influzenza-russell-1.6963073"
+                    "note": "Deaths are restricted to confirmed cases who died during a hospital admission, regardless of whether COVID-19 contributed to death. Weekly counts are assigned to the Saturday ending the week of death, beginning September 2, 2023.",
+                    "source": "https://archive.org/download/cc19da_2e985e29-fbf0-4039-99d5-4eb8870862cc/cc19da_2e985e29-fbf0-4039-99d5-4eb8870862cc.zip/RespiratoryReport_2023-09-13_22-18.pdf (Figure 7, p. 10 and Appendix A, p. 14); https://archive.org/download/cc19da_2e985e29-fbf0-4039-99d5-4eb8870862cc/cc19da_2e985e29-fbf0-4039-99d5-4eb8870862cc.zip/RespiratoryReport_2024-01-09_22-18.pdf (Figure 7, p. 10); https://archive.org/download/cc19da_314c507d-7e48-476e-937b-965499f51e8e/cc19da_314c507d-7e48-476e-937b-965499f51e8e.zip/covid19v2_2024-01-30_22-15.csv"
+                },
+                {
+                    "date_start": "",
+                    "date_end": "",
+                    "note": "An alternative time series based on publicly reported cumulative deaths is available in extra_data/nb_deaths. As of December 30, 2023, the main series includes 988 deaths, compared with 989 in the alternative series. The discrepancy remains unresolved.",
+                    "source": "https://github.com/ccodwg/CovidTimelineCanada/blob/main/extra_data/nb_deaths/README.md"
+                }
+            ],
+            "nl": [
+                {
+                    "date_start": "2022-03-07",
+                    "date_end": "2022-03-08",
+                    "note": "The March 7 dashboard and advisory record one death each in Eastern and Central. We use March 7 even though the snapshot was created March 8.",
+                    "source": "https://archive.org/download/cc19da_f0e10f54-a4db-48d8-9c4e-8571e663ca28/cc19da_f0e10f54-a4db-48d8-9c4e-8571e663ca28.zip/RHA_CurrentStats2_Public2_2022-03-08_22-11.json; https://www.gov.nl.ca/releases/2022/health/0307n04/"
                 }
             ],
             "ns": [
                 {
+                    "date_start": "2021-12-10",
+                    "date_end": "2022-03-04",
+                    "note": "Deaths are assigned to the date they were announced, which may differ from the date of death. Zeros for zones with no deaths announced are inferred.",
+                    "source": "https://novascotia.ca/news/release/?id=20220216003"
+                },
+                {
+                    "date_start": "2021-12-10",
+                    "date_end": "2022-03-04",
+                    "note": "On 51 dates with no death announcement, zero deaths were inferred. Release citations for 50 of these dates support case counts only.",
+                    "source": "https://novascotia.ca/news/release/?id=20220121006 (example)"
+                },
+                {
+                    "date_start": "2022-02-11",
+                    "date_end": "2022-02-11",
+                    "note": "The death announced on 2022-02-11 is assigned to Unknown because no health zone was reported.",
+                    "source": "https://novascotia.ca/news/release/?id=20220211005"
+                },
+                {
+                    "date_start": "2022-03-04",
+                    "date_end": "2022-03-04",
+                    "note": "As of 2022-03-04, cumulative deaths totalled 211 based on announcements and 212 on the provincial dashboard. Both increased by four that day. No additional death could be assigned to a date or health zone.",
+                    "source": "https://novascotia.ca/news/release/?id=20220304004; https://archive.org/download/cc19da_c02c61b2-5950-4c78-b2a0-c6b7810a0288/cc19da_c02c61b2-5950-4c78-b2a0-c6b7810a0288.zip/Deaths_V5_PROD_2022-03-04_22-10.json"
+                },
+                {
                     "date_start": "2023-09-30",
                     "date_end": "2023-09-30",
-                    "note": "Values for 2023-09-30 may be slightly overcounted due to a small overlap between this report (2023-08-27 to 2023-09-30) and the previous report (2023-08-01 to 2023-08-31).",
-                    "source": "https://web.archive.org/web/20231014151241/https://novascotia.ca/dhw/cdpc/respiratory-watch/respiratory-watch-2023-35-39.pdf"
+                    "note": "The August summary’s daily death chart places both August deaths before the August 27–31 overlap with Respiratory Watch, so we made no adjustment.",
+                    "source": "https://archive.org/download/cc19da_1bfed24d-51d3-443e-b13f-d36f55ae19d0/cc19da_1bfed24d-51d3-443e-b13f-d36f55ae19d0.zip/COVID-19-epidemiologic-summary_2023-09-18_22-19.pdf (Figure 4); https://web.archive.org/web/20231014151241/https://novascotia.ca/dhw/cdpc/respiratory-watch/respiratory-watch-2023-35-39.pdf"
                 }
             ],
             "nt": [
@@ -236,26 +390,84 @@
                     "note": "Note regarding health regions: 'Confirmed cases are broken down according to the RSS of residence. Homeless people are associated with the support region'.",
                     "source": "https://web.archive.org/web/20231014190201/https://www.inspq.qc.ca/covid-19/donnees/methodologie (Cas confirmés)"
                 }
+            ],
+            "sk": [
+                {
+                    "date_start": "2020-04-04",
+                    "date_end": "2020-08-03",
+                    "note": "Timeline reconstructs deaths from six-region dashboard counts and the August 4 cumulative totals for 13 zones, assuming geographic continuity. The dashboard first showed the regions of three earlier deaths on April 4. Dates reflect changes in the dashboard and may differ from dates of death.",
+                    "source": "https://github.com/jeanpaulrsoucy/data-gripes/blob/1df60b762757622ec18b8422f2d91f473e38a2dd/covid-19-in-saskatchewan/process_data_deaths.R; https://github.com/jeanpaulrsoucy/data-gripes/blob/1df60b762757622ec18b8422f2d91f473e38a2dd/covid-19-in-saskatchewan/raw/cases_2020-09-13.csv (Deaths)"
+                },
+                {
+                    "date_start": "2020-04-04",
+                    "date_end": "2020-07-23",
+                    "note": "Of five deaths in the former North region, four were attributed to North West and one to North Central. Assigning the July 23 increase to North Central is an arbitrary convention. The records cannot independently establish which of the five reporting dates applies.",
+                    "source": "https://github.com/jeanpaulrsoucy/data-gripes/blob/1df60b762757622ec18b8422f2d91f473e38a2dd/covid-19-in-saskatchewan/process_data_deaths.R (North assignment); https://datagripes.substack.com/p/covid-19-in-saskatchewan (addendum)"
+                }
             ]
         }
     },
-    "hospitalizations": {
-        "name": "hospitalizations",
-        "name_long": "Active hospitalizations",
-        "value": "The number of active hospitalizations related to COVID-19 (non-ICU and ICU) reported for a given day.",
-        "value_daily": "The change in the number of active hospitalizations related to COVID-19 compared to the previous day.",
+    "hosp_occupancy": {
+        "name": "hosp_occupancy",
+        "name_long": "Hospital occupancy",
+        "value": "The number of patients reported in hospital in connection with COVID-19 on a given day, including those in ICU.",
+        "value_daily": "The change in hospital occupancy related to COVID-19 since the previous day.",
         "geo": {
             "can": "can",
             "pt": "pt",
             "hr": "na"
         },
         "data_notes": {
-            "can": {
-                "date_start": "",
-                "date_end": "",
-                "note": "Described as 'the total number of hospital beds occupied by COVID-19 patients'.",
-                "source": "https://web.archive.org/web/20231220092425/https://health-infobase.canada.ca/covid-19/current-situation.html (Hospital use)"
-            },
+            "can": [
+                {
+                    "date_start": "",
+                    "date_end": "",
+                    "note": "Described as 'the total number of hospital beds occupied by COVID-19 patients'.",
+                    "source": "https://web.archive.org/web/20231220092425/https://health-infobase.canada.ca/covid-19/current-situation.html (Hospital use)"
+                },
+                {
+                    "date_start": "",
+                    "date_end": "",
+                    "note": "PHAC's final release provides a broad hospital census. It includes reported ICU patients and may also include patients whose ICU status is unknown. Subtracting reported ICU occupancy therefore does not reliably give the number of patients outside the ICU.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2024-03-25/covid19-epiSummary-hospVentICU.csv (COVID_HOSP, COVID_ICU and COVID_OTHER)"
+                },
+                {
+                    "date_start": "",
+                    "date_end": "",
+                    "note": "Timeline uses COVID_HOSP directly from the Public Health Agency of Canada (PHAC), without summing provincial and territorial counts. Coverage is incomplete. Reporting jurisdictions, frequency and definitions vary, and daily counts can include earlier reports.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2024-03-25/covid19-epiSummary-hospVentICU.csv"
+                },
+                {
+                    "date_start": "",
+                    "date_end": "",
+                    "note": "Timeline uses observations through December 31, 2023 from PHAC's final release of March 28, 2024. The last federal census was March 26, 2024. PHAC discontinued reporting on April 4, 2024, citing insufficient data for a valid national count and weekly trend.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2024-03-25/covid19-epiSummary-hospVentICU.csv; https://health-infobase.canada.ca/covid-19/archive/2024-04-15/current-situation.html"
+                },
+                {
+                    "date_start": "",
+                    "date_end": "",
+                    "note": "On December 6, 2023, Québec changed how it identified COVID-19 hospitalizations, revised its historical totals and stopped providing the ICU breakdown. Timeline's provincial series retains the earlier definition.",
+                    "source": "https://www.donneesquebec.ca/recherche/dataset/99517f1f-9e4d-4853-98da-47f7cafb4d77/resource/2227d1b2-8449-4a3d-9c3b-682226dfe687/download/listevariables_notesmetho_hospit_20231205.pdf (p. 2); https://github.com/ccodwg/CovidTimelineCanada/issues/129#issuecomment-1844194919"
+                },
+                {
+                    "date_start": "2020-04-06",
+                    "date_end": "",
+                    "note": "PHAC's February 15, 2024 revision generally increased hospital counts and reduced ICU counts for observations from April 6, 2020 onward. Comparisons with archived Québec data strongly suggest that PHAC incorporated a broader Québec hospital census without the separate ICU count. The match is closer in 2020–2022 than in 2023. We could not verify PHAC's exact method.",
+                    "source": "https://web.archive.org/web/20240213221118id_/https://health-infobase.canada.ca/src/data/covidLive/covid19-epiSummary-hospVentICU.csv; https://web.archive.org/web/20240216155754id_/https://health-infobase.canada.ca/src/data/covidLive/covid19-epiSummary-hospVentICU.csv; https://archive.org/download/cc19da_f0c25e20-2a6c-4f9a-adc3-61b28ab97245/cc19da_f0c25e20-2a6c-4f9a-adc3-61b28ab97245.zip/COVID19_Qc_HistoHospit_2023-12-05_22-27.csv; https://archive.org/download/cc19da_3b93b663-4b3f-43b4-a23d-cbf6d149d2c5/cc19da_3b93b663-4b3f-43b4-a23d-cbf6d149d2c5.zip/covid19-hist_2024-01-31_22-45.csv"
+                },
+                {
+                    "date_start": "2023-08-01",
+                    "date_end": "",
+                    "note": "PHAC's February 22, 2024 revision appears to update an Alberta contribution held constant at July 24 levels. For August 1–28, 2023, the adjustments closely match the differences between Alberta's daily counts and those July counts. Reporting frequency and coverage remain uncertain later in 2023.",
+                    "source": "https://web.archive.org/web/20240222235933id_/https://health-infobase.canada.ca/src/data/covidLive/covid19-epiSummary-hospVentICU.csv; https://archive.org/download/cc19da_3ced816d-8524-4875-bd69-61fb5603b596/cc19da_3ced816d-8524-4875-bd69-61fb5603b596.zip/covid-19-alberta-statistics-summary-data_2023-07-26_22-11.csv; https://archive.org/download/cc19da_3ced816d-8524-4875-bd69-61fb5603b596/cc19da_3ced816d-8524-4875-bd69-61fb5603b596.zip/covid-19-alberta-statistics-summary-data_2023-10-02_22-10.csv"
+                },
+                {
+                    "date_start": "",
+                    "date_end": "",
+                    "note": "The supplementary CSV pairs hospital and ICU counts by PHAC release date. The January 18, 2024 release predates the January 25 revision that appears to have changed Ontario's ICU contribution. The February 8 release retains Québec's earlier ICU breakdown. Both appear to carry Québec's December 4, 2023 counts forward through year-end. No single release is preferable for every period.",
+                    "source": "https://github.com/ccodwg/CovidTimelineCanada/blob/main/extra_data/can_occupancy/can_occupancy.csv; https://github.com/ccodwg/CovidTimelineCanada/blob/1581b46796e28cd589b28391f7a65ffa5f5eadac/data/can/hospitalizations_can.csv; https://github.com/ccodwg/CovidTimelineCanada/blob/6ad61d68c49b81427c45b7e9676276ae76a87fb6/data/can/hospitalizations_can.csv"
+                }
+            ],
             "ab": [
                 {
                     "date_start": "",
@@ -272,10 +484,16 @@
             ],
             "bc": [
                 {
-                    "date_start": "",
-                    "date_end": "",
-                    "note": "Seemingly erroneous values have been removed on the following dates: 2021-04-01, 2021-05-05, 2022-04-28, 2022-08-18.",
-                    "source": ""
+                    "date_start": "2021-03-13",
+                    "date_end": "2023-04-20",
+                    "note": "We date each six-entry dashboard snapshot in Vancouver time. This separates reports that shared a UTC date in April and May 2021. For 85 reports from November 8, 2021 through March 11, 2022, midnight UTC fell on the previous afternoon in B.C. We use the corrected issues for April 28 and August 18, 2022 and carry counts forward between reports.",
+                    "source": "https://archive.org/download/cc19da_91367e1d-8b79-422c-b314-9b3441ba4f42/cc19da_91367e1d-8b79-422c-b314-9b3441ba4f42.zip"
+                },
+                {
+                    "date_start": "2022-07-28",
+                    "date_end": "2022-07-28",
+                    "note": "By 7:04 p.m. PDT on July 28, the archived dashboard showed 401 hospital patients and 35 ICU patients despite a July 29 timestamp. We use July 28 as the report date. The census date remains unconfirmed.",
+                    "source": "https://archive.org/download/cc19da_91367e1d-8b79-422c-b314-9b3441ba4f42/cc19da_91367e1d-8b79-422c-b314-9b3441ba4f42.zip/COVID19_Cases_by_BC_Health_Authority_2022-07-28_22-04.json"
                 },
                 {
                     "date_start": "",
@@ -342,6 +560,12 @@
                     "date_end": "",
                     "note": "It is not clear how COVID-19 hospital or ICU occupancy was defined throughout the pandemic, but a sample report from March 2022 notes 'there are 42 people currently hospitalized for COVID-19'.",
                     "source": "https://web.archive.org/web/20250809003606/https://news.novascotia.ca/en/2022/03/25/covid-19-weekly-data-report-march-24"
+                },
+                {
+                    "date_start": "2022-03-08",
+                    "date_end": "2022-04-06",
+                    "note": "We use the hospital census dates given in the weekly news releases (March 17, March 30 and April 6). The March 10 and 24 releases give no census date, so we use the last day of each reporting period (March 8 and 22, respectively).",
+                    "source": "https://novascotia.ca/news/release/?id=20220310001; https://novascotia.ca/news/release/?id=20220318004; https://novascotia.ca/news/release/?id=20220324008; https://novascotia.ca/news/release/?id=20220331008; https://novascotia.ca/news/release/?id=20220407006"
                 }
             ],
             "nu": [
@@ -410,22 +634,194 @@
             ]
         }
     },
-    "icu": {
-        "name": "icu",
-        "name_long": "Active ICU",
-        "value": "The number of active ICU hospitalizations related to COVID-19 reported for a given day.",
-        "value_daily": "The change in the number of active ICU hospitalizations related to COVID-19 compared to the previous day.",
+    "icu_occupancy": {
+        "name": "icu_occupancy",
+        "name_long": "ICU occupancy",
+        "value": "The number of patients reported in ICU in connection with COVID-19 on a given day.",
+        "value_daily": "The change in ICU occupancy related to COVID-19 since the previous day.",
         "geo": {
             "can": "can",
             "pt": "pt",
             "hr": "na"
         },
-        "can": {
-                "date_start": "",
-                "date_end": "",
-                "note": "Described as 'the number of ICU beds occupied by COVID-19 patients'.",
-                "source": "https://web.archive.org/web/20231220092425/https://health-infobase.canada.ca/covid-19/current-situation.html (Hospital use)"
-            },
+        "data_notes": {
+            "can": [
+                {
+                    "date_start": "",
+                    "date_end": "",
+                    "note": "Described as 'the number of ICU beds occupied by COVID-19 patients'.",
+                    "source": "https://web.archive.org/web/20231220092425/https://health-infobase.canada.ca/covid-19/current-situation.html (Hospital use)"
+                },
+                {
+                    "date_start": "",
+                    "date_end": "",
+                    "note": "PHAC's final ICU series appears to omit Québec's ICU contribution for much of the pandemic. This can put the national count below the sum of reported provincial counts. Because hospital and ICU coverage differ, the national ICU-to-hospital occupancy ratio cannot reliably measure the proportion of hospitalized COVID-19 patients in intensive care.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2024-03-25/covid19-epiSummary-hospVentICU.csv"
+                },
+                {
+                    "date_start": "",
+                    "date_end": "",
+                    "note": "Timeline uses COVID_ICU directly from the Public Health Agency of Canada (PHAC), without summing provincial and territorial counts. Coverage is incomplete. Reporting jurisdictions, frequency and definitions vary, and daily counts can include earlier reports.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2024-03-25/covid19-epiSummary-hospVentICU.csv"
+                },
+                {
+                    "date_start": "",
+                    "date_end": "",
+                    "note": "Retrospective revisions materially affect historical comparisons. For April 1, 2020 through December 31, 2023, Timeline uses PHAC's final March 28, 2024 release, which reports 18.2% fewer ICU bed-days than the February 8, 2024 release.",
+                    "source": "https://web.archive.org/web/20240213221118id_/https://health-infobase.canada.ca/src/data/covidLive/covid19-epiSummary-hospVentICU.csv; https://health-infobase.canada.ca/src/data/covidLive/archive/2024-03-25/covid19-epiSummary-hospVentICU.csv"
+                },
+                {
+                    "date_start": "2020-04-06",
+                    "date_end": "",
+                    "note": "Québec changed its hospitalization methodology on December 6, 2023 and stopped providing the ICU breakdown. PHAC's February 15, 2024 revision lowered every national ICU count from April 6, 2020 through December 31, 2023. The reductions closely track Québec's earlier ICU counts in 2020–2022, less so in 2023.",
+                    "source": "https://www.donneesquebec.ca/recherche/dataset/99517f1f-9e4d-4853-98da-47f7cafb4d77/resource/2227d1b2-8449-4a3d-9c3b-682226dfe687/download/listevariables_notesmetho_hospit_20231205.pdf (p. 2); https://web.archive.org/web/20240213221118id_/https://health-infobase.canada.ca/src/data/covidLive/covid19-epiSummary-hospVentICU.csv; https://web.archive.org/web/20240216155754id_/https://health-infobase.canada.ca/src/data/covidLive/covid19-epiSummary-hospVentICU.csv; https://archive.org/download/cc19da_f0c25e20-2a6c-4f9a-adc3-61b28ab97245/cc19da_f0c25e20-2a6c-4f9a-adc3-61b28ab97245.zip/COVID19_Qc_HistoHospit_2023-12-05_22-27.csv"
+                },
+                {
+                    "date_start": "2020-04-01",
+                    "date_end": "2020-04-30",
+                    "note": "PHAC's January 25, 2024 revision suggests a shift from Ontario's count of ICU patients currently testing positive to its broader count of COVID-related critical illness, which includes formerly positive patients. Throughout April 2020, Ontario recorded zero in the broader field even as it reported ICU patients testing positive. This apparent shift cannot explain the full revision.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2024-01-15/covid19-epiSummary-hospVentICU.csv; https://archive.org/download/cc19da_f1e1a857-fab8-4c25-a132-f474fab93622/cc19da_f1e1a857-fab8-4c25-a132-f474fab93622.zip/covid19-epiSummary-hospVentICU_2024-01-25_22-15.csv; https://archive.org/download/cc19da_4b214c24-8542-4d26-a850-b58fc4ef6a30/cc19da_4b214c24-8542-4d26-a850-b58fc4ef6a30.zip/lhin_hospital_icu_covid_data_2024-01-25_22-19.csv"
+                },
+                {
+                    "date_start": "2020-07-03",
+                    "date_end": "2020-07-03",
+                    "note": "Both Ontario ICU fields were zero on July 3, 2020. The final national count fell from 86 to 15 that day and rebounded to 81 the next day.",
+                    "source": "https://archive.org/download/cc19da_4b214c24-8542-4d26-a850-b58fc4ef6a30/cc19da_4b214c24-8542-4d26-a850-b58fc4ef6a30.zip/lhin_hospital_icu_covid_data_2024-01-25_22-19.csv; https://health-infobase.canada.ca/src/data/covidLive/archive/2024-03-25/covid19-epiSummary-hospVentICU.csv"
+                },
+                {
+                    "date_start": "2023-09-10",
+                    "date_end": "2023-10-21",
+                    "note": "Technical problems interrupted Ontario's ICU reporting from September 9 through October 20, 2023. This interruption appears to affect national counts from September 10 through October 21, 2023 in both the February 8 and final releases.",
+                    "source": "https://data.ontario.ca/dataset/covid-19-cases-in-hospital-and-icu-by-ontario-health-region/resource/e760480e-1f95-4634-a923-98161cfb02fa; https://web.archive.org/web/20240213221118id_/https://health-infobase.canada.ca/src/data/covidLive/covid19-epiSummary-hospVentICU.csv; https://health-infobase.canada.ca/src/data/covidLive/archive/2024-03-25/covid19-epiSummary-hospVentICU.csv"
+                },
+                {
+                    "date_start": "2023-08-01",
+                    "date_end": "",
+                    "note": "PHAC's February 22, 2024 revision appears to replace repeated July counts with updated Alberta ICU counts for August 1–28, 2023. Coverage later that year remains uncertain.",
+                    "source": "https://web.archive.org/web/20240222235933id_/https://health-infobase.canada.ca/src/data/covidLive/covid19-epiSummary-hospVentICU.csv; https://archive.org/download/cc19da_3ced816d-8524-4875-bd69-61fb5603b596/cc19da_3ced816d-8524-4875-bd69-61fb5603b596.zip/covid-19-alberta-statistics-summary-data_2023-10-02_22-10.csv"
+                },
+                {
+                    "date_start": "",
+                    "date_end": "",
+                    "note": "In the supplementary CSV, the February 8, 2024 release retains Québec's earlier ICU breakdown and is generally preferable for historical ICU comparisons where coverage permits. The January 18, 2024 release predates the January 25 revision and may be more informative for April 2020 and autumn 2023. Both appear to carry Québec's December 4, 2023 counts forward through year-end.",
+                    "source": "https://github.com/ccodwg/CovidTimelineCanada/blob/main/extra_data/can_occupancy/can_occupancy.csv; https://github.com/ccodwg/CovidTimelineCanada/blob/1581b46796e28cd589b28391f7a65ffa5f5eadac/data/can/icu_can.csv; https://github.com/ccodwg/CovidTimelineCanada/blob/6ad61d68c49b81427c45b7e9676276ae76a87fb6/data/can/icu_can.csv"
+                }
+            ],
+            "bc": [
+                {
+                    "date_start": "2020-03-27",
+                    "date_end": "2020-03-27",
+                    "note": "Only hospital occupancy was reported on this date, so the ICU occupancy value was carried forward from the previous day.",
+                    "source": "https://web.archive.org/web/20200328023631/https://news.gov.bc.ca/releases/2020EMBC0014-000582"
+                },
+                {
+                    "date_start": "2021-03-04",
+                    "date_end": "2021-03-04",
+                    "note": "The written provincial statement lists 64 ICU patients. We retain the 63 recorded by COVID-19 Tracker Canada and reported by iNFOnews and Victoria Buzz. The discrepancy remains unresolved. Our dashboard series begins March 13.",
+                    "source": "https://news.gov.bc.ca/releases/2021HLTH0018-000401; https://infonews.ca/news/76657/564-new-covid-19-cases-in-bc-36-in-interior-health/; https://victoriabuzz.com/2021/03/bc-reports-564-new-covid-19-cases-and-four-new-deaths-on-march-4th/"
+                },
+                {
+                    "date_start": "2021-03-13",
+                    "date_end": "2023-04-20",
+                    "note": "We date each six-entry dashboard snapshot in Vancouver time. This separates reports that shared a UTC date in April and May 2021. For 85 reports from November 8, 2021 through March 11, 2022, midnight UTC fell on the previous afternoon in B.C. We use the corrected issues for April 28 and August 18, 2022 and carry counts forward between reports.",
+                    "source": "https://archive.org/download/cc19da_91367e1d-8b79-422c-b314-9b3441ba4f42/cc19da_91367e1d-8b79-422c-b314-9b3441ba4f42.zip"
+                },
+                {
+                    "date_start": "2022-03-01",
+                    "date_end": "2022-03-25",
+                    "note": "The dashboard omitted the Out of Canada ICU count on March 1 and March 25 only. We retained zero for both missing counts.",
+                    "source": "https://archive.org/download/cc19da_91367e1d-8b79-422c-b314-9b3441ba4f42/cc19da_91367e1d-8b79-422c-b314-9b3441ba4f42.zip/COVID19_Cases_by_BC_Health_Authority_2022-03-01_22-05.json; https://archive.org/download/cc19da_91367e1d-8b79-422c-b314-9b3441ba4f42/cc19da_91367e1d-8b79-422c-b314-9b3441ba4f42.zip/COVID19_Cases_by_BC_Health_Authority_2022-03-25_22-04.json"
+                },
+                {
+                    "date_start": "2022-07-28",
+                    "date_end": "2022-07-28",
+                    "note": "By 7:04 p.m. PDT on July 28, the archived dashboard showed 401 hospital patients and 35 ICU patients despite a July 29 timestamp. We use July 28 as the report date. The census date remains unconfirmed.",
+                    "source": "https://archive.org/download/cc19da_91367e1d-8b79-422c-b314-9b3441ba4f42/cc19da_91367e1d-8b79-422c-b314-9b3441ba4f42.zip/COVID19_Cases_by_BC_Health_Authority_2022-07-28_22-04.json"
+                },
+                {
+                    "date_start": "",
+                    "date_end": "",
+                    "note": "'Data sources and definitions have changed over time during as a result of system transitions. Most recently as of April 23, 2023, the surveillance system has been updated to capture potential reinfection episodes in addition to first-time episodes. Therefore, severe outcome measures (e.g. hospitalizations, critical care admissions, and deaths) and cases should not be compared across system transitions.'",
+                    "source": "https://web.archive.org/web/20231204225226/https://bccdc.shinyapps.io/respiratory_covid_sitrep/ (Data notes)"
+                },
+                {
+                    "date_start": "",
+                    "date_end": "2022-03-31",
+                    "note": "'Any person with a COVID-19 related hospitalization and an admission to the intensive care unit.'",
+                    "source": "https://web.archive.org/web/20231204225226/https://bccdc.shinyapps.io/respiratory_covid_sitrep/ (Definitions)"
+                },
+                {
+                    "date_start": "2022-04-01",
+                    "date_end": "2023-04-22",
+                    "note": "'Any individual hospitalized (see above) and admitted to critical care (Intensive Care Unit, High Acuity Unit, or critical care surge beds) during that hospitalization.'",
+                    "source": "https://web.archive.org/web/20231204225226/https://bccdc.shinyapps.io/respiratory_covid_sitrep/ (Definitions)"
+                },
+                {
+                    "date_start": "2023-04-23",
+                    "date_end": "",
+                    "note": "'Any individual hospitalized (see above) and admitted to critical care (Intensive Care Unit, High Acuity Unit, or critical care surge beds) during that hospitalization.'",
+                    "source": "https://web.archive.org/web/20231204225226/https://bccdc.shinyapps.io/respiratory_covid_sitrep/ (Definitions)"
+                }
+            ],
+            "nl": [
+                {
+                    "date_start": "2021-02-04",
+                    "date_end": "2021-02-04",
+                    "note": "The provincial release reported no COVID-19 patients in hospital. We therefore recorded zero ICU patients in place of the one listed by COVID-19 Tracker Canada.",
+                    "source": "https://www.gov.nl.ca/releases/2021/health/0204n01/"
+                },
+                {
+                    "date_start": "2021-02-23",
+                    "date_end": "2021-02-23",
+                    "note": "The province reported two of five hospital patients in intensive care. COVID-19 Tracker Canada listed zero.",
+                    "source": "https://www.gov.nl.ca/releases/2021/health/0223n01/"
+                },
+                {
+                    "date_start": "2021-02-27",
+                    "date_end": "2021-02-28",
+                    "note": "The province reported six ICU patients on each day. COVID-19 Tracker Canada listed five.",
+                    "source": "https://www.gov.nl.ca/releases/2021/health/0227n02/; https://www.gov.nl.ca/releases/2021/health/0228n01/"
+                },
+                {
+                    "date_start": "2021-03-02",
+                    "date_end": "2021-03-04",
+                    "note": "Provincial releases reported five, three and two ICU patients on March 2, 3 and 4, respectively. COVID-19 Tracker Canada listed six, five and five.",
+                    "source": "https://www.gov.nl.ca/releases/2021/health/0302n02/; https://www.gov.nl.ca/releases/2021/health/0303n03/; https://www.gov.nl.ca/releases/2021/health/0304n02/"
+                },
+                {
+                    "date_start": "2021-03-07",
+                    "date_end": "2021-03-08",
+                    "note": "The province reported that all three hospital patients were in intensive care on both days. COVID-19 Tracker Canada listed two ICU patients.",
+                    "source": "https://www.gov.nl.ca/releases/2021/health/0307n01/; https://www.gov.nl.ca/releases/2021/health/0308n03/"
+                },
+                {
+                    "date_start": "2021-03-11",
+                    "date_end": "2021-03-15",
+                    "note": "The province reported two ICU patients each day. COVID-19 Tracker Canada listed three. The provincial dashboard series begins on March 16 with two ICU patients.",
+                    "source": "https://www.gov.nl.ca/releases/2021/health/0311n03/; https://www.gov.nl.ca/releases/2021/health/0312n04/; https://www.gov.nl.ca/releases/2021/health/0313n01/; https://www.gov.nl.ca/releases/2021/health/0314n01/; https://www.gov.nl.ca/releases/2021/health/0315n01/"
+                },
+                {
+                    "date_start": "2022-03-07",
+                    "date_end": "2022-03-08",
+                    "note": "The March 7 advisory reported five people in critical care. Regional counts on the dashboard labelled March 7 sum to nine. The timing remains uncertain. We carry six on March 7 and record nine on March 8, when the snapshot was created.",
+                    "source": "https://archive.org/download/cc19da_f0e10f54-a4db-48d8-9c4e-8571e663ca28/cc19da_f0e10f54-a4db-48d8-9c4e-8571e663ca28.zip/RHA_CurrentStats2_Public2_2022-03-08_22-11.json; https://www.gov.nl.ca/releases/2022/health/0307n04/"
+                }
+            ],
+            "ns": [
+                {
+                    "date_start": "",
+                    "date_end": "",
+                    "note": "It is not clear how COVID-19 hospital or ICU occupancy was defined throughout the pandemic, but a sample report from March 2022 notes 'there are 42 people currently hospitalized for COVID-19'.",
+                    "source": "https://web.archive.org/web/20250809003606/https://news.novascotia.ca/en/2022/03/25/covid-19-weekly-data-report-march-24"
+                },
+                {
+                    "date_start": "2022-03-17",
+                    "date_end": "2022-04-06",
+                    "note": "We carry the March 4 ICU count forward through March 16. The dashboard reported 12, 13, 11 and 9 ICU patients (H_ICU) alongside hospital totals (H_TOTAL) that match the weekly news releases. Assuming each pair shares a census date, we use March 17, March 22, March 30 and April 6, respectively. The March 24 release gave no census date, so we use the end of the reporting period (March 22).",
+                    "source": "https://archive.org/download/cc19da_5d37261a-fcb0-46aa-ab53-9f86dccb2902/cc19da_5d37261a-fcb0-46aa-ab53-9f86dccb2902.zip"
+                }
+            ]
+        },
         "ab": [
             {
                 "date_start": "",
@@ -438,44 +834,6 @@
                 "date_end": "",
                 "note": "Source dataset reported ICU occupancy both 'for' and 'with' COVID-19. We only report  ICU occupancy 'with' COVID-19.",
                 "source": "https://web.archive.org/web/20230802213642/https://www.alberta.ca/stats/covid-19-alberta-statistics.htm#severe-outcomes"
-            }
-        ],
-        "bc": [
-            {
-                "date_start": "2020-03-27",
-                "date_end": "2020-03-27",
-                "note": "Only hospital occupancy was reported on this date, so the ICU occupancy value was carried forward from the previous day.",
-                "source": "https://web.archive.org/web/20200328023631/https://news.gov.bc.ca/releases/2020EMBC0014-000582"
-            },
-            {
-                "date_start": "",
-                "date_end": "",
-                "note": "Seemingly erroneous values have been removed on the following dates: 2020-04-01, 2021-05-05, 2022-04-28, 2022-08-18.",
-                "source": ""
-            },
-            {
-                "date_start": "",
-                "date_end": "",
-                "note": "'Data sources and definitions have changed over time during as a result of system transitions. Most recently as of April 23, 2023, the surveillance system has been updated to capture potential reinfection episodes in addition to first-time episodes. Therefore, severe outcome measures (e.g. hospitalizations, critical care admissions, and deaths) and cases should not be compared across system transitions.'",
-                "source": "https://web.archive.org/web/20231204225226/https://bccdc.shinyapps.io/respiratory_covid_sitrep/ (Data notes)"
-            },
-            {
-                "date_start": "",
-                "date_end": "2022-03-31",
-                "note": "'Any person with a COVID-19 related hospitalization and an admission to the intensive care unit.'",
-                "source": "https://web.archive.org/web/20231204225226/https://bccdc.shinyapps.io/respiratory_covid_sitrep/ (Definitions)"
-            },
-            {
-                "date_start": "2022-04-01",
-                "date_end": "2023-04-22",
-                "note": "'Any individual hospitalized (see above) and admitted to critical care (Intensive Care Unit, High Acuity Unit, or critical care surge beds) during that hospitalization.'",
-                "source": "https://web.archive.org/web/20231204225226/https://bccdc.shinyapps.io/respiratory_covid_sitrep/ (Definitions)"
-            },
-            {
-                "date_start": "2023-04-23",
-                "date_end": "",
-                "note": "'Any individual hospitalized (see above) and admitted to critical care (Intensive Care Unit, High Acuity Unit, or critical care surge beds) during that hospitalization.'",
-                "source": "https://web.archive.org/web/20231204225226/https://bccdc.shinyapps.io/respiratory_covid_sitrep/ (Definitions)"
             }
         ],
         "mb": [
@@ -510,14 +868,6 @@
                 "date_end": "",
                 "note": "ICU occupancy included only 'with' COVID-19.",
                 "source": "https://web.archive.org/web/20220405174334/https://www2.gnb.ca/content/dam/gnb/Departments/eco-bce/Promo/covid-19/report-rapport/March27toApril2-2022.pdf (footnote 3 on page 1)"
-            }
-        ],
-        "ns": [
-            {
-                "date_start": "",
-                "date_end": "",
-                "note": "It is not clear how COVID-19 hospital or ICU occupancy was defined throughout the pandemic, but a sample report from March 2022 notes 'there are 42 people currently hospitalized for COVID-19'.",
-                "source": "https://web.archive.org/web/20250809003606/https://news.novascotia.ca/en/2022/03/25/covid-19-weekly-data-report-march-24"
             }
         ],
         "nu": [
@@ -656,6 +1006,18 @@
                     "date_end": "",
                     "note": "The hospital admissions time series begins on 2022-04-02 but includes cumulative values to the beginning of the pandemic; the first daily value is censored because the change for that date is unknown.",
                     "source": "https://web.archive.org/web/20220405174334/https://www2.gnb.ca/content/dam/gnb/Departments/eco-bce/Promo/covid-19/report-rapport/March27toApril2-2022.pdf"
+                },
+                {
+                    "date_start": "2023-01-22",
+                    "date_end": "2023-08-26",
+                    "note": "We switched from reporting-period totals to daily counts from Figure 4 of the final COVIDWATCH report. Hospital admissions include ICU admissions and count only patients admitted for COVID-19. Counts use the later of the admission and report dates. ICU status does not establish the date of transfer to ICU.",
+                    "source": "https://www.gnb.ca/content/dam/GNB3/t/ls/hea/covid/covid-report-2023-weeks-30-34.pdf (Figure 4, p. 5 and definitions, p. 11)"
+                },
+                {
+                    "date_start": "2023-08-27",
+                    "date_end": "2023-12-30",
+                    "note": "Respiratory Watch includes patients with laboratory confirmation of COVID-19 within 14 days before admission, on admission or during the hospital stay. It uses the later of the admission and test result dates. Incidental infections can now qualify, limiting comparisons with earlier counts. We assign revised weekly counts from Figure 5 of the final 2023–24 report to the Saturday ending each week. Hospital admissions include ICU admissions.",
+                    "source": "https://www.gnb.ca/content/dam/GNB3/t/ls/hea/respiratory-report-2023-24-week-31-34.pdf (Figure 5, p. 7 and Appendix A, p. 14)"
                 }
             ],
             "nl": [
@@ -668,28 +1030,40 @@
             ],
             "ns": [
                 {
-                    "date_start": "",
+                    "date_start": "2021-12-08",
+                    "date_end": "2023-04-30",
+                    "note": "Hospital admissions include ICU admissions. The series begins on 2021-12-08 and uses daily counts from the Nova Scotia dashboard through 2023-04-30.",
+                    "source": "https://web.archive.org/web/20230503094034id_/https://novascotia.maps.arcgis.com/sharing/rest/content/items/0773a5675a714eada8ca5c817fadff99/data?f=json"
+                },
+                {
+                    "date_start": "2022-07-01",
+                    "date_end": "2023-02-06",
+                    "note": "Our comparison of archived dashboard updates shows that on 2023-02-16, hospital admission counts and their classification as ICU or non-ICU were substantially revised for dates beginning 2022-07-01. Earlier observations were no longer included in the updated dashboard and were retained from the previous version. Use caution when comparing admissions across 2022-07-01, particularly ICU admissions.",
+                    "source": "https://archive.org/download/cc19da_ae74c46f-dec7-43d6-a42b-86c7242f0868/cc19da_ae74c46f-dec7-43d6-a42b-86c7242f0868.zip/COVID_HOSP_ADM_V6_PROD_2023-02-09_22-19.json; https://archive.org/download/cc19da_ae74c46f-dec7-43d6-a42b-86c7242f0868/cc19da_ae74c46f-dec7-43d6-a42b-86c7242f0868.zip/COVID_HOSP_ADM_V6_PROD_2023-02-16_22-19.json"
+                },
+                {
+                    "date_start": "2023-04-01",
                     "date_end": "",
-                    "note": "Hospital admissions begin being counted on 2021-12-08.",
-                    "source": ""
+                    "note": "Nova Scotia reported a change to its COVID-19 hospitalization definition in May 2023. The epidemiologic summary published on 2023-05-09, covering April, increased the pre-admission window for a qualifying positive PCR test from 14 to 21 days. The exact effective date and extent of retrospective application are unclear. Use caution when comparing hospital admissions across this period.",
+                    "source": "https://novascotia.ca/coronavirus-covid-19-protect-yourself-and-others/docs/COVID-19-epidemiologic-summary_2023-04-11.pdf (p. 10); https://novascotia.ca/coronavirus-covid-19-protect-yourself-and-others/docs/COVID-19-epidemiologic-summary_2023-05-09.pdf (p. 10); https://novascotia.ca/dhw/cdpc/respiratory-watch/respiratory-watch-2023-42-43.pdf (p. 10)"
                 },
                 {
-                    "date_start": "2023-09-30",
-                    "date_end": "2023-09-30",
-                    "note": "Values for 2023-09-30 may be slightly overcounted due to a small overlap between this report (2023-08-27 to 2023-09-30) and the previous report (2023-08-01 to 2023-08-31).",
-                    "source": "https://web.archive.org/web/20231014151241/https://novascotia.ca/dhw/cdpc/respiratory-watch/respiratory-watch-2023-35-39.pdf"
+                    "date_start": "2023-05-31",
+                    "date_end": "2023-08-31",
+                    "note": "We assign calendar-month admissions from Nova Scotia's epidemiologic summaries to the last day of each month. For May to July 2023, we use the following report's previous-month count to capture revisions. For August, we use the current-month count. Separately, admissions from July 2022 through August 2023 sum to 1,889, one below the September summary’s 1,890.",
+                    "source": "https://novascotia.ca/coronavirus/docs/COVID-19-epidemiologic-summary_2023-07-11.pdf (Table 1); https://novascotia.ca/coronavirus/docs/COVID-19-epidemiologic-summary_2023-08-10.pdf (Table 1); https://novascotia.ca/coronavirus/docs/COVID-19-epidemiologic-summary_2023-09-13.pdf (Table 1)"
                 },
                 {
-                    "date_start": "",
-                    "date_end": "2023-09-30",
-                    "note": "Hospital and ICU admissions are undercounted in the source dataset for the following reason: 'In this table, only the most severe outcome for a case is included; numbers of hospitalizations and ICU admissions could therefore decline over time, if a person counted in one of those columns moves to a more severe outcome.' Note that we calculated hospital admissions as the sum of non-ICU and ICU hospital admissions, so a patient moving from the non-ICU to the ICU category would not affect the accuracy of this value, only deaths would.",
-                    "source": "https://web.archive.org/web/20231024180156/https://novascotia.ca/dhw/cdpc/respiratory-watch/respiratory-watch-2023-40-41.pdf (Table 7)"
+                    "date_start": "2023-09-01",
+                    "date_end": "",
+                    "note": "Five days of August 27–September 2 overlap the August total. The first weekly report counted 12 admissions and the annual report counted 11. Neither isolates September 1–2. We carry the August balance through those days, likely leaving a small undercount in subsequent totals.",
+                    "source": "https://novascotia.ca/coronavirus/docs/COVID-19-epidemiologic-summary_2023-09-13.pdf (Table 1); https://novascotia.ca/dhw/populationhealth/documents/influenza-surveillance-report-2023-2024.pdf (Figure 3, p. 8); https://web.archive.org/web/20231014151241id_/https://novascotia.ca/dhw/cdpc/respiratory-watch/respiratory-watch-2023-35-39.pdf"
                 },
                 {
-                    "date_start": "2023-11-25",
-                    "date_end": "2023-11-25",
-                    "note": "Cumulative hospital admissions declined in this week's update, giving a negative weekly value for hospital admissions on this date. See footnote 2 in the 'Highlights' section on page 1: 'COVID-19 outcome data are currently undergoing a quality review. People who were wrongly identified as hospitalized were removed.'",
-                    "source": "https://web.archive.org/web/20231201204420/https://novascotia.ca/dhw/cdpc/respiratory-watch/respiratory-watch-2023-47.pdf"
+                    "date_start": "2023-09-09",
+                    "date_end": "2023-12-30",
+                    "note": "From 2023-09-09, weekly counts are assigned to the Saturday ending each reporting week. We extracted the counts from the vector graphics in Figure 3 (p. 8) of the 2023/24 annual Nova Scotia Respiratory Watch report and verified the full-season sums against the published totals.",
+                    "source": "https://novascotia.ca/dhw/populationhealth/documents/influenza-surveillance-report-2023-2024.pdf (Figure 3, p. 8)"
                 }
             ],
             "nt": [
@@ -726,6 +1100,14 @@
                     "date_end": "",
                     "note": "Definition from Public Health Ontario: 'Hospital admissions include all cases admitted to hospital (or that had their hospital stay extended) because of COVID-19. It includes cases that have been discharged from hospital as well as cases that are currently in hospital. Includes Intensive Care Unit (ICU) cases but not emergency room visits. Hospital admissions were identified by a reported hospital admission date or reported 'Yes' for hospitalization/ICU.'",
                     "source": "https://web.archive.org/web/20231011210717/https://www.publichealthontario.ca/-/media/Data-Files/respiratory-virus-tool-technical-notes.pdf (SEVERITY INDICATORS (HOSPITAL ADMISSIONS AND DEATHS)"
+                }
+            ],
+            "pe": [
+                {
+                    "date_start": "2022-12-31",
+                    "date_end": "2023-01-07",
+                    "note": "The final 2022 total of 355 replaces the provisional 359. With five earlier admissions the balance reaches 360 on December 31 and 363 on January 7.",
+                    "source": "https://www.princeedwardisland.ca/sites/default/files/publications/annual_covid_summary_2022_final.pdf; https://www.princeedwardisland.ca/sites/default/files/b373/pei_respiratory_illness_annual_summary_2024-25_season.pdf"
                 }
             ],
             "qc": [
@@ -825,6 +1207,18 @@
                     "date_end": "",
                     "note": "The ICU admissions time series begins on 2022-04-02 but includes cumulative values to the beginning of the pandemic; the first daily value is censored because the change for that date is unknown.",
                     "source": "https://web.archive.org/web/20220405174334/https://www2.gnb.ca/content/dam/gnb/Departments/eco-bce/Promo/covid-19/report-rapport/March27toApril2-2022.pdf"
+                },
+                {
+                    "date_start": "2023-01-22",
+                    "date_end": "2023-08-26",
+                    "note": "We switched from reporting-period totals to daily counts from Figure 4 of the final COVIDWATCH report. Hospital admissions for COVID-19 include patients who occupied an ICU bed. We count this subset as ICU admissions. Counts use the later of the hospital admission and report dates, which may differ from the date of transfer to ICU.",
+                    "source": "https://www.gnb.ca/content/dam/GNB3/t/ls/hea/covid/covid-report-2023-weeks-30-34.pdf (Figure 4, p. 5 and definitions, p. 11)"
+                },
+                {
+                    "date_start": "2023-08-27",
+                    "date_end": "2023-12-30",
+                    "note": "Respiratory Watch counts ICU admissions with laboratory confirmation of COVID-19 within 14 days before admission, on admission or during the hospital stay. It uses the later of the admission and test result dates. Incidental infections can now qualify, limiting comparisons with earlier counts. Changes in seasonal cumulative totals may include earlier revisions. We record each change at the end of the reporting period, which can span multiple weeks. The increase of 10 on December 30, 2023, covers three weeks.",
+                    "source": "https://www.gnb.ca/content/dam/GNB3/t/ls/hea/Respiratory-Report-2023-24_Week-49.pdf (Table 1, p. 3); https://www.gnb.ca/content/dam/GNB3/t/ls/hea/Respiratory-Report-2023-24_Week-50-52.pdf (Table 1, p. 3 and Appendix A, p. 14)"
                 }
             ],
             "nl": [
@@ -833,6 +1227,38 @@
                     "date_end": "",
                     "note": "Hospital and ICU admissions begin being counted on 2022-12-18 (first reported on 2022-12-31). Previously, hospital and ICU occupancy were the values being reported. Reporting was biweekly from 2022-12-18 to 2023-07-01, followed by a report covering three weeks (2023-07-02 to 2023-07-22), then another report covering five weeks (2023-07-23 to 2023-08-26), and concluding with a weekly time series until the end of the dataset.",
                     "source": "https://web.archive.org/web/20230104170537/https://www.cbc.ca/news/canada/newfoundland-labrador/nl-covid-19-update-jan-4-23-1.6703303; https://web.archive.org/web/20230118194404/https://www.cbc.ca/news/canada/newfoundland-labrador/covid-19-jan1-14-update-1.6717996; https://web.archive.org/web/20230705202250/https://www.cbc.ca/news/canada/newfoundland-labrador/nl-covid-19-update-1.6897724; https://web.archive.org/web/20250225043918/https://www.gov.nl.ca/releases/2023/health/1117n02/"
+                }
+            ],
+            "ns": [
+                {
+                    "date_start": "2021-12-08",
+                    "date_end": "2023-05-22",
+                    "note": "The series begins on 2021-12-08. The Nova Scotia dashboard classifies a subset of hospital admissions as ICU admissions and reports them by hospital admission date. This may differ from the date of ICU entry. The available documentation does not specify how subsequent transfers to ICU were handled.",
+                    "source": "https://web.archive.org/web/20230503094034id_/https://novascotia.maps.arcgis.com/sharing/rest/content/items/0773a5675a714eada8ca5c817fadff99/data?f=json"
+                },
+                {
+                    "date_start": "2022-07-01",
+                    "date_end": "2023-02-06",
+                    "note": "Our comparison of archived dashboard updates shows that on 2023-02-16, hospital admission counts and their classification as ICU or non-ICU were substantially revised for dates beginning 2022-07-01. Earlier observations were no longer included in the updated dashboard and were retained from the previous version. Use caution when comparing admissions across 2022-07-01, particularly ICU admissions.",
+                    "source": "https://archive.org/download/cc19da_ae74c46f-dec7-43d6-a42b-86c7242f0868/cc19da_ae74c46f-dec7-43d6-a42b-86c7242f0868.zip/COVID_HOSP_ADM_V6_PROD_2023-02-09_22-19.json; https://archive.org/download/cc19da_ae74c46f-dec7-43d6-a42b-86c7242f0868/cc19da_ae74c46f-dec7-43d6-a42b-86c7242f0868.zip/COVID_HOSP_ADM_V6_PROD_2023-02-16_22-19.json"
+                },
+                {
+                    "date_start": "2023-04-01",
+                    "date_end": "2023-05-22",
+                    "note": "The epidemiologic summary published on 2023-05-09, covering April, increased the window for a qualifying positive PCR test before ICU admission from 14 to 21 days. It is unclear whether or when this change was applied to the dashboard data used for this series. Comparisons involving the final weeks of the series should be made with caution.",
+                    "source": "https://novascotia.ca/coronavirus-covid-19-protect-yourself-and-others/docs/COVID-19-epidemiologic-summary_2023-04-11.pdf (p. 10); https://novascotia.ca/coronavirus-covid-19-protect-yourself-and-others/docs/COVID-19-epidemiologic-summary_2023-05-09.pdf (p. 10)"
+                },
+                {
+                    "date_start": "2023-05-16",
+                    "date_end": "2023-05-22",
+                    "note": "The final seven days appear only in the last dashboard update on 2023-05-25. Reporting delays may have left some ICU admissions unrecorded for these dates.",
+                    "source": "https://archive.org/download/cc19da_ae74c46f-dec7-43d6-a42b-86c7242f0868/cc19da_ae74c46f-dec7-43d6-a42b-86c7242f0868.zip/COVID_HOSP_ADM_V6_PROD_2023-05-25_22-20.json; https://news.novascotia.ca/en/2023/05/23/update-nova-scotias-covid-19-response"
+                },
+                {
+                    "date_start": "2023-05-22",
+                    "date_end": "",
+                    "note": "The continuous series ends at 415 on May 22, 2023. May 23 through August 26 is missing. The 65 ICU admissions from August 27 through December 30 are separate in extra_data/hospital_icu_extra/hospital_icu_extra.csv.",
+                    "source": "https://novascotia.ca/dhw/populationhealth/documents/influenza-surveillance-report-2023-2024.pdf (Figure 3, p. 8)"
                 }
             ],
             "nt": [
@@ -857,6 +1283,14 @@
                     "source": "https://web.archive.org/web/20220101111037/https://gov.nu.ca/health/news/covid-19-department-health-services-update"
                 }
             ],
+            "pe": [
+                {
+                    "date_start": "2022-12-31",
+                    "date_end": "2023-01-07",
+                    "note": "The final 2022 total of 29 replaces the provisional 30. With one earlier admission the balance is 30 on both December 31 and January 7. The decrease of one on December 31 is a retrospective revision. The event dates are unknown.",
+                    "source": "https://www.princeedwardisland.ca/sites/default/files/publications/annual_covid_summary_2022_final.pdf; https://www.princeedwardisland.ca/sites/default/files/b373/pei_respiratory_illness_annual_summary_2024-25_season.pdf"
+                }
+            ],
             "qc": [
                 {
                     "date_start": "",
@@ -873,10 +1307,46 @@
             ],
             "sk": [
                 {
-                    "date_start": "",
-                    "date_end": "",
-                    "note": "ICU admissions begin being counted on 2022-06-19.",
-                    "source": "https://web.archive.org/web/20220810005453/https://pubsaskdev.blob.core.windows.net/pubsask-prod/136327/Integrated%2BEpi%2BSit%2BMonthly%2BReport%2BJuly%2B21%2B2022.pdf"
+                    "date_start": "2020-03-29",
+                    "date_end": "2023-12-30",
+                    "note": "Saskatchewan reports COVID-positive ICU admissions. Infection may be incidental to the reason for admission. Later Community Respiratory Illness Surveillance Program (CRISP) reports specify a positive laboratory test within 21 days before admission, during the hospital stay or within seven days of discharge. Historical eligibility criteria and the treatment of repeat ICU admissions are incompletely documented.",
+                    "source": "https://pubsaskdev.blob.core.windows.net/pubsask-prod/143700/CRISP%252BApril%252B26%252B2024.pdf#page=5 (Table 4, p. 5 and technical note 7, p. 10)"
+                },
+                {
+                    "date_start": "2020-03-29",
+                    "date_end": "2023-12-30",
+                    "note": "The 2022-11-24 CRISP report expanded the co-infection category to include combinations involving COVID-19. The effective date and impact on reported COVID-19 ICU admissions are uncertain.",
+                    "source": "https://pubsaskdev.blob.core.windows.net/pubsask-prod/137986/CRISP%252BREPORT%252B2022%252B11%252B10.pdf#page=8 (technical note 9, p. 8); https://pubsaskdev.blob.core.windows.net/pubsask-prod/138096/Nov%252B24%252BCRISP%252BREPORT.pdf#page=9 (technical note 9, p. 9)"
+                },
+                {
+                    "date_start": "2020-03-29",
+                    "date_end": "2023-12-30",
+                    "note": "We assign each period's admissions to its end date and carry the cumulative total forward. Zeros between period ends do not rule out admissions on those days. Counts by age are available separately through 2022-09-10.",
+                    "source": "https://github.com/ccodwg/CovidTimelineCanada/blob/main/extra_data/sk_icu_admissions/sk_icu_admissions.csv"
+                },
+                {
+                    "date_start": "2020-03-29",
+                    "date_end": "2021-09-11",
+                    "note": "We extracted exact counts for 19 four-week periods through 2021-09-11 from the 2022-07-21 monthly report's vector graphic. The first observation on 2020-04-25 covers six admissions in the four weeks beginning 2020-03-29. Patients were already in ICU on 2020-03-28. We added no opening balance for earlier admissions.",
+                    "source": "https://archive.org/download/cc19da_105cb0f6-2565-48fa-beee-7d36cbdc7ef1/cc19da_105cb0f6-2565-48fa-beee-7d36cbdc7ef1.zip/covid-monthly-epi-report_2022-07-21_22-21.pdf#page=4 (Figure 4b, p. 4); https://www.saskatchewan.ca/government/news-and-media/2020/march/28/covid-19-update-march-28"
+                },
+                {
+                    "date_start": "2021-09-12",
+                    "date_end": "2022-09-10",
+                    "note": "Weekly counts begin with the week ending 2021-09-18. We recovered integer counts from CRISP raster charts by measuring bar heights and independently counting pixels by colour. The age counts agreed across methods and the totals matched the chart captions. All four October and November 2022 reports agree by age for the first 40 weeks through 2022-06-18.",
+                    "source": "https://pubsaskdev.blob.core.windows.net/pubsask-prod/137344/CRISP%252BREPORT%252B2022%252B10%252B13.pdf#page=6 (Figure 5, p. 6); https://pubsaskdev.blob.core.windows.net/pubsask-prod/137597/CRISP%252BREPORT%252B2022%252B10%252B27.pdf#page=6 (Figure 5, p. 6)"
+                },
+                {
+                    "date_start": "2022-06-19",
+                    "date_end": "2022-09-10",
+                    "note": "The 2022-11-10 and 2022-11-24 CRISP reports agree by age for all 12 weeks and revise the monthly reports' total from 90 to 104. We retained the full weeks ending 2022-09-03 and 2022-09-10 (11 and 17 admissions). Later charts may cover only part of the first week.",
+                    "source": "https://pubsaskdev.blob.core.windows.net/pubsask-prod/137986/CRISP%252BREPORT%252B2022%252B11%252B10.pdf#page=6 (Figure 5, p. 6); https://pubsaskdev.blob.core.windows.net/pubsask-prod/138096/Nov%252B24%252BCRISP%252BREPORT.pdf#page=7 (Figure 5, p. 7)"
+                },
+                {
+                    "date_start": "2022-09-11",
+                    "date_end": "2023-12-30",
+                    "note": "We extracted identical revised counts for all 68 weeks (500 admissions) from the vector graphics in the 2024-03-15 and 2024-04-26 CRISP reports. Both reports postdate the Canadian COVID-19 Data Archive's CRISP collection. Subsequent revisions are excluded.",
+                    "source": "https://pubsaskdev.blob.core.windows.net/pubsask-prod/143318/CRISP%252BMarch%252B15%252B2024.pdf#page=8 (Figure 3, p. 8); https://pubsaskdev.blob.core.windows.net/pubsask-prod/143700/CRISP%252BApril%252B26%252B2024.pdf#page=7 (Figure 3, p. 7)"
                 }
             ]
         }
@@ -1002,29 +1472,37 @@
     "vaccine_coverage_dose_1": {
         "name": "vaccine_coverage_dose_1",
         "name_long": "Vaccine coverage (dose 1)",
-        "value": "The cumulative percent coverage of first doses of COVID-19 vaccines in the population reported up to a given day.",
-        "value_daily": "The change in the percent coverage of first doses of COVID-19 vaccines reported compared to the previous day.",
+        "value": "PHAC’s all-ages coverage estimate for at least one dose, as a percentage.",
+        "value_daily": "Change from the previous day in percentage points. Blank for the first estimate.",
         "geo": {
             "can": "can",
             "pt": "pt",
             "hr": "na"
         },
-        "general_notes": "Data reported on Saturdays.",
+        "general_notes": "PHAC's dose categories may differ from the number of injections received. Each series starts on the week-ending date of PHAC's first all-ages estimate for that dose and jurisdiction, including a reported zero. We carry estimates forward between reports. We use PHAC's national estimates, which depend on the jurisdictions reporting.",
         "data_notes": {
             "can": [
                 {
                     "date_start": "",
-                    "date_end": "",
-                    "note": "Vaccine coverage calculations are based on eligibility (see PHAC technical notes). The calculation of Canada-level coverage depends on the number of provinces/territories reporting that value at each time point. For example, if only five provinces have begun reporting third dose coverage by a particular day, the Canada-level third dose coverage will be a function of only those five provinces for that week. All Canada-level vaccine coverage calculations exclude QC beginning 2022-08-14 due to data incompatibilities (last report from QC was 2022-07-17).",
-                    "source": "https://health-infobase.canada.ca/covid-19/vaccination-coverage/archive/2023-09-11/technical-notes.html"
+                    "date_end": "2023-09-10",
+                    "note": "Québec remains included after the change in methodology. The Canadian series ends on 2023-09-10 because PHAC excluded Alberta from the 2023-12-03 estimate.",
+                    "source": "https://archive.org/download/cc19da_d0bfcd85-9552-47a5-a699-aa6fe4815e00/cc19da_d0bfcd85-9552-47a5-a699-aa6fe4815e00.zip/vaccination-coverage-map_2023-12-08_22-16.csv; https://health-infobase.canada.ca/covid-19/vaccination-coverage/archive/2023-12-18/index.html"
                 }
             ],
             "qc": [
                 {
-                    "date_start": "",
+                    "date_start": "2022-08-14",
                     "date_end": "",
-                    "note": "Vaccine coverage data from QC are only available up to 2022-07-17 due to data incompatibilities.",
-                    "source": "https://health-infobase.canada.ca/covid-19/vaccination-coverage/archive/2023-09-11/technical-notes.html"
+                    "note": "PHAC's revisions published later in 2022 apply to Québec from the week ending 2022-08-14. Québec began counting only vaccination records linked to the RAMQ user registry with a Québec residential address. Previously, unmatched records could count and the vaccination site could stand in for an unknown residence. The drop in coverage cannot be interpreted as a decline in uptake.",
+                    "source": "https://www.inspq.qc.ca/sites/default/files/2024-08/Rapport_evaluation_CV_COVID_QC_difrestreinte.pdf; https://archive.org/download/cc19da_d0bfcd85-9552-47a5-a699-aa6fe4815e00/cc19da_d0bfcd85-9552-47a5-a699-aa6fe4815e00.zip/vaccination-coverage-map_2023-12-08_22-16.csv; https://archive.org/download/cc19da_d0bfcd85-9552-47a5-a699-aa6fe4815e00/cc19da_d0bfcd85-9552-47a5-a699-aa6fe4815e00.zip/vaccination-coverage-map_2022-11-14_22-08.csv"
+                }
+            ],
+            "ab": [
+                {
+                    "date_start": "2023-09-10",
+                    "date_end": "",
+                    "note": "Alberta's series ends on 2023-09-10. PHAC reported coverage for all other provinces and territories on 2023-12-03.",
+                    "source": "https://health-infobase.canada.ca/covid-19/vaccination-coverage/archive/2023-12-18/index.html; https://archive.org/download/cc19da_d0bfcd85-9552-47a5-a699-aa6fe4815e00/cc19da_d0bfcd85-9552-47a5-a699-aa6fe4815e00.zip/vaccination-coverage-map_2023-12-08_22-16.csv"
                 }
             ]
         }
@@ -1032,29 +1510,29 @@
     "vaccine_coverage_dose_2": {
         "name": "vaccine_coverage_dose_2",
         "name_long": "Vaccine coverage (dose 2)",
-        "value": "The cumulative percent coverage of second doses of COVID-19 vaccines in the population reported up to a given day.",
-        "value_daily": "The change in the percent coverage of second doses of COVID-19 vaccines reported compared to the previous day.",
+        "value": "PHAC’s all-ages coverage estimate for a completed primary series, as a percentage.",
+        "value_daily": "Change from the previous day in percentage points. Blank for the first estimate.",
         "geo": {
             "can": "can",
             "pt": "pt",
             "hr": "na"
         },
-        "general_notes": "Data reported on Saturdays.",
+        "general_notes": "PHAC's dose categories may differ from the number of injections received. Each series starts on the week-ending date of PHAC's first all-ages estimate for that dose and jurisdiction, including a reported zero. We carry estimates forward between reports. We use PHAC's national estimates, which depend on the jurisdictions reporting.",
         "data_notes": {
             "can": [
                 {
                     "date_start": "",
-                    "date_end": "",
-                    "note": "Vaccine coverage calculations are based on eligibility (see PHAC technical notes). The calculation of Canada-level coverage depends on the number of provinces/territories reporting that value at each time point. For example, if only five provinces have begun reporting third dose coverage by a particular day, the Canada-level third dose coverage will be a function of only those five provinces for that week. All Canada-level vaccine coverage calculations exclude QC beginning 2022-08-14 due to data incompatibilities (last report from QC was 2022-07-17).",
-                    "source": "https://health-infobase.canada.ca/covid-19/vaccination-coverage/archive/2023-09-11/technical-notes.html"
+                    "date_end": "2023-09-10",
+                    "note": "PHAC stopped including Québec in the national estimate on 2022-08-14.",
+                    "source": "https://archive.org/download/cc19da_d0bfcd85-9552-47a5-a699-aa6fe4815e00/cc19da_d0bfcd85-9552-47a5-a699-aa6fe4815e00.zip/vaccination-coverage-map_2023-12-08_22-16.csv"
                 }
             ],
             "qc": [
                 {
-                    "date_start": "",
+                    "date_start": "2022-07-17",
                     "date_end": "",
-                    "note": "Vaccine coverage data from QC are only available up to 2022-07-17 due to data incompatibilities.",
-                    "source": "https://health-infobase.canada.ca/covid-19/vaccination-coverage/archive/2023-09-11/technical-notes.html"
+                    "note": "Québec's definition of baseline vaccination (vaccination de base) depends on age and laboratory-confirmed infection history. The revised primary series category excludes adults, so the last comparable all-ages estimate is for 2022-07-17.",
+                    "source": "https://health-infobase.canada.ca/covid-19/archive/2023-05-08/technical-notes-content.html; https://archive.org/download/cc19da_d0bfcd85-9552-47a5-a699-aa6fe4815e00/cc19da_d0bfcd85-9552-47a5-a699-aa6fe4815e00.zip/vaccination-coverage-map_2023-12-08_22-16.csv"
                 }
             ]
         }
@@ -1062,29 +1540,29 @@
     "vaccine_coverage_dose_3": {
         "name": "vaccine_coverage_dose_3",
         "name_long": "Vaccine coverage (dose 3)",
-        "value": "The cumulative percent coverage of third doses of COVID-19 vaccines in the population reported up to a given day.",
-        "value_daily": "The change in the percent coverage of third doses of COVID-19 vaccines reported compared to the previous day.",
+        "value": "PHAC’s all-ages coverage estimate for at least one additional dose, as a percentage.",
+        "value_daily": "Change from the previous day in percentage points. Blank for the first estimate.",
         "geo": {
             "can": "can",
             "pt": "pt",
             "hr": "na"
         },
-        "general_notes": "Data reported on Saturdays.",
+        "general_notes": "PHAC's dose categories may differ from the number of injections received. Each series starts on the week-ending date of PHAC's first all-ages estimate for that dose and jurisdiction, including a reported zero. We carry estimates forward between reports. We use PHAC's national estimates, which depend on the jurisdictions reporting.",
         "data_notes": {
             "can": [
                 {
                     "date_start": "",
-                    "date_end": "",
-                    "note": "Vaccine coverage calculations are based on eligibility (see PHAC technical notes). The calculation of Canada-level coverage depends on the number of provinces/territories reporting that value at each time point. For example, if only five provinces have begun reporting third dose coverage by a particular day, the Canada-level third dose coverage will be a function of only those five provinces for that week. All Canada-level vaccine coverage calculations exclude QC beginning 2022-08-14 due to data incompatibilities (last report from QC was 2022-07-17).",
-                    "source": "https://health-infobase.canada.ca/covid-19/vaccination-coverage/archive/2023-09-11/technical-notes.html"
+                    "date_end": "2023-09-10",
+                    "note": "PHAC includes Québec under the revised definition beginning 2022-08-14.",
+                    "source": "https://archive.org/download/cc19da_d0bfcd85-9552-47a5-a699-aa6fe4815e00/cc19da_d0bfcd85-9552-47a5-a699-aa6fe4815e00.zip/vaccination-coverage-map_2023-12-08_22-16.csv"
                 }
             ],
             "qc": [
                 {
-                    "date_start": "",
+                    "date_start": "2022-08-14",
                     "date_end": "",
-                    "note": "Vaccine coverage data from QC are only available up to 2022-07-17 due to data incompatibilities.",
-                    "source": "https://health-infobase.canada.ca/covid-19/vaccination-coverage/archive/2023-09-11/technical-notes.html"
+                    "note": "Under Québec's revised definition, adults qualified on completing baseline vaccination, generally after three doses or two doses and a laboratory-confirmed infection. Those under 18 needed baseline vaccination and a booster after 2022-08-14. Estimates before and after the change are not directly comparable.",
+                    "source": "https://health-infobase.canada.ca/covid-19/archive/2023-05-08/technical-notes-content.html; https://sante-infobase.canada.ca/covid-19/vaccins-administres/archive/2022-11-18/notes-techniques.html; https://archive.org/download/cc19da_d0bfcd85-9552-47a5-a699-aa6fe4815e00/cc19da_d0bfcd85-9552-47a5-a699-aa6fe4815e00.zip/vaccination-coverage-map_2023-12-08_22-16.csv"
                 }
             ]
         }
@@ -1092,29 +1570,29 @@
     "vaccine_coverage_dose_4": {
         "name": "vaccine_coverage_dose_4",
         "name_long": "Vaccine coverage (dose 4)",
-        "value": "The cumulative percent coverage of fourth doses of COVID-19 vaccines in the population reported up to a given day.",
-        "value_daily": "The change in the percent coverage of fourth doses of COVID-19 vaccines reported compared to the previous day.",
+        "value": "PHAC’s all-ages coverage estimate for a second additional dose, as a percentage.",
+        "value_daily": "Change from the previous day in percentage points. Blank for the first estimate.",
         "geo": {
             "can": "can",
             "pt": "pt",
             "hr": "na"
         },
-        "general_notes": "Data reported on Saturdays.",
+        "general_notes": "PHAC's dose categories may differ from the number of injections received. Each series starts on the week-ending date of PHAC's first all-ages estimate for that dose and jurisdiction, including a reported zero. We carry estimates forward between reports, except during the gap in Québec. We use PHAC's national estimates, which depend on the jurisdictions reporting.",
         "data_notes": {
             "can": [
                 {
                     "date_start": "",
-                    "date_end": "",
-                    "note": "Vaccine coverage calculations are based on eligibility (see PHAC technical notes). The calculation of Canada-level coverage depends on the number of provinces/territories reporting that value at each time point. For example, if only five provinces have begun reporting third dose coverage by a particular day, the Canada-level third dose coverage will be a function of only those five provinces for that week. All Canada-level vaccine coverage calculations exclude QC beginning 2022-08-14 due to data incompatibilities (last report from QC was 2022-07-17).",
-                    "source": "https://health-infobase.canada.ca/covid-19/vaccination-coverage/archive/2023-09-11/technical-notes.html"
+                    "date_end": "2023-09-10",
+                    "note": "PHAC excluded Québec from the national estimate for 2022-08-14 and included it again on 2022-09-11.",
+                    "source": "https://archive.org/download/cc19da_d0bfcd85-9552-47a5-a699-aa6fe4815e00/cc19da_d0bfcd85-9552-47a5-a699-aa6fe4815e00.zip/vaccination-coverage-map_2023-12-08_22-16.csv"
                 }
             ],
             "qc": [
                 {
-                    "date_start": "",
+                    "date_start": "2022-08-14",
                     "date_end": "",
-                    "note": "Vaccine coverage data from QC are only available up to 2022-07-17 due to data incompatibilities.",
-                    "source": "https://health-infobase.canada.ca/covid-19/vaccination-coverage/archive/2023-09-11/technical-notes.html"
+                    "note": "Québec reset the qualifying period. Adults needed baseline vaccination and a booster after 2022-08-14. We carry the 2022-07-17 estimate through 2022-08-13. Both coverage and daily change are missing from 2022-08-14 through 2022-09-10. Coverage resumes on 2022-09-11 without a daily change.",
+                    "source": "https://sante-infobase.canada.ca/covid-19/vaccins-administres/archive/2022-11-18/notes-techniques.html; https://archive.org/download/cc19da_d0bfcd85-9552-47a5-a699-aa6fe4815e00/cc19da_d0bfcd85-9552-47a5-a699-aa6fe4815e00.zip/vaccination-coverage-map_2023-12-08_22-16.csv"
                 }
             ]
         }
@@ -1129,22 +1607,60 @@
             "pt": "pt",
             "hr": "na"
         },
-        "general_notes": "Data reported on Saturdays.",
+        "general_notes": "We sum the available dose categories for each province and territory, except for AB's final estimate. We sample weekly on Saturdays through 2022-01-22 and Sundays from 2022-01-30. This eight-day interval skips 2022-01-29. We retain PHAC's reference dates even when local cutoffs differ, as on some holiday weekends in ON. PHAC moved from weekly reporting to intervals of 2, 4, 8 and 12 weeks. Its final update covers 2023-09-10 to 2023-12-03. Daily changes can span several weeks or include revisions. Vaccinations may continue while counts stay unchanged.",
         "data_notes": {
             "can": [
                 {
-                    "date_start": "2022-04-02",
+                    "date_start": "",
+                    "date_end": "2023-12-03",
+                    "note": "We sum provincial and territorial counts, using MSSS data in place of PHAC data for QC. Between PHAC reports, changes can reflect QC alone. The total through 2023-12-03 includes PHAC's incomplete estimate for AB. The Canadian breakdown by dose ends on 2023-09-10.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2023-12-18/vaccination-notes.csv"
+                },
+                {
+                    "date_start": "2022-03-28",
                     "date_end": "2022-05-22",
-                    "note": "A reporting gap in the MB vaccine administration dataset due excluded erroneous data may result in undercounted/anomalous values for the Canada-level dataset between 2022-04-02 and 2022-05-22.",
-                    "source": "https://health-infobase.canada.ca/covid-19/vaccine-administration/"
+                    "note": "A gap in MB reporting may understate Canadian counts from 2022-03-28 through 2022-05-21. The change on 2022-05-22 includes revisions to MB data.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2023-12-18/vaccination-coverage-dataAvailability.csv"
+                }
+            ],
+            "ab": [
+                {
+                    "date_start": "2023-09-10",
+                    "date_end": "2023-12-03",
+                    "note": "After 2023-09-10, we carry forward AB's total until 2023-12-03. PHAC estimated the new total by adding reported XBB.1.5 doses to the September count. This excludes other formulations administered after 2023-09-10. The XBB.1.5 dose numbers appear inconsistent with lifetime dose order, so only the total continues.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2023-12-18/vaccination-notes.csv"
                 }
             ],
             "mb": [
                 {
-                    "date_start": "2022-04-02",
+                    "date_start": "",
                     "date_end": "2022-05-22",
-                    "note": "There is a gap in MB updates between 2022-04-02 and 2022-05-22. This is because the PHAC time series was inaccurate and thus excluded prior to 2022-05-22, but the MB time series dataset used in its place ended on 2022-03-31, leaving a gap. A significant revision of MB's vaccination data was also completed on 2022-05-22, so there may be anomalous values on this date since no retroactive corrections were available.",
-                    "source": "https://health-infobase.canada.ca/covid-19/vaccine-administration/"
+                    "note": "After a one-day forward shift, MB's historical series ends on 2022-03-31. We carry the last Sunday counts (2022-03-27) forward through 2022-05-21. PHAC reported misclassification by dose number through 2022-05-08. We use its revised counts from 2022-05-22. The change on that date may be anomalous because earlier counts could not be corrected.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2023-12-18/vaccination-coverage-dataAvailability.csv"
+                }
+            ],
+            "on": [
+                {
+                    "date_start": "2021-01-16",
+                    "date_end": "2021-01-16",
+                    "note": "Early observations use retrospectively revised Ontario data by age. On 2021-01-16 we switch to PHAC, which reports 200,097 doses to date compared with Ontario's 233,494. Differences in reporting dates and historical revisions affect the change on that date.",
+                    "source": "https://archive.org/download/cc19da_a7f839da-8c36-4569-bd99-1a07adc0700a/cc19da_a7f839da-8c36-4569-bd99-1a07adc0700a.zip/vaccines_by_age_2023-10-12_22-19.csv; https://archive.org/download/cc19da_194a0002-5ad1-4016-8788-e7a216216a92/cc19da_194a0002-5ad1-4016-8788-e7a216216a92.zip/vaccination-administration-bydosenumber_grouped_2023-12-08_22-15.csv; https://data.ontario.ca/en/dataset/covid-19-vaccine-data-in-ontario/resource/8a89caa9-511c-4568-af89-7f2174b4378c"
+                }
+            ],
+            "pe": [
+                {
+                    "date_start": "2020-12-19",
+                    "date_end": "2020-12-26",
+                    "note": "The 2020-12-19 count comes from the original CCODWG dataset. We use PHAC administration data from 2020-12-26.",
+                    "source": "https://github.com/ccodwg/CovidTimelineCanada/blob/ddc0ed4506b74f99c0480786c7a90dd39ea25e65/raw_data/ccodwg/can_vaccine_administration_dose_1_pt_ts.csv; https://archive.org/download/cc19da_194a0002-5ad1-4016-8788-e7a216216a92/cc19da_194a0002-5ad1-4016-8788-e7a216216a92.zip/vaccination-administration-bydosenumber_grouped_2023-12-08_22-15.csv"
+                }
+            ],
+            "qc": [
+                {
+                    "date_start": "",
+                    "date_end": "2023-12-31",
+                    "note": "MSSS counts doses administered in QC (RSS99) by vaccination date, subject to retrospective revisions. We sample these provincial data weekly through 2023-12-31.",
+                    "source": "https://www.donneesquebec.ca/recherche/dataset/9cb41c6c-a925-4185-94c7-ce03734f8dff/resource/2c4e7e38-4738-4174-8e35-268152ca909e/download/listevariables_notesmetho_vaccination_20220622.pdf"
                 }
             ]
         }
@@ -1159,22 +1675,60 @@
             "pt": "pt",
             "hr": "na"
         },
-        "general_notes": "Data reported on Saturdays.",
+        "general_notes": "Dose numbers follow a person's vaccination history across COVID-19 vaccine formulations. We sample weekly on Saturdays through 2022-01-22 and Sundays from 2022-01-30. This eight-day interval skips 2022-01-29. PHAC moved from weekly reporting to intervals of 2, 4, 8 and 12 weeks. Its final update covers 2023-09-10 to 2023-12-03. Daily changes can span several weeks or include revisions. Vaccinations may continue while counts stay unchanged.",
         "data_notes": {
             "can": [
                 {
-                    "date_start": "2022-04-02",
+                    "date_start": "",
+                    "date_end": "2023-09-10",
+                    "note": "We sum provincial and territorial counts, using MSSS data in place of PHAC data for QC. Between PHAC reports, changes can reflect QC alone. The series ends on 2023-09-10, the last date with a comparable breakdown by dose for AB.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2023-12-18/vaccination-notes.csv"
+                },
+                {
+                    "date_start": "2022-03-28",
                     "date_end": "2022-05-22",
-                    "note": "A reporting gap in the MB vaccine administration dataset due excluded erroneous data may result in undercounted/anomalous values for the Canada-level dataset between 2022-04-02 and 2022-05-22.",
-                    "source": "https://health-infobase.canada.ca/covid-19/vaccine-administration/"
+                    "note": "A gap in MB reporting may understate Canadian counts from 2022-03-28 through 2022-05-21. The change on 2022-05-22 includes revisions to MB data.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2023-12-18/vaccination-coverage-dataAvailability.csv"
+                }
+            ],
+            "ab": [
+                {
+                    "date_start": "2023-09-10",
+                    "date_end": "2023-09-10",
+                    "note": "AB's breakdown by dose ends on 2023-09-10. The next report lists 651,299 of 652,182 new XBB.1.5 doses as first doses. This appears inconsistent with lifetime dose order. Only the estimated total extends to 2023-12-03.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2023-12-18/vaccination-notes.csv; https://archive.org/download/cc19da_194a0002-5ad1-4016-8788-e7a216216a92/cc19da_194a0002-5ad1-4016-8788-e7a216216a92.zip/vaccination-administration-bydosenumber_grouped_2023-12-08_22-15.csv"
                 }
             ],
             "mb": [
                 {
-                    "date_start": "2022-04-02",
+                    "date_start": "",
                     "date_end": "2022-05-22",
-                    "note": "There is a gap in MB updates between 2022-04-02 and 2022-05-22. This is because the PHAC time series was inaccurate and thus excluded prior to 2022-05-22, but the MB time series dataset used in its place ended on 2022-03-31 (reported as 2022-04-02 in this dataset), leaving a gap. A significant revision of MB's vaccination data was also completed on 2022-05-22, so there may be anomalous values on this date since no retroactive corrections were available.",
-                    "source": "https://health-infobase.canada.ca/covid-19/vaccine-administration/"
+                    "note": "After a one-day forward shift, MB's historical series ends on 2022-03-31. We carry the last Sunday counts (2022-03-27) forward through 2022-05-21. PHAC reported misclassification by dose number through 2022-05-08. We use its revised counts from 2022-05-22. The change on that date may be anomalous because earlier counts could not be corrected.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2023-12-18/vaccination-coverage-dataAvailability.csv"
+                }
+            ],
+            "on": [
+                {
+                    "date_start": "2021-01-16",
+                    "date_end": "2021-01-16",
+                    "note": "Early observations use retrospectively revised Ontario data by age. On 2021-01-16 we switch to PHAC, which reports 189,240 first doses to date compared with Ontario's 222,624. Differences in reporting dates and historical revisions affect the change on that date.",
+                    "source": "https://archive.org/download/cc19da_a7f839da-8c36-4569-bd99-1a07adc0700a/cc19da_a7f839da-8c36-4569-bd99-1a07adc0700a.zip/vaccines_by_age_2023-10-12_22-19.csv; https://archive.org/download/cc19da_194a0002-5ad1-4016-8788-e7a216216a92/cc19da_194a0002-5ad1-4016-8788-e7a216216a92.zip/vaccination-administration-bydosenumber_grouped_2023-12-08_22-15.csv; https://data.ontario.ca/en/dataset/covid-19-vaccine-data-in-ontario/resource/8a89caa9-511c-4568-af89-7f2174b4378c"
+                }
+            ],
+            "pe": [
+                {
+                    "date_start": "2020-12-19",
+                    "date_end": "2020-12-26",
+                    "note": "The 2020-12-19 count comes from the original CCODWG dataset. We use PHAC administration data from 2020-12-26.",
+                    "source": "https://github.com/ccodwg/CovidTimelineCanada/blob/ddc0ed4506b74f99c0480786c7a90dd39ea25e65/raw_data/ccodwg/can_vaccine_administration_dose_1_pt_ts.csv; https://archive.org/download/cc19da_194a0002-5ad1-4016-8788-e7a216216a92/cc19da_194a0002-5ad1-4016-8788-e7a216216a92.zip/vaccination-administration-bydosenumber_grouped_2023-12-08_22-15.csv"
+                }
+            ],
+            "qc": [
+                {
+                    "date_start": "",
+                    "date_end": "2023-12-31",
+                    "note": "MSSS counts doses administered in QC (RSS99) by vaccination date, subject to retrospective revisions. We sample these provincial data weekly through 2023-12-31.",
+                    "source": "https://www.donneesquebec.ca/recherche/dataset/9cb41c6c-a925-4185-94c7-ce03734f8dff/resource/2c4e7e38-4738-4174-8e35-268152ca909e/download/listevariables_notesmetho_vaccination_20220622.pdf"
                 }
             ]
         }
@@ -1189,22 +1743,52 @@
             "pt": "pt",
             "hr": "na"
         },
-        "general_notes": "Data reported on Saturdays.",
+        "general_notes": "Dose numbers follow a person's vaccination history across COVID-19 vaccine formulations. We sample weekly on Saturdays through 2022-01-22 and Sundays from 2022-01-30. This eight-day interval skips 2022-01-29. PHAC moved from weekly reporting to intervals of 2, 4, 8 and 12 weeks. Its final update covers 2023-09-10 to 2023-12-03. Daily changes can span several weeks or include revisions. Vaccinations may continue while counts stay unchanged.",
         "data_notes": {
             "can": [
                 {
-                    "date_start": "2022-04-02",
+                    "date_start": "",
+                    "date_end": "2023-09-10",
+                    "note": "We sum provincial and territorial counts, using MSSS data in place of PHAC data for QC. Between PHAC reports, changes can reflect QC alone. The series ends on 2023-09-10, the last date with a comparable breakdown by dose for AB.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2023-12-18/vaccination-notes.csv"
+                },
+                {
+                    "date_start": "2022-03-28",
                     "date_end": "2022-05-22",
-                    "note": "A reporting gap in the MB vaccine administration dataset due excluded erroneous data may result in undercounted/anomalous values for the Canada-level dataset between 2022-04-02 and 2022-05-22.",
-                    "source": "https://health-infobase.canada.ca/covid-19/vaccine-administration/"
+                    "note": "A gap in MB reporting may understate Canadian counts from 2022-03-28 through 2022-05-21. The change on 2022-05-22 includes revisions to MB data.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2023-12-18/vaccination-coverage-dataAvailability.csv"
+                }
+            ],
+            "ab": [
+                {
+                    "date_start": "2023-09-10",
+                    "date_end": "2023-09-10",
+                    "note": "AB's breakdown by dose ends on 2023-09-10. The next report lists 651,299 of 652,182 new XBB.1.5 doses as first doses. This appears inconsistent with lifetime dose order. Only the estimated total extends to 2023-12-03.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2023-12-18/vaccination-notes.csv; https://archive.org/download/cc19da_194a0002-5ad1-4016-8788-e7a216216a92/cc19da_194a0002-5ad1-4016-8788-e7a216216a92.zip/vaccination-administration-bydosenumber_grouped_2023-12-08_22-15.csv"
                 }
             ],
             "mb": [
                 {
-                    "date_start": "2022-04-02",
+                    "date_start": "",
                     "date_end": "2022-05-22",
-                    "note": "There is a gap in MB updates between 2022-04-02 and 2022-05-22. This is because the PHAC time series was inaccurate and thus excluded prior to 2022-05-22, but the MB time series dataset used in its place ended on 2022-03-31 (reported as 2022-04-02 in this dataset), leaving a gap. A significant revision of MB's vaccination data was also completed on 2022-05-22, so there may be anomalous values on this date since no retroactive corrections were available.",
-                    "source": "https://health-infobase.canada.ca/covid-19/vaccine-administration/"
+                    "note": "After a one-day forward shift, MB's historical series ends on 2022-03-31. We carry the last Sunday counts (2022-03-27) forward through 2022-05-21. PHAC reported misclassification by dose number through 2022-05-08. We use its revised counts from 2022-05-22. The change on that date may be anomalous because earlier counts could not be corrected.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2023-12-18/vaccination-coverage-dataAvailability.csv"
+                }
+            ],
+            "on": [
+                {
+                    "date_start": "2021-01-16",
+                    "date_end": "2021-01-16",
+                    "note": "Early observations use retrospectively revised Ontario data by age. On 2021-01-16 we switch to PHAC, which reports 10,857 second doses to date compared with Ontario's 10,870. Differences in reporting dates and historical revisions affect the change on that date.",
+                    "source": "https://archive.org/download/cc19da_a7f839da-8c36-4569-bd99-1a07adc0700a/cc19da_a7f839da-8c36-4569-bd99-1a07adc0700a.zip/vaccines_by_age_2023-10-12_22-19.csv; https://archive.org/download/cc19da_194a0002-5ad1-4016-8788-e7a216216a92/cc19da_194a0002-5ad1-4016-8788-e7a216216a92.zip/vaccination-administration-bydosenumber_grouped_2023-12-08_22-15.csv; https://data.ontario.ca/en/dataset/covid-19-vaccine-data-in-ontario/resource/8a89caa9-511c-4568-af89-7f2174b4378c"
+                }
+            ],
+            "qc": [
+                {
+                    "date_start": "",
+                    "date_end": "2023-12-31",
+                    "note": "MSSS counts doses administered in QC (RSS99) by vaccination date, subject to retrospective revisions. We sample these provincial data weekly through 2023-12-31.",
+                    "source": "https://www.donneesquebec.ca/recherche/dataset/9cb41c6c-a925-4185-94c7-ce03734f8dff/resource/2c4e7e38-4738-4174-8e35-268152ca909e/download/listevariables_notesmetho_vaccination_20220622.pdf"
                 }
             ]
         }
@@ -1219,22 +1803,52 @@
             "pt": "pt",
             "hr": "na"
         },
-        "general_notes": "Data reported on Saturdays.",
+        "general_notes": "Dose numbers follow a person's vaccination history across COVID-19 vaccine formulations. We sample weekly on Saturdays through 2022-01-22 and Sundays from 2022-01-30. This eight-day interval skips 2022-01-29. PHAC moved from weekly reporting to intervals of 2, 4, 8 and 12 weeks. Its final update covers 2023-09-10 to 2023-12-03. Daily changes can span several weeks or include revisions. Vaccinations may continue while counts stay unchanged.",
         "data_notes": {
             "can": [
                 {
-                    "date_start": "2022-04-02",
+                    "date_start": "",
+                    "date_end": "2023-09-10",
+                    "note": "We sum provincial and territorial counts, using MSSS data in place of PHAC data for QC. Between PHAC reports, changes can reflect QC alone. The series ends on 2023-09-10, the last date with a comparable breakdown by dose for AB.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2023-12-18/vaccination-notes.csv"
+                },
+                {
+                    "date_start": "2022-03-28",
                     "date_end": "2022-05-22",
-                    "note": "A reporting gap in the MB vaccine administration dataset due excluded erroneous data may result in undercounted/anomalous values for the Canada-level dataset between 2022-04-02 and 2022-05-22.",
-                    "source": "https://health-infobase.canada.ca/covid-19/vaccine-administration/"
+                    "note": "A gap in MB reporting may understate Canadian counts from 2022-03-28 through 2022-05-21. The change on 2022-05-22 includes revisions to MB data.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2023-12-18/vaccination-coverage-dataAvailability.csv"
+                }
+            ],
+            "ab": [
+                {
+                    "date_start": "2023-09-10",
+                    "date_end": "2023-09-10",
+                    "note": "AB's breakdown by dose ends on 2023-09-10. The next report lists 651,299 of 652,182 new XBB.1.5 doses as first doses. This appears inconsistent with lifetime dose order. Only the estimated total extends to 2023-12-03.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2023-12-18/vaccination-notes.csv; https://archive.org/download/cc19da_194a0002-5ad1-4016-8788-e7a216216a92/cc19da_194a0002-5ad1-4016-8788-e7a216216a92.zip/vaccination-administration-bydosenumber_grouped_2023-12-08_22-15.csv"
                 }
             ],
             "mb": [
                 {
-                    "date_start": "2022-04-02",
+                    "date_start": "",
                     "date_end": "2022-05-22",
-                    "note": "There is a gap in MB updates between 2022-04-02 and 2022-05-22. This is because the PHAC time series was inaccurate and thus excluded prior to 2022-05-22, but the MB time series dataset used in its place ended on 2022-03-31 (reported as 2022-04-02 in this dataset), leaving a gap. A significant revision of MB's vaccination data was also completed on 2022-05-22, so there may be anomalous values on this date since no retroactive corrections were available.",
-                    "source": "https://health-infobase.canada.ca/covid-19/vaccine-administration/"
+                    "note": "After a one-day forward shift, MB's historical series ends on 2022-03-31. We carry the last Sunday counts (2022-03-27) forward through 2022-05-21. PHAC reported misclassification by dose number through 2022-05-08. We use its revised counts from 2022-05-22. The change on that date may be anomalous because earlier counts could not be corrected.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2023-12-18/vaccination-coverage-dataAvailability.csv"
+                }
+            ],
+            "nt": [
+                {
+                    "date_start": "2023-12-03",
+                    "date_end": "2023-12-03",
+                    "note": "The cumulative third-dose count fell by 99, from 20,614 to 20,515. The net change includes downward revisions to previously reported product counts.",
+                    "source": "https://archive.org/download/cc19da_194a0002-5ad1-4016-8788-e7a216216a92/cc19da_194a0002-5ad1-4016-8788-e7a216216a92.zip/vaccination-administration-bydosenumber_grouped_2023-12-08_22-15.csv"
+                }
+            ],
+            "qc": [
+                {
+                    "date_start": "",
+                    "date_end": "2023-12-31",
+                    "note": "MSSS counts doses administered in QC (RSS99) by vaccination date, subject to retrospective revisions. We sample these provincial data weekly through 2023-12-31.",
+                    "source": "https://www.donneesquebec.ca/recherche/dataset/9cb41c6c-a925-4185-94c7-ce03734f8dff/resource/2c4e7e38-4738-4174-8e35-268152ca909e/download/listevariables_notesmetho_vaccination_20220622.pdf"
                 }
             ]
         }
@@ -1249,22 +1863,44 @@
             "pt": "pt",
             "hr": "na"
         },
-        "general_notes": "Data reported on Saturdays.",
+        "general_notes": "Dose numbers follow a person's vaccination history across COVID-19 vaccine formulations. We sample weekly on Saturdays through 2022-01-22 and Sundays from 2022-01-30. This eight-day interval skips 2022-01-29. PHAC moved from weekly reporting to intervals of 2, 4, 8 and 12 weeks. Its final update covers 2023-09-10 to 2023-12-03. Daily changes can span several weeks or include revisions. Vaccinations may continue while counts stay unchanged.",
         "data_notes": {
             "can": [
                 {
-                    "date_start": "2022-04-02",
+                    "date_start": "",
+                    "date_end": "2023-09-10",
+                    "note": "We sum provincial and territorial counts, using MSSS data in place of PHAC data for QC. Between PHAC reports, changes can reflect QC alone. The series ends on 2023-09-10, the last date with a comparable breakdown by dose for AB.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2023-12-18/vaccination-notes.csv"
+                },
+                {
+                    "date_start": "",
                     "date_end": "2022-05-22",
-                    "note": "A reporting gap in the MB vaccine administration dataset due excluded erroneous data may result in undercounted/anomalous values for the Canada-level dataset between 2022-04-02 and 2022-05-22.",
-                    "source": "https://health-infobase.canada.ca/covid-19/vaccine-administration/"
+                    "note": "Canadian counts exclude MB before 2022-05-22. The change on that date includes MB's first cumulative count and may include earlier vaccinations.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2023-12-18/vaccination-coverage-dataAvailability.csv"
+                }
+            ],
+            "ab": [
+                {
+                    "date_start": "2023-09-10",
+                    "date_end": "2023-09-10",
+                    "note": "AB's breakdown by dose ends on 2023-09-10. The next report lists 651,299 of 652,182 new XBB.1.5 doses as first doses. This appears inconsistent with lifetime dose order. Only the estimated total extends to 2023-12-03.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2023-12-18/vaccination-notes.csv; https://archive.org/download/cc19da_194a0002-5ad1-4016-8788-e7a216216a92/cc19da_194a0002-5ad1-4016-8788-e7a216216a92.zip/vaccination-administration-bydosenumber_grouped_2023-12-08_22-15.csv"
                 }
             ],
             "mb": [
                 {
                     "date_start": "",
                     "date_end": "2022-05-22",
-                    "note": "Due to an issue in the PHAC time series for MB that was fixed on 2022-05-22, this value has been excluded prior to 2022-05-22.",
-                    "source": "https://health-infobase.canada.ca/covid-19/vaccine-administration/"
+                    "note": "MB's historical dataset covers only the first three doses. PHAC reported misclassification by dose number through 2022-05-08. We use PHAC's revised counts from 2022-05-22, with no retrospective correction for earlier dates.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2023-12-18/vaccination-coverage-dataAvailability.csv"
+                }
+            ],
+            "qc": [
+                {
+                    "date_start": "",
+                    "date_end": "2023-12-31",
+                    "note": "MSSS counts doses administered in QC (RSS99) by vaccination date, subject to retrospective revisions. We sample these provincial data weekly through 2023-12-31.",
+                    "source": "https://www.donneesquebec.ca/recherche/dataset/9cb41c6c-a925-4185-94c7-ce03734f8dff/resource/2c4e7e38-4738-4174-8e35-268152ca909e/download/listevariables_notesmetho_vaccination_20220622.pdf"
                 }
             ]
         }
@@ -1279,22 +1915,44 @@
             "pt": "pt",
             "hr": "na"
         },
-        "general_notes": "Data reported on Saturdays.",
+        "general_notes": "Dose numbers follow a person's vaccination history across COVID-19 vaccine formulations. Each fifth or subsequent dose counts separately, so one person can contribute more than once. We sample weekly on Saturdays through 2022-01-22 and Sundays from 2022-01-30. This eight-day interval skips 2022-01-29. PHAC moved from weekly reporting to intervals of 2, 4, 8 and 12 weeks. Its final update covers 2023-09-10 to 2023-12-03. Daily changes can span several weeks or include revisions. Vaccinations may continue while counts stay unchanged.",
         "data_notes": {
             "can": [
                 {
-                    "date_start": "2022-04-02",
+                    "date_start": "",
+                    "date_end": "2023-09-10",
+                    "note": "We sum provincial and territorial counts, using MSSS data in place of PHAC data for QC. Between PHAC reports, changes can reflect QC alone. The series ends on 2023-09-10, the last date with a comparable breakdown by dose for AB.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2023-12-18/vaccination-notes.csv"
+                },
+                {
+                    "date_start": "",
                     "date_end": "2022-05-22",
-                    "note": "A reporting gap in the MB vaccine administration dataset due excluded erroneous data may result in undercounted/anomalous values for the Canada-level dataset between 2022-04-02 and 2022-05-22.",
-                    "source": "https://health-infobase.canada.ca/covid-19/vaccine-administration/"
+                    "note": "Canadian counts exclude MB before 2022-05-22. The change on that date includes MB's first cumulative count and may include earlier vaccinations.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2023-12-18/vaccination-coverage-dataAvailability.csv"
+                }
+            ],
+            "ab": [
+                {
+                    "date_start": "2023-09-10",
+                    "date_end": "2023-09-10",
+                    "note": "AB's breakdown by dose ends on 2023-09-10. The next report lists 651,299 of 652,182 new XBB.1.5 doses as first doses. This appears inconsistent with lifetime dose order. Only the estimated total extends to 2023-12-03.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2023-12-18/vaccination-notes.csv; https://archive.org/download/cc19da_194a0002-5ad1-4016-8788-e7a216216a92/cc19da_194a0002-5ad1-4016-8788-e7a216216a92.zip/vaccination-administration-bydosenumber_grouped_2023-12-08_22-15.csv"
                 }
             ],
             "mb": [
                 {
                     "date_start": "",
                     "date_end": "2022-05-22",
-                    "note": "Due to an issue in the PHAC time series for MB that was fixed on 2022-05-22, this value has been excluded prior to 2022-05-22.",
-                    "source": "https://health-infobase.canada.ca/covid-19/vaccine-administration/"
+                    "note": "MB's historical dataset covers only the first three doses. PHAC reported misclassification by dose number through 2022-05-08. We use PHAC's revised counts from 2022-05-22, with no retrospective correction for earlier dates.",
+                    "source": "https://health-infobase.canada.ca/src/data/covidLive/archive/2023-12-18/vaccination-coverage-dataAvailability.csv"
+                }
+            ],
+            "qc": [
+                {
+                    "date_start": "",
+                    "date_end": "2023-12-31",
+                    "note": "MSSS counts doses administered in QC (RSS99) by vaccination date, subject to retrospective revisions. We sample these provincial data weekly through 2023-12-31.",
+                    "source": "https://www.donneesquebec.ca/recherche/dataset/9cb41c6c-a925-4185-94c7-ce03734f8dff/resource/2c4e7e38-4738-4174-8e35-268152ca909e/download/listevariables_notesmetho_vaccination_20220622.pdf"
                 }
             ]
         }
@@ -1311,12 +1969,42 @@
         },
         "general_notes": "The number of doses distributed may become desynchronized from the number of doses administered for a number of reasons, including extra doses (https://web.archive.org/web/20210129091454/https://www.cbc.ca/news/health/pfizer-biontech-vaccine-extra-dose-1.5892298), partial doses (https://web.archive.org/web/20220316141828/https://immunizebc.ca/ask-us/questions/why-covid-19-mrna-moderna-spikevax%E2%84%A2-booster-given-full-dose-some-people-and-half), and vaccine wastage (https://web.archive.org/web/20220428003641/https://vancouversun.com/news/covid-19-b-c-destroyed-hundreds-of-thousands-of-vaccine-doses).",
         "data_notes": {
-            "can": {
-                "date_start": "",
-                "date_end": "",
-                "note": "The Canadian total distribution is slightly higher than the sum of province-level distribution due to the inclusion of the federal allocation. The federal allocation was added to the dataset on 2021-01-02 (after the transition from the original CCODWG dataset to the PHAC dataset).",
-                "source": "https://web.archive.org/web/20210103152907/https://www.canada.ca/en/public-health/services/diseases/2019-novel-coronavirus-infection/prevention-risks/covid-19-vaccine-treatment/vaccine-rollout.html"
-            }
+            "can": [
+                {
+                    "date_start": "",
+                    "date_end": "",
+                    "note": "The Canadian total distribution is slightly higher than the sum of province-level distribution due to the inclusion of the federal allocation. The federal allocation was added to the dataset on 2021-01-02 (after the transition from the original CCODWG dataset to the PHAC dataset).",
+                    "source": "https://web.archive.org/web/20210103152907/https://www.canada.ca/en/public-health/services/diseases/2019-novel-coronavirus-infection/prevention-risks/covid-19-vaccine-treatment/vaccine-rollout.html"
+                },
+                {
+                    "date_start": "2021-12-02",
+                    "date_end": "2021-12-08",
+                    "note": "PHAC reported 71,962,190 doses distributed in Canada. The dataset maintainers corrected this total to 71,956,190 doses, matching both the sum of Canada's manufacturer counts and the sum of provincial and territorial totals plus the federal allocation.",
+                    "source": "https://archive.org/download/cc19da_9b813cb3-fc1b-4e01-8b7c-a4514e242f35/cc19da_9b813cb3-fc1b-4e01-8b7c-a4514e242f35.zip/vaccination-distribution_2023-07-14_22-16.csv"
+                }
+            ],
+            "bc": [
+                {
+                    "date_start": "2021-11-04",
+                    "date_end": "2021-11-11",
+                    "note": "PHAC reported 7,619,309 doses distributed in BC, duplicating Alberta's total. The dataset maintainers corrected BC's total to 8,672,140 doses. This is both the sum of BC's manufacturer counts and the Canadian total minus all other provincial and territorial totals and the federal allocation.",
+                    "source": "https://archive.org/download/cc19da_9b813cb3-fc1b-4e01-8b7c-a4514e242f35/cc19da_9b813cb3-fc1b-4e01-8b7c-a4514e242f35.zip/vaccination-distribution_2023-07-14_22-16.csv"
+                }
+            ],
+            "ns": [
+                {
+                    "date_start": "2021-03-12",
+                    "date_end": "2021-03-17",
+                    "note": "PHAC reported 98,330 doses distributed in NS. The dataset maintainers corrected this total to 98,380 doses, matching both the sum of NS's manufacturer counts and the Canadian total minus all other provincial and territorial totals and the federal allocation.",
+                    "source": "https://archive.org/download/cc19da_9b813cb3-fc1b-4e01-8b7c-a4514e242f35/cc19da_9b813cb3-fc1b-4e01-8b7c-a4514e242f35.zip/vaccination-distribution_2023-07-14_22-16.csv"
+                },
+                {
+                    "date_start": "2021-06-29",
+                    "date_end": "2021-07-01",
+                    "note": "PHAC reported 1,081,350 doses distributed in NS. The dataset maintainers corrected this total to 1,081,070 doses, matching both the sum of NS's manufacturer counts and the Canadian total minus all other provincial and territorial totals and the federal allocation.",
+                    "source": "https://archive.org/download/cc19da_9b813cb3-fc1b-4e01-8b7c-a4514e242f35/cc19da_9b813cb3-fc1b-4e01-8b7c-a4514e242f35.zip/vaccination-distribution_2023-07-14_22-16.csv"
+                }
+            ]
         }
     }
 }

@@ -1,10 +1,12 @@
 "date","source","date_start","date_end","region","sub_region_1","cases","cumulative_deaths","deaths","deaths_current_reporting_period","deaths_previous_reporting_period","active_hospitalizations","new_hospitalizations","active_icu"
 "2022-03-10","https://novascotia.ca/news/release/?id=20220310001","2022-03-05","2022-03-08","NS",,1382,,5,,,50,,
 "2022-03-18","https://novascotia.ca/news/release/?id=20220318004","2022-03-09","2022-03-15","NS",,2888,232,15,,,,,
-"2022-03-18","https://novascotia.ca/news/release/?id=20220318004","2022-03-17","2022-03-17","NS",,,,,,,38,,
-"2022-03-24","https://novascotia.ca/news/release/?id=20220324008","2022-03-16","2022-03-22","NS",,3453,245,13,,,42,,
-"2022-03-31","https://novascotia.ca/news/release/?id=20220331008","2022-03-23","2022-03-29","NS",,4188,255,10,,,51,,
-"2022-04-07","https://novascotia.ca/news/release/?id=20220407006","2022-03-30","2022-04-05","NS",,6991,263,8,,,57,,
+"2022-03-18","https://novascotia.ca/news/release/?id=20220318004","2022-03-17","2022-03-17","NS",,,,,,,38,,12
+"2022-03-24","https://novascotia.ca/news/release/?id=20220324008","2022-03-16","2022-03-22","NS",,3453,245,13,,,42,,13
+"2022-03-31","https://novascotia.ca/news/release/?id=20220331008","2022-03-23","2022-03-29","NS",,4188,255,10,,,,,
+"2022-03-31","https://novascotia.ca/news/release/?id=20220331008","2022-03-30","2022-03-30","NS",,,,,,,51,,11
+"2022-04-07","https://novascotia.ca/news/release/?id=20220407006","2022-03-30","2022-04-05","NS",,6991,263,8,,,,,
+"2022-04-07","https://novascotia.ca/news/release/?id=20220407006","2022-04-06","2022-04-06","NS",,,,,,,57,,9
 "2022-04-14","https://novascotia.ca/news/release/?id=20220414005","2022-04-06","2022-04-11","NS",,6912,277,14,,,,72,
 "2022-04-14","https://experience.arcgis.com/experience/204d6ed723244dfbb763ca3f913c5cad","2022-04-12","2022-04-12","NS",,,,,,,59,,10
 "2022-04-21","https://novascotia.ca/news/release/?id=20220421005","2022-04-12","2022-04-18","NS",,7508,290,13,,,,84,

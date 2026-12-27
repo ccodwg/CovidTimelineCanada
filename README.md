@@ -28,8 +28,8 @@ The following datasets are available:
 
 - Cases (`cases`) (health region or province/territory)
 - Deaths (`deaths`) (health region or province/territory)
-- Hospital occupancy (`hospitalizations`)
-- ICU occupancy (`icu`)
+- Hospital occupancy (`hosp_occupancy`)
+- ICU occupancy (`icu_occupancy`)
 - Hospital admissions (`hosp_admissions`)
 - ICU admissions (`icu_admissions`)
 - Tests completed (`tests_completed`)
@@ -49,8 +49,8 @@ For a summary plot of each dataset, see our [dashboard](https://ccodwg.github.io
 - `province`: The two-letter code for the province or territory (e.g., ON, AB)
 - `sub_region_1`: The unique identifier of the health region (e.g., 3595, 594) (this column is absent for PT-level data)
 - `date`: The date in YYYY-MM-DD format
-- `value`: The cumulative value (e.g., cumulative number of cases, number of active hospitalizations)
-- `value_daily`: The daily value (e.g., daily number of cases, change in the number of active hospitalizations)
+- `value`: The cumulative value or current level (e.g., cumulative number of cases, hospital occupancy)
+- `value_daily`: The daily value (e.g., daily number of cases, change in hospital occupancy)
 
 ## Extra datasets
 
@@ -80,7 +80,7 @@ To contribute to this project, please [open an issue on GitHub](https://github.c
 
 ## Technical report and detailed description of data sources
 
-See [Technical report](docs/technical_report/technical_report.md) and [Detailed description of data sources](docs/data_sources/data_sources.md).
+See the [Technical report](docs/technical_report/technical_report.md), [Detailed description of data sources](docs/data_sources/data_sources.md) and [source inventory schema](docs/data_sources/SCHEMA.md).
 
 ## Methodology
 
@@ -95,9 +95,17 @@ The `CovidTimelineCanada` dataset was constructed with a different philosophy, f
 - Daily differences (e.g., new cases that can be added to a cumulative time series)
   - Some reports will only give the new cases in the current reporting period.
 
-Due to the focus on time series data, historical data are regularly rewritten as the source datasets are updated. Imprecise data types such as 7-day averages and unlabelled bar/line charts are not used as sources for this dataset, with one exception (HR-level case data from the MB report are approximated from a bar chart). "Impossible" values (e.g., negative cases or vaccine doses administered) are sometimes reported due to irreconcilable issues with the source datasets.
+Due to the focus on time series data, historical data are regularly rewritten as the source datasets are updated. We generally exclude 7-day averages and approximate readings from unlabelled charts. For the weeks ending July 8 through December 30, 2023, we estimated [Manitoba's regional case counts](docs/values/values.json) from bar charts in the province's weekly surveillance reports. We also use exact integer counts recovered from PDF vector graphics when we can validate them against published totals, as for [Nova Scotia hospital admissions](extra_data/hospital_icu_extra/README.md#ns), [New Brunswick deaths](extra_data/nb_deaths/README.md) and [New Brunswick cases and admissions](docs/values/values.json). For [Saskatchewan ICU admissions](docs/values/values.json), we accepted exact integer counts from raster charts only when independent measurements and multiple reports agreed by week and age, and the counts summed to the published totals. "Impossible" values (e.g., negative cases or vaccine doses administered) are sometimes reported due to irreconcilable issues with the source datasets.
 
-The "date" value in this dataset generally corresponds to some version of "report date" (exceptions exist), although not exactly the same as the old dataset. Dates are generally unchanged from those in the source dataset. For example, if the source dataset for a particular region is updated on Wednesday up to the end of the previous epidemiological week (i.e., the previous Saturday), the time series will end on the previous Saturday. The only exception is "real-time" time series source datasets that end on the date prior to the current date, such as the time series from QC. These time series are shifted forward by one day to match the "report date" philosophy of the dataset. This dataset should **not** be used as a reference for when each province/territory publicly reported their first case of COVID-19, as the source datasets may date these first cases differently. It should also not be used as a reference for other "first" dates (such as hospital admissions or COVID-19 vaccine administration), as the source datasets may date these differently or be incomplete for the earliest dates.
+The "date" value in this dataset generally corresponds to some version of "report date" (exceptions exist), although not exactly the same as the old dataset. Dates are generally unchanged from those in the source dataset. For example, if the source dataset for a particular region is updated on Wednesday up to the end of the previous epidemiological week (i.e., the previous Saturday), the time series will end on the previous Saturday. We shift "real-time" time series that end on the previous day, such as those from QC, forward by one day to match the "report date" philosophy of the dataset. This dataset should **not** be used as a reference for when each province/territory publicly reported their first case of COVID-19, as the source datasets may date these first cases differently. It should also not be used as a reference for other "first" dates (such as hospital admissions or COVID-19 vaccine administration), as the source datasets may date these differently or be incomplete for the earliest dates.
+
+For New Brunswick provincial cases, we use daily COVIDWATCH counts from August 28, 2022 through August 26, 2023, then revised weekly Respiratory Watch counts through December 30, 2023. Regional counts retain their original reporting periods, so their sum can differ from the provincial total.
+
+New Brunswick deaths are a retrospective exception to the report-date convention. We use the date of death through August 26, 2023 and the Saturday ending each week of death from August 27, 2023. Canadian totals combine jurisdiction-specific date conventions. See the [death data notes](docs/values/values.json) and the [alternative New Brunswick reporting history](extra_data/nb_deaths/README.md).
+
+National hospital and ICU occupancy data from the Public Health Agency of Canada (PHAC) have incomplete coverage that varies over time. PHAC's final series appears to include Québec in hospital totals but omit its separate ICU counts for much of the pandemic. Compare hospital and ICU occupancy with caution and see the [national occupancy notes](docs/values/values.json) and [historical PHAC releases](extra_data/can_occupancy/can_occupancy.csv).
+
+For vaccine administration, we sample cumulative counts on Saturdays through January 22, 2022 and Sundays beginning January 30, 2022. We use Quebec's vaccination dates without shifting them forward. Alberta and Canada have data by dose number through September 10, 2023 and totals through December 3, including an incomplete estimate for Alberta. The other provinces and territories have data through December 3, except Quebec, which continues through December 31. See the [vaccine administration notes](docs/values/values.json).
 
 The `CovidTimelineCanada` dataset excludes recovered and active cases, as regions ceased reporting these values, and they provided little additional value beyond the case and death numbers.
 

@@ -24,8 +24,8 @@
 |:------|:----------------------------|:-----------------------|
 | AB    | Still reporting at HR level |                        |
 | BC    | Still reporting at HR level |                        |
-| MB    | Ended reporting at HR level | 2022-11-05             |
-| NB    | Ended reporting at HR level | 2022-12-10             |
+| MB    | Ended reporting at HR level | 2022-03-19             |
+| NB    | Ended reporting at HR level | 2022-10-15             |
 | NL    | Ended reporting at HR level | 2023-10-21             |
 | NS    | Ended reporting at HR level | 2022-03-04             |
 | NT    | Ended reporting completely  | 2022-06-13             |
